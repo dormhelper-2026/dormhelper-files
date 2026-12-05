@@ -1,13 +1,13 @@
 {
-  "latest": "4.4.7",
-  "versionName": "4.4.7",
-  "downloadUrl": "https://aka.doubaocdn.com/s/MObuRNTMfJ",
+  "latest": "5.0.0",
+  "versionName": "5.0.0",
+  "downloadUrl": "https://aka.doubaocdn.com/s/esTJ2wpxcz",
   "urls": [
-    "https://aka.doubaocdn.com/s/MObuRNTMfJ",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_4.4.7.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_4.4.7.apk"
+    "https://aka.doubaocdn.com/s/esTJ2wpxcz",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.0.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.0.apk"
   ],
   "mode": "native",
-  "force": false,
-  "notes": "4.4.7：表单定义被清理后，回执仍按题号显示答案，不再只剩“已删除的表单”。"
+  "force": true,
+  "notes": "5.0.0 强制更新：游戏改为按需初始化；回放帧移入 IndexedDB，修复越用越卡和存储爆满；音乐改用原生播放器并预加载下一首，修复切歌卡顿与底噪。"
 }
