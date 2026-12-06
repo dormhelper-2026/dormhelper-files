@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.0",
-  "versionName": "5.0.0",
-  "downloadUrl": "https://aka.doubaocdn.com/s/esTJ2wpxcz",
+  "latest": "5.0.1",
+  "versionName": "5.0.1",
+  "downloadUrl": "https://aka.doubaocdn.com/s/GggSXkY0BI",
   "urls": [
-    "https://aka.doubaocdn.com/s/esTJ2wpxcz",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.0.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.0.apk"
+    "https://aka.doubaocdn.com/s/GggSXkY0BI",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.1.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.1.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.0 强制更新：游戏改为按需初始化；回放帧移入 IndexedDB，修复越用越卡和存储爆满；音乐改用原生播放器并预加载下一首，修复切歌卡顿与底噪。"
+  "notes": "5.0.1 强制更新：上苍之眼削弱，睁眼3秒后冷却从5秒延长到10秒；同步修复旧版本跳过更新的问题，未更新用户会被强制拦下。"
 }
