@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.3",
-  "versionName": "5.0.3",
-  "downloadUrl": "https://aka.doubaocdn.com/s/tvwWjZPdVH",
+  "latest": "5.0.4",
+  "versionName": "5.0.4",
+  "downloadUrl": "https://aka.doubaocdn.com/s/vTngXoCfOh",
   "urls": [
-    "https://aka.doubaocdn.com/s/tvwWjZPdVH",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.3.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.3.apk"
+    "https://aka.doubaocdn.com/s/vTngXoCfOh",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.4.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.4.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.3 强制更新：范围/爆炸/全屏伤害不再被飞行单位免疫；普通远程单体攻击对飞行单位有 30% 闪避并显示未命中；胜利结算 5 秒无操作自动下一关，失败结算 5 秒无操作自动重打本关。"
+  "notes": "5.0.4 强制更新：修复全屏/爆炸伤害被飞行单位免疫的问题。伤害函数二次封装时漏传 area 标记，导致红尘界灭、天地棋盘最终伤害仍走旧判定；现已透传，范围伤害对飞行单位生效。"
 }
