@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.1",
-  "versionName": "5.0.1",
-  "downloadUrl": "https://aka.doubaocdn.com/s/GggSXkY0BI",
+  "latest": "5.0.2",
+  "versionName": "5.0.2",
+  "downloadUrl": "https://aka.doubaocdn.com/s/awyXGp69m8",
   "urls": [
-    "https://aka.doubaocdn.com/s/GggSXkY0BI",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.1.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.1.apk"
+    "https://aka.doubaocdn.com/s/awyXGp69m8",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.2.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.2.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.1 强制更新：上苍之眼削弱，睁眼3秒后冷却从5秒延长到10秒；同步修复旧版本跳过更新的问题，未更新用户会被强制拦下。"
+  "notes": "5.0.2 强制更新：补齐敌方 AI 的后期单位——600 关起敌方城池自动展开守护大阵，800 关起每关固定出现一名红尘剑仙；同时保留上苍之眼 10 秒闭眼冷却。"
 }
