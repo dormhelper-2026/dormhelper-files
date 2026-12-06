@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.2",
-  "versionName": "5.0.2",
-  "downloadUrl": "https://aka.doubaocdn.com/s/awyXGp69m8",
+  "latest": "5.0.3",
+  "versionName": "5.0.3",
+  "downloadUrl": "https://aka.doubaocdn.com/s/tvwWjZPdVH",
   "urls": [
-    "https://aka.doubaocdn.com/s/awyXGp69m8",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.2.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.2.apk"
+    "https://aka.doubaocdn.com/s/tvwWjZPdVH",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.3.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.3.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.2 强制更新：补齐敌方 AI 的后期单位——600 关起敌方城池自动展开守护大阵，800 关起每关固定出现一名红尘剑仙；同时保留上苍之眼 10 秒闭眼冷却。"
+  "notes": "5.0.3 强制更新：范围/爆炸/全屏伤害不再被飞行单位免疫；普通远程单体攻击对飞行单位有 30% 闪避并显示未命中；胜利结算 5 秒无操作自动下一关，失败结算 5 秒无操作自动重打本关。"
 }
