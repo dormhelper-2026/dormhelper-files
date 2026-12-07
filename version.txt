@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.5",
-  "versionName": "5.0.5",
-  "downloadUrl": "https://aka.doubaocdn.com/s/4xXmB6HX9A",
+  "latest": "5.0.6",
+  "versionName": "5.0.6",
+  "downloadUrl": "https://aka.doubaocdn.com/s/KCFr6hemVl",
   "urls": [
-    "https://aka.doubaocdn.com/s/4xXmB6HX9A",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.5.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.5.apk"
+    "https://aka.doubaocdn.com/s/KCFr6hemVl",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.6.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.6.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.5 强制更新：修复红尘界灭黑白扩散特效错位。黑白吞噬/收束现在以剑仙阵亡位置为中心，和落剑、冲击环对齐，不再固定从屏幕正中扩散。"
+  "notes": "5.0.6 强制更新：修复红尘界灭黑白特效只占一个小角落。黑白缓冲改为跟随实际画布分辨率绘制，不再在缩放档位下截到左上角；扩散半径改为覆盖到最远四角，全屏都能被黑白吞没。"
 }
