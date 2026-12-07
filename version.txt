@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.4",
-  "versionName": "5.0.4",
-  "downloadUrl": "https://aka.doubaocdn.com/s/vTngXoCfOh",
+  "latest": "5.0.5",
+  "versionName": "5.0.5",
+  "downloadUrl": "https://aka.doubaocdn.com/s/4xXmB6HX9A",
   "urls": [
-    "https://aka.doubaocdn.com/s/vTngXoCfOh",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.4.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.4.apk"
+    "https://aka.doubaocdn.com/s/4xXmB6HX9A",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.5.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.5.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.4 强制更新：修复全屏/爆炸伤害被飞行单位免疫的问题。伤害函数二次封装时漏传 area 标记，导致红尘界灭、天地棋盘最终伤害仍走旧判定；现已透传，范围伤害对飞行单位生效。"
+  "notes": "5.0.5 强制更新：修复红尘界灭黑白扩散特效错位。黑白吞噬/收束现在以剑仙阵亡位置为中心，和落剑、冲击环对齐，不再固定从屏幕正中扩散。"
 }
