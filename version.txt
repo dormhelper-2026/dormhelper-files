@@ -1,14 +1,14 @@
 {
-  "latest": "5.2.3",
-  "versionName": "5.2.3",
-  "build": 459,
-  "downloadUrl": "https://aka.doubaocdn.com/s/A0ZofC891W",
+  "latest": "5.2.4",
+  "versionName": "5.2.4",
+  "build": 460,
+  "downloadUrl": "https://aka.doubaocdn.com/s/Og7QjtQSKQ",
   "urls": [
-    "https://aka.doubaocdn.com/s/A0ZofC891W",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.3.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.3.apk"
+    "https://aka.doubaocdn.com/s/Og7QjtQSKQ",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.4.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.4.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.2.3 强制更新：重做第 3000 关后的城防成长曲线。3001～3400 每关我方 +910、敌方 +1100；之后每过 Boss 关，下一关起每关增量再各加 +95/+100。3400 关我方 1207600 / 敌方 1540000，3800 关我方 1609600 / 敌方 2020000，4200 关我方 2049600 / 敌方 2540000；8000 关敌方 9200000，8001 起每关 +2100。"
+  "notes": "5.2.4 强制更新：第 8000 关敌方城防规整为 1000 万；第 8001 关起每关 +2100 继续增长。3000 关后的成长曲线保持 5.2.3 的新数值。"
 }
