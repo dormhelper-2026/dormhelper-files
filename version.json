@@ -1,14 +1,14 @@
 {
-  "latest": "5.2.1",
-  "versionName": "5.2.1",
-  "build": 457,
-  "downloadUrl": "https://aka.doubaocdn.com/s/aUKpZeSL6V",
+  "latest": "5.2.2",
+  "versionName": "5.2.2",
+  "build": 458,
+  "downloadUrl": "https://aka.doubaocdn.com/s/Bx9BpDyLRd",
   "urls": [
-    "https://aka.doubaocdn.com/s/aUKpZeSL6V",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.1.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.1.apk"
+    "https://aka.doubaocdn.com/s/Bx9BpDyLRd",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.2.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.2.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.2.1 强制更新：①修复打开称号装备弹窗后关闭，角色攻击仍停住、必须重进游戏才恢复的问题；②称号仍为当前地图十冠与风域十称号共用一个装备位；③第 3000 关敌方城防 110 万、第 8000 关敌方城防 600 万；④定风珠通关第 3000 关后直接解锁。"
+  "notes": "5.2.2 强制更新：①修复所有正常兵种（含圣愈师、临寂、定风珠）不享受至尊/星穹折扣的问题；②圣愈师改为同时最多 3 个，并修复存档与重开计数；③风域中远程兵种攻击城池也会被风吹偏，定风珠只保护自己一方；④修复召唤剑师被存档带入下一关；⑤称号弹窗关闭后攻击恢复（5.2.1 已修）。"
 }
