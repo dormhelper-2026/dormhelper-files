@@ -1,13 +1,14 @@
 {
   "latest": "5.2.0",
   "versionName": "5.2.0",
-  "downloadUrl": "https://aka.doubaocdn.com/s/siLNosSyZJ",
+  "build": 456,
+  "downloadUrl": "https://aka.doubaocdn.com/s/DvikWizsUV",
   "urls": [
-    "https://aka.doubaocdn.com/s/siLNosSyZJ",
+    "https://aka.doubaocdn.com/s/DvikWizsUV",
     "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.0.apk",
     "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.0.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.2.0 强制更新：①称号装备改为当前地图十冠与风域十称号共用同一个装备位，同一时间只能生效 1 个；②装备十冠提供伤害加成（首冠 +10% 到十冠 +100%），装备风域称号提供全队未命中；③第 3000 关敌方城防规整为 110 万，第 8000 关敌方城防规整为 600 万，并继续按新曲线成长；④定风珠通关第 3000 关进入风域后直接解锁，不要求星穹卡。"
+  "notes": "5.2.0 强制更新（构建 456）：①称号装备改为当前地图十冠与风域十称号共用同一个装备位，同一时间只能生效 1 个；②装备十冠提供伤害加成（首冠 +10% 到十冠 +100%），装备风域称号提供全队未命中；③第 3000 关敌方城防规整为 110 万，第 8000 关敌方城防规整为 600 万，并继续按新曲线成长；④定风珠通关第 3000 关进入风域后直接解锁，不要求星穹卡；⑤修复打开称号装备弹窗后关闭，角色攻击仍停住、必须重进游戏才恢复的问题。"
 }
