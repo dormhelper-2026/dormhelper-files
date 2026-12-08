@@ -1,13 +1,13 @@
 {
-  "latest": "5.1.1",
-  "versionName": "5.1.1",
-  "downloadUrl": "https://aka.doubaocdn.com/s/2XCFmCjKJt",
+  "latest": "5.1.2",
+  "versionName": "5.1.2",
+  "downloadUrl": "https://aka.doubaocdn.com/s/PjWVepSJlZ",
   "urls": [
-    "https://aka.doubaocdn.com/s/2XCFmCjKJt",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.1.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.1.apk"
+    "https://aka.doubaocdn.com/s/PjWVepSJlZ",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.2.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.2.apk"
   ],
   "mode": "native",
   "force": false,
-  "notes": "5.1.1 视觉补强：定风珠新增状态字（风盾10s / 风盾冷却20s / 风刃倒计时）、风刃12秒蓄力环与粒子收束、风盾青色护罩与全队盾环、风刃新月斩与3米范围提示；3001关后状态栏显示狂风。"
+  "notes": "5.1.2 定风珠数值修正：生命 5000 → 100000，人口 0 → 15；保留 100 万金、一局 1 个、3001 关解锁、风盾与风刃机制。"
 }
