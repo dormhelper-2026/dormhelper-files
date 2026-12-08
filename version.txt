@@ -1,14 +1,5 @@
-{
-  "latest": "5.2.4",
-  "versionName": "5.2.4",
-  "build": 460,
-  "downloadUrl": "https://aka.doubaocdn.com/s/Og7QjtQSKQ",
-  "urls": [
-    "https://aka.doubaocdn.com/s/Og7QjtQSKQ",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.4.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.4.apk"
-  ],
-  "mode": "native",
-  "force": true,
-  "notes": "5.2.4 强制更新：第 8000 关敌方城防规整为 1000 万；第 8001 关起每关 +2100 继续增长。3000 关后的成长曲线保持 5.2.3 的新数值。"
-}
+latest=5.2.5
+versionName=5.2.5
+build=461
+force=true
+mode=native
