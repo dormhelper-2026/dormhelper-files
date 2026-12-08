@@ -1,13 +1,13 @@
 {
-  "latest": "5.1.2",
-  "versionName": "5.1.2",
-  "downloadUrl": "https://aka.doubaocdn.com/s/PjWVepSJlZ",
+  "latest": "5.1.3",
+  "versionName": "5.1.3",
+  "downloadUrl": "https://aka.doubaocdn.com/s/S9F1nKRU8t",
   "urls": [
-    "https://aka.doubaocdn.com/s/PjWVepSJlZ",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.2.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.2.apk"
+    "https://aka.doubaocdn.com/s/S9F1nKRU8t",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.3.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.3.apk"
   ],
   "mode": "native",
-  "force": false,
-  "notes": "5.1.2 定风珠数值修正：生命 5000 → 100000，人口 0 → 15；保留 100 万金、一局 1 个、3001 关解锁、风盾与风刃机制。"
+  "force": true,
+  "notes": "5.1.3 强制更新：①所有游戏内新增「❓ 规则」按钮，规则改为弹窗查看，长规则文本不再占页面；②管理员调整买饭余额新增强制二次确认，确认后发送并显示发送中/成功/失败，避免误触或重复下发；③明确第 3001～8000 关为风域背景与环境，8001 关后退出风域；④定风珠维持 100000 血、15 人口、100 万金。"
 }
