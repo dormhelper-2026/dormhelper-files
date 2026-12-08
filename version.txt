@@ -1,13 +1,13 @@
 {
-  "latest": "5.0.6",
-  "versionName": "5.0.6",
-  "downloadUrl": "https://aka.doubaocdn.com/s/KCFr6hemVl",
+  "latest": "5.1.0",
+  "versionName": "5.1.0",
+  "downloadUrl": "https://aka.doubaocdn.com/s/xYoIyaljXo",
   "urls": [
-    "https://aka.doubaocdn.com/s/KCFr6hemVl",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.0.6.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.0.6.apk"
+    "https://aka.doubaocdn.com/s/xYoIyaljXo",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.0.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.0.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.0.6 强制更新：修复红尘界灭黑白特效只占一个小角落。黑白缓冲改为跟随实际画布分辨率绘制，不再在缩放档位下截到左上角；扩散半径改为覆盖到最远四角，全屏都能被黑白吞没。"
+  "notes": "5.1.0 强制更新：取消诸神黄昏入口；新增替身符箓（一局3张、目标1/10价、死亡3秒后15%血出生点复活、符纸燃烧）；新增临寂（650关、3000金，3秒凝聚后前方5米寂灭流光30秒每秒200，单次3000伤害才能提前抹除）；新增定风珠（3000关后解锁、100万金、一局1个，风盾全队1000/10秒/CD20秒、风刃12秒前方3米10000）；3001关起狂风环境影响远程与火枪；3400/3800/4200/4600/5000/5500/6000/6500/7000/8000为Boss关，敌方攻击与经济翻倍；旧十冠每冠我方伤害+10%，十冠+100%。"
 }
