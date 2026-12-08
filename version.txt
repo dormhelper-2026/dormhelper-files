@@ -1,13 +1,13 @@
 {
-  "latest": "5.1.3",
-  "versionName": "5.1.3",
-  "downloadUrl": "https://aka.doubaocdn.com/s/S9F1nKRU8t",
+  "latest": "5.2.0",
+  "versionName": "5.2.0",
+  "downloadUrl": "https://aka.doubaocdn.com/s/siLNosSyZJ",
   "urls": [
-    "https://aka.doubaocdn.com/s/S9F1nKRU8t",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.3.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.3.apk"
+    "https://aka.doubaocdn.com/s/siLNosSyZJ",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.0.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.0.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.1.3 强制更新：①所有游戏内新增「❓ 规则」按钮，规则改为弹窗查看，长规则文本不再占页面；②管理员调整买饭余额新增强制二次确认，确认后发送并显示发送中/成功/失败，避免误触或重复下发；③明确第 3001～8000 关为风域背景与环境，8001 关后退出风域；④定风珠维持 100000 血、15 人口、100 万金。"
+  "notes": "5.2.0 强制更新：①称号装备改为当前地图十冠与风域十称号共用同一个装备位，同一时间只能生效 1 个；②装备十冠提供伤害加成（首冠 +10% 到十冠 +100%），装备风域称号提供全队未命中；③第 3000 关敌方城防规整为 110 万，第 8000 关敌方城防规整为 600 万，并继续按新曲线成长；④定风珠通关第 3000 关进入风域后直接解锁，不要求星穹卡。"
 }
