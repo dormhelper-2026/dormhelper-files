@@ -1,13 +1,13 @@
 {
-  "latest": "5.1.0",
-  "versionName": "5.1.0",
-  "downloadUrl": "https://aka.doubaocdn.com/s/xYoIyaljXo",
+  "latest": "5.1.1",
+  "versionName": "5.1.1",
+  "downloadUrl": "https://aka.doubaocdn.com/s/2XCFmCjKJt",
   "urls": [
-    "https://aka.doubaocdn.com/s/xYoIyaljXo",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.0.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.0.apk"
+    "https://aka.doubaocdn.com/s/2XCFmCjKJt",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.1.1.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.1.1.apk"
   ],
   "mode": "native",
-  "force": true,
-  "notes": "5.1.0 强制更新：取消诸神黄昏入口；新增替身符箓（一局3张、目标1/10价、死亡3秒后15%血出生点复活、符纸燃烧）；新增临寂（650关、3000金，3秒凝聚后前方5米寂灭流光30秒每秒200，单次3000伤害才能提前抹除）；新增定风珠（3000关后解锁、100万金、一局1个，风盾全队1000/10秒/CD20秒、风刃12秒前方3米10000）；3001关起狂风环境影响远程与火枪；3400/3800/4200/4600/5000/5500/6000/6500/7000/8000为Boss关，敌方攻击与经济翻倍；旧十冠每冠我方伤害+10%，十冠+100%。"
+  "force": false,
+  "notes": "5.1.1 视觉补强：定风珠新增状态字（风盾10s / 风盾冷却20s / 风刃倒计时）、风刃12秒蓄力环与粒子收束、风盾青色护罩与全队盾环、风刃新月斩与3米范围提示；3001关后状态栏显示狂风。"
 }
