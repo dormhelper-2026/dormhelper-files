@@ -1,14 +1,14 @@
 {
-  "latest": "5.2.2",
-  "versionName": "5.2.2",
-  "build": 458,
-  "downloadUrl": "https://aka.doubaocdn.com/s/Bx9BpDyLRd",
+  "latest": "5.2.3",
+  "versionName": "5.2.3",
+  "build": 459,
+  "downloadUrl": "https://aka.doubaocdn.com/s/A0ZofC891W",
   "urls": [
-    "https://aka.doubaocdn.com/s/Bx9BpDyLRd",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.2.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.2.apk"
+    "https://aka.doubaocdn.com/s/A0ZofC891W",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.3.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.3.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.2.2 强制更新：①修复所有正常兵种（含圣愈师、临寂、定风珠）不享受至尊/星穹折扣的问题；②圣愈师改为同时最多 3 个，并修复存档与重开计数；③风域中远程兵种攻击城池也会被风吹偏，定风珠只保护自己一方；④修复召唤剑师被存档带入下一关；⑤称号弹窗关闭后攻击恢复（5.2.1 已修）。"
+  "notes": "5.2.3 强制更新：重做第 3000 关后的城防成长曲线。3001～3400 每关我方 +910、敌方 +1100；之后每过 Boss 关，下一关起每关增量再各加 +95/+100。3400 关我方 1207600 / 敌方 1540000，3800 关我方 1609600 / 敌方 2020000，4200 关我方 2049600 / 敌方 2540000；8000 关敌方 9200000，8001 起每关 +2100。"
 }
