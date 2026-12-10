@@ -1,14 +1,14 @@
 {
-  "latest": "5.2.5",
-  "versionName": "5.2.5",
-  "build": 461,
-  "downloadUrl": "https://aka.doubaocdn.com/s/Kx2u2Ulq61",
+  "latest": "5.2.6",
+  "versionName": "5.2.6",
+  "build": 462,
+  "downloadUrl": "https://aka.doubaocdn.com/s/0HWLJ5Gdk3",
   "urls": [
-    "https://aka.doubaocdn.com/s/Kx2u2Ulq61",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.5.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.5.apk"
+    "https://aka.doubaocdn.com/s/0HWLJ5Gdk3",
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.6.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.6.apk"
   ],
   "mode": "native",
   "force": true,
-  "notes": "5.2.5 强制更新：敌方经济与玩家同曲线，Boss 关再 ×2，不受经济卡影响。"
+  "notes": "5.2.6 强制更新：奖励邮件（星币/体验卡）统一改为手动领取；体验卡不再自动到账。"
 }
