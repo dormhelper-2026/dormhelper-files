@@ -1,15 +1,15 @@
 {
-  "latest": "5.2.8",
-  "version": "5.2.8",
-  "versionName": "5.2.8",
-  "build": 464,
+  "latest": "5.2.9",
+  "version": "5.2.9",
+  "versionName": "5.2.9",
+  "build": 465,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/c6UCDc0Irz",
+  "downloadUrl": "https://aka.doubaocdn.com/s/aNQGCgxpjd",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.8.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.8.apk",
-    "https://aka.doubaocdn.com/s/c6UCDc0Irz"
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.9.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.9.apk",
+    "https://aka.doubaocdn.com/s/aNQGCgxpjd"
   ],
-  "notes": "5.2.8（464）：新增“智能帧率”档，按场景自动调度——静态页 60 帧、小游戏最高 90 帧、火柴人战争/我的世界上限拉满，屏幕撑不住自动降档，最低 30 帧、最高不超过手机刷新率。强制更新。"
+  "notes": "5.2.9（465）：新增「管理助手考核」——个人设置里 10 题答对 8 题（80 分）后可提交申请，管理员在面板里审批，通过后身份下方显示「管理助手」（暂不附带管理权限）。强制更新。"
 }
