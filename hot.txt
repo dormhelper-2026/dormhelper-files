@@ -1,13 +1,13 @@
 {
-  "hot": "20261211f",
-  "sha": "de885ee549602f2d7c7f78fd693f3034f0e4bb23de99923aea93e9593e867918",
-  "sig": "Y7KzdhnzLf9LINyVJiDNeK7cdLnWfTcLVZsL4dr3foU0x5n9v65b0oWthrLu0ueB6jHJubP5RFjFTpH+L7Rizz01/6DhxxbcwgNoHxNwVJd2SNdfbhiRv4p3Be4R18VOL3xoLuo5ZKr+ZB1M3cXwbH4QduE9eIeq2/ftY4+oWU4GFFLzjuEONl2wsRbKy16Q2kL6ZhL5/wZEE+5wyB9nCu7kdkTTOlXYCesYmvZRROZjt+ahFJJ91QXIFkAr/diykcH6sUzwG22E2TX73YWc0wYuRVVIVKoEB54jNQ0xCqiZrfJtc8SbCCjXT9HYqx5f6CWfsVJGxltvGFvzcjUOIQ==",
+  "hot": "20261211g",
+  "sha": "1eb15027cba2887fbd0af4a33e8dd85275b905eb2ffe226c11675d8496b141ce",
+  "sig": "iu1lsiBTNLJsmhhq5piASTv6qwML3j2PcTZmColGjSAaO0LXFqEHeRbW2pU3cM6ahlU95NCS9FQBwpJaGd8bXT/J/lrkPAxtp0jYeZBhlgcsRIM2/tkXmQBuparv7pGhXqdaQqd8WbeIadU2MUkkKnJpgIPz4q+QNwdUK4pWN7AxipW2YqnH3kIUuCyeqRza8MfuUKT1qf//jyedVAGWqUyNIA+xWFA2PwQYfBrr9fEPtx4qN7Vr2fw08lnHJuPkH4/D5xaEbE7qS7z3S4NftIiGWS3f5H/OO5LUj/drDMB1+ii90iYZasiXrb2urkHz8O7ywnvJA0iI+cAJgEJm+g==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211f.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211g.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211f.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211f.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211f.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211g.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211g.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211g.html"
   ],
-  "notes": "兑换码支持抽奖券（绑定账号）"
+  "notes": "兑换码兑换成功后云端作废，换设备也无法重复使用"
 }

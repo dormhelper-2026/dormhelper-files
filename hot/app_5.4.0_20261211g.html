@@ -3426,7 +3426,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211f";
+  const HOT_PKG_ID = "20261211g";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -8553,7 +8553,55 @@ const panel = document.getElementById('game-' + gid);
 
   let starRedeemBusy = false;
   function normalizeStarCode(v) { return String(v || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, ''); }
-  function applyStarCode(code, pack) {
+  /* ===== 云端核销：兑换成功即在云端作废，换设备也查得到 ===== */
+  const STAR_VOID_PATH = 'starcodes/';
+  const STAR_VOID_SRC = '5.4.0';
+  function starVoidPath(code) { return STAR_VOID_PATH + encodeURIComponent(code); }
+  async function starVoidState(code) {
+    try {
+      await formGet(starVoidPath(code));
+      return 'used';
+    } catch (e) {
+      const msg = String((e && e.message) || e);
+      if (msg.indexOf('404') >= 0) return 'free';
+      return 'unknown';
+    }
+  }
+  async function starVoidPost(code, info, noQueue) {
+    try {
+      await formPost(starVoidPath(code), Object.assign({ code: code, at: Date.now(), by: __scopeKey || 'guest', src: STAR_VOID_SRC }, info || {}));
+      return true;
+    } catch (e) {
+      if (!noQueue) {
+        try {
+          let q = JSON.parse(localStorage.getItem('starVoidPending') || '[]');
+          if (!Array.isArray(q)) q = [];
+          if (q.indexOf(code) < 0) q.push(code);
+          localStorage.setItem('starVoidPending', JSON.stringify(q.slice(-50)));
+        } catch (e2) { }
+      }
+      return false;
+    }
+  }
+  async function starVoidFlush() {
+    let q = [];
+    try { q = JSON.parse(localStorage.getItem('starVoidPending') || '[]'); } catch (e) { q = []; }
+    if (!Array.isArray(q) || !q.length) return;
+    const left = [];
+    for (let i = 0; i < q.length; i++) {
+      const ok = await starVoidPost(q[i], { retry: true }, true);
+      if (!ok) left.push(q[i]);
+    }
+    try { localStorage.setItem('starVoidPending', JSON.stringify(left)); } catch (e) { }
+  }
+  // 兑换前必须先联网确认这个码还没被核销
+  async function starVoidGate(code) {
+    const st = await starVoidState(code);
+    if (st === 'used') { alert('这个兑换码已经被使用过并在云端作废了，请换一个'); return false; }
+    if (st === 'unknown') { alert('无法连接核销服务，请检查网络后再试\n（兑换成功会在云端作废，所以必须先联网确认）'); return false; }
+    return true;
+  }
+  async function applyStarCode(code, pack) {
     const inp = document.getElementById('star-code-input');
     let used = [];
     try { used = JSON.parse(localStorage.getItem('usedStarCodes') || '[]'); } catch (e) { used = []; }
@@ -8562,15 +8610,17 @@ const panel = document.getElementById('game-' + gid);
     const n = Math.floor(Number(pack.coins) || 0);
     if (n <= 0) { alert('兑换码面额异常，请联系作者'); return; }
     if (!confirm('兑换「' + (pack.label || (n + ' 星币')) + '」，确定吗？')) return;
+    if (!(await starVoidGate(code))) return;
     addStarCoins(n);
     used.push(code);
     try { localStorage.setItem('usedStarCodes', JSON.stringify(used.slice(-100))); } catch (e) { }
     refreshStarUI();
     playSuccess();
     if (inp) inp.value = '';
-    alert('兑换成功，已到账 ' + n + ' 星币\n当前余额：' + starBalanceText());
+    const voided = await starVoidPost(code, { kind: 'star', amount: n });
+    alert('兑换成功，已到账 ' + n + ' 星币\n当前余额：' + starBalanceText() + (voided ? '\n该兑换码已在云端作废' : '\n（云端作废暂未成功，联网后会自动补上）'));
   }
-  function applyTicketCode(code, payload) {
+  async function applyTicketCode(code, payload) {
     const inp = document.getElementById('star-code-input');
     let used = [];
     try { used = JSON.parse(localStorage.getItem('usedStarCodes') || '[]'); } catch (e) { used = []; }
@@ -8579,13 +8629,15 @@ const panel = document.getElementById('game-' + gid);
     const n = Math.floor(Number(payload.tickets) || 0);
     if (n <= 0) { alert('兑换码面额异常，请联系作者'); return; }
     if (!confirm('兑换「抽奖券 ' + n + ' 张」，确定吗？')) return;
+    if (!(await starVoidGate(code))) return;
     addLotteryTicket(n);
     used.push(code);
     try { localStorage.setItem('usedStarCodes', JSON.stringify(used.slice(-100))); } catch (e) { }
     refreshStarUI();
     playSuccess();
     if (inp) inp.value = '';
-    alert('兑换成功，已到账抽奖券 ' + n + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张');
+    const voided = await starVoidPost(code, { kind: 'ticket', amount: n });
+    alert('兑换成功，已到账抽奖券 ' + n + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张' + (voided ? '\n该兑换码已在云端作废' : '\n（云端作废暂未成功，联网后会自动补上）'));
   }
   function redeemStarCode() {
     if (starRedeemBusy) return;
@@ -19788,6 +19840,8 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
       }, hold);
     }
     try { startNetworkGuard(); } catch (e) { }
+    // 补写上次没写成功的云端核销
+    setTimeout(function () { try { starVoidFlush(); } catch (e) { } }, 3000);
     // 热更心跳：跑通业务层后回执，连续 3 次启动未回执原生会自动回退
     try { if (hotBridge() && typeof window.AndroidBridge.hotConfirm === 'function') window.AndroidBridge.hotConfirm(hotCurrentId()); } catch (e) { }
 
@@ -22388,7 +22442,7 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
         <input id="star-code-input" placeholder="粘贴作者发的兑换码" style="flex:1;min-width:0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:9px;padding:9px;font-size:13px;">
         <button class="btn btn-small" onclick="redeemStarCode()">兑换</button>
       </div>
-      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码与账号绑定：只有被指定的账号能用，转发给别人或换号都无效；兑换后本机还会记录，不能重复使用。码里可能是星币，也可能是抽奖券。</div>
+      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码与账号绑定：只有被指定的账号能用，转发给别人或换号都无效；兑换后本机还会记录，不能重复使用。码里可能是星币，也可能是抽奖券；兑换成功后这个码会在云端作废，换设备也用不了第二次。</div>
       <div id="star-code-owner" style="font-size:11px;color:#5fb8ff;margin-top:4px;"></div>
     </div>
     <div style="display:flex;margin-top:12px;"><button class="btn btn-small btn-outline" style="flex:1;" onclick="closeStarShop()">关闭</button></div>
