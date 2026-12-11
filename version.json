@@ -1,15 +1,15 @@
 {
-  "latest": "5.3.2",
-  "version": "5.3.2",
-  "versionName": "5.3.2",
-  "build": 468,
+  "latest": "5.3.3",
+  "version": "5.3.3",
+  "versionName": "5.3.3",
+  "build": 469,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/VLuUJPpXEJ",
+  "downloadUrl": "https://aka.doubaocdn.com/s/uBFZ2oA96V",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.2.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.2.apk",
-    "https://aka.doubaocdn.com/s/VLuUJPpXEJ"
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.3.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.3.apk",
+    "https://aka.doubaocdn.com/s/uBFZ2oA96V"
   ],
-  "notes": "5.3.2（468）：改回加载页内联下载——启动检测到新版本后加载条先走满再归零，直接用同一条进度条显示“正在下载资源 XX%”，下载完自动拉起安装，不再弹更新窗；手动点“检查更新”才弹窗。强制更新。"
+  "notes": "5.3.3（469）：验证版——启动检测到新版本后，加载条走满再归零，用同一条进度条显示“正在下载资源 XX%”，下载完直接拉起安装，不弹更新窗。强制更新。"
 }
