@@ -3426,7 +3426,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211c";
+  const HOT_PKG_ID = "20261211d";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -3449,43 +3449,21 @@ const BGM_BUILTINS = [
     } catch (e) { }
     return HOT_PKG_ID;
   }
-  function showHotBar(label) {
-    let el = document.getElementById('hot-overlay');
-    if (!el) {
-      el = document.createElement('div');
-      el.id = 'hot-overlay';
-      el.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;z-index:99999;background:rgba(4,12,22,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;';
-      el.innerHTML = '<div style="font-size:15px;letter-spacing:2px;color:#9fe3ff;">🔥 热更新</div>'
-        + '<div id="hot-overlay-label" style="font-size:13px;color:#8fa8bb;">正在准备…</div>'
-        + '<div style="width:62%;height:6px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;">'
-        + '<div id="hot-overlay-fill" style="height:100%;width:0%;background:linear-gradient(90deg,#39d0ff,#6ef1c3);transition:width .2s;"></div></div>';
-      document.body.appendChild(el);
-    }
-    el.style.display = 'flex';
-    const l = document.getElementById('hot-overlay-label');
-    if (l) l.innerText = label;
-  }
-  function hideHotBar() {
-    const el = document.getElementById('hot-overlay');
-    if (el) el.style.display = 'none';
-  }
   window.__onHotProgress = function (pct, label) {
-    showHotBar(label || '正在下载热更资源…');
-    const f = document.getElementById('hot-overlay-fill');
-    if (f) f.style.width = (pct >= 0 ? pct : 55) + '%';
+    // 热更下载复用加载页那条进度条：走满 → 归零 → 显示「正在下载资源 XX%」
+    if (window.__bootDlProgress) window.__bootDlProgress(pct);
   };
   window.__onHotResult = function (ok, ver, msg) {
     if (ok) {
-      showHotBar('热更已应用，正在重启界面…');
-      const f = document.getElementById('hot-overlay-fill');
-      if (f) f.style.width = '100%';
+      if (window.__bootDlProgress) window.__bootDlProgress(100);
+      if (window.__bootDlText) window.__bootDlText('热更新完成 · 正在重启界面');
       return;
     }
-    hideHotBar();
     window.__hotApplying = false;
+    if (window.__bootDlText) window.__bootDlText('热更失败 · 继续启动');
     if (window.__hotBootWaiting) {
       window.__hotBootWaiting = false;
-      try { bootApp(); } catch (e) { }
+      setTimeout(function () { try { bootApp(); } catch (e) { } }, 400);
     }
   };
   function parseHotManifest(text) {
@@ -3541,24 +3519,30 @@ const BGM_BUILTINS = [
     });
   }
 
-  // 返回 true 表示已在后台应用热更（界面会自行重启）
-  async function hotTryUpdate() {
+  // 只负责检查：返回可用的热更计划（不下载），由加载页统一控制进度条
+  async function prepareHotUpdate() {
     const b = hotBridge();
-    if (!b || typeof b.hotDownload !== 'function') return false;
-    if (window.__hotApplying) return false;
+    if (!b || typeof b.hotDownload !== 'function') return null;
+    if (window.__hotApplying) return null;
     try {
       const cur = hotCurrentId();
       const d = await fetchHotManifest();
-      if (!d || d.hot === cur) return false;
-      if (d.minBuild && APP_BUILD < d.minBuild) return false;
+      if (!d || d.hot === cur) return null;
+      if (d.minBuild && APP_BUILD < d.minBuild) return null;
       const urls = d.urls.slice();
       if (d.url && urls.indexOf(d.url) < 0) urls.unshift(d.url);
-      if (!urls.length || !d.sha || !d.sig) return false;
+      if (!urls.length || !d.sha || !d.sig) return null;
+      return { ver: d.hot, sha: d.sha, sig: d.sig, urls: urls };
+    } catch (e) { return null; }
+  }
+  function applyHotPlan(plan) {
+    const b = hotBridge();
+    if (!b || !plan) return false;
+    try {
       window.__hotApplying = true;
-      showHotBar('发现热更资源 · 正在下载…');
-      b.hotDownload(JSON.stringify({ ver: d.hot, sha: d.sha, sig: d.sig, url: urls[0], urls: urls }));
+      b.hotDownload(JSON.stringify({ ver: plan.ver, sha: plan.sha, sig: plan.sig, url: plan.urls[0], urls: plan.urls }));
       return true;
-    } catch (e) { return false; }
+    } catch (e) { window.__hotApplying = false; return false; }
   }
 
   const RESET_DURATION = 60 * 60 * 1000;
@@ -19784,6 +19768,17 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
         setTimeout(function () { bootApp(); setTimeout(showBootUpdateNotice, 600); }, 700);
       }
     };
+    window.__bootDlText = function (t) { if (pText) pText.innerText = t; };
+    // 热更复用同一条进度条：走满 → 归零 → 下载进度 → 完成后重启界面
+    const startBootInlineDl = function (label) {
+      __bootDlActive = true;
+      prog = 100; draw();
+      if (pText) pText.innerText = label || '发现新资源';
+      setTimeout(function () {
+        prog = 0; draw();
+        if (pText) pText.innerText = '正在下载资源 0%';
+      }, 320);
+    };
     // 加载页内联下载：进度条走满 → 归零 → 变成下载进度条
     const startBootUpdateDownload = function () {
       if (!updateInfo) return false;
@@ -19808,10 +19803,10 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
       if (currentTheme === 'bagua' && window.__baguaLoader) { try { window.__baguaLoader.set(92, 'checking'); } catch (e) { } }
       // 热更清单与版本清单并行取，避免串行拖慢启动
       const hotPromise = (async function () {
-        try { return await hotTryUpdate(); } catch (e) { return false; }
+        try { return await prepareHotUpdate(); } catch (e) { return null; }
       })();
       const checkOk = await runBootUpdateCheck();
-      const hotStarted = await hotPromise;
+      const hotPlan = await hotPromise;
       const finishAfterNetwork = async () => {
         const ok = await probeNetworkAvailable(5000);
         if (!ok) return false;
@@ -19833,13 +19828,26 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
           return;
         }
       }
-      if (hotStarted) {
+      if (hotPlan) {
+        startBootInlineDl('发现热更资源 v' + hotPlan.ver);
         window.__hotBootWaiting = true;
-        if (pText) pText.innerText = '正在应用热更新…';
-        // 兜底：20 秒内原生没回执就按常规进入，避免卡在加载页
+        if (__autoDlWatch) { clearTimeout(__autoDlWatch); __autoDlWatch = null; }
         setTimeout(function () {
-          if (window.__hotBootWaiting) { window.__hotBootWaiting = false; hideHotBar(); bootApp(); }
-        }, 20000);
+          if (!window.__hotBootWaiting) return;
+          if (!applyHotPlan(hotPlan)) {
+            window.__hotBootWaiting = false;
+            if (pText) pText.innerText = '热更失败 · 继续启动';
+            setTimeout(bootApp, 400);
+          }
+        }, 360);
+        // 兜底：30 秒没回执就按常规进入，避免卡在加载页
+        setTimeout(function () {
+          if (window.__hotBootWaiting) {
+            window.__hotBootWaiting = false;
+            if (pText) pText.innerText = '热更超时 · 继续启动';
+            setTimeout(bootApp, 400);
+          }
+        }, 30000);
         return;
       }
       if (checkOk && startBootUpdateDownload()) return;
