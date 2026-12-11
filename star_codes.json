@@ -1,4 +1,12 @@
 {
-  "updated": "2026-11-22",
-  "codes": []
+  "updated": "2026-12-11",
+  "codes": [
+    {
+      "code": "DHA4JPSBMSUFQ9",
+      "p": "GENRWwsPSxoJUlJWHRAKUAQAVUMKQQEABkLX/v2HiLdDGBRWFAsGQxRZFnAlBFRVUSAKAiVVXXJ4UXYSGkAPAxEWCwkGCgZaBlUCUgpRXAZO",
+      "enabled": true,
+      "note": "韩奕辰_2-4"
+    }
+  ],
+  "format": "v2：条目只有 code + p（用账号 key 派生密钥加密的载荷），只有被指定账号能解开；enabled=false 可停用"
 }

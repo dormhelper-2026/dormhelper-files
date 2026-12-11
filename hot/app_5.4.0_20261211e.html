@@ -3426,7 +3426,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211d";
+  const HOT_PKG_ID = "20261211e";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5372,6 +5372,13 @@ document.getElementById('settings-bed').innerText = bed;
       <div class="gcfg-row"><span>当前账号</span><span style="color:#ffd76a;" id="admin-star-balance">0 星币</span></div>
       <div class="gcfg-row"><span>发放数量</span><span><input id="admin-star-amount" type="number" min="0" step="10" value="100" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
       <button class="btn btn-small" onclick="adminGrantStars()" style="width:100%;margin:8px 0;">发放到当前账号</button>
+      <div class="gcfg-head" style="margin-top:14px;">🎟️ 兑换码（绑定账号）</div>
+      <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">生成的码只能被指定账号兑换，转发给别人或换号都无效。把「兑换码」发给对方，把「条目」追加到 star_codes.json 的 codes 里。</div>
+      <div class="gcfg-row"><span>发给</span><span><select id="adm-code-user" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;">${opts}</select></span></div>
+      <div class="gcfg-row"><span>星币数</span><span><input id="adm-code-coins" type="number" min="1" step="10" value="100" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
+      <div class="gcfg-row"><span>有效天数</span><span><input id="adm-code-days" type="number" min="0" step="1" value="0" placeholder="0=长期" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
+      <button class="btn btn-small" onclick="adminGenStarCode()" style="width:100%;margin:8px 0;">生成兑换码</button>
+      <div id="adm-code-out" style="font-size:12px;color:#9fb0c9;line-height:1.7;"></div>
       <div class="gcfg-head" style="margin-top:14px;">🍚 买饭余额</div>
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">手动增加或减少指定账号的买饭余额；原因会通过邮件发到对方邮箱。</div>
       <div class="gcfg-row"><span>账号</span><span><select id="admin-meal-user" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;">${opts}</select></span></div>
@@ -5424,6 +5431,40 @@ document.getElementById('settings-bed').innerText = bed;
     if (asb) asb.innerText = getStarCoins() + ' 星币';
     const m = document.getElementById('msg-admin-panel');
     if (m) { m.innerText = '已发放 ' + n + ' 星币，当前余额 ' + getStarCoins(); m.className = 'msg success'; }
+  }
+  function adminRandCode() {
+    const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let out = '';
+    try {
+      const buf = new Uint8Array(12);
+      (window.crypto || {}).getRandomValues ? crypto.getRandomValues(buf) : buf.forEach((_, i) => buf[i] = Math.floor(Math.random() * 256));
+      for (let i = 0; i < 12; i++) out += alphabet[buf[i] % alphabet.length];
+    } catch (e) {
+      for (let i = 0; i < 12; i++) out += alphabet[Math.floor(Math.random() * alphabet.length)];
+    }
+    return 'DH' + out;
+  }
+  function adminGenStarCode() {
+    const who = (document.getElementById('adm-code-user') || {}).value || '';
+    const coins = Math.floor(Number((document.getElementById('adm-code-coins') || {}).value) || 0);
+    const days = Math.floor(Number((document.getElementById('adm-code-days') || {}).value) || 0);
+    const box = document.getElementById('adm-code-out');
+    if (!who) { gameToast('先选一个账号'); return; }
+    if (coins <= 0) { gameToast('星币数要大于 0'); return; }
+    const hash = starOwnerHash(who);
+    const payload = { coins: coins, label: coins + ' 星币', owner: hash, iat: Date.now() };
+    if (days > 0) payload.exp = Date.now() + days * 86400000;
+    const enc = starBytesToB64(starXor(starUtf8(JSON.stringify(payload)), hash));
+    const code = adminRandCode();
+    const entry = { code: code, p: enc, enabled: true, note: who };
+    if (box) {
+      box.innerHTML = '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已生成 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + coins + ' 星币码</div>'
+        + '<div style="font-family:monospace;font-size:14px;color:#ffd76a;word-break:break-all;margin-bottom:6px;">' + code + '</div>'
+        + '<div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">下面这条追加到 star_codes.json 的 codes 数组：</div>'
+        + '<textarea readonly style="width:100%;height:70px;background:rgba(0,0,0,.55);color:#9fb0c9;border:1px solid rgba(255,255,255,.15);border-radius:8px;font-size:11px;padding:6px;">' + JSON.stringify(entry) + '</textarea>';
+    }
+    try { navigator.clipboard && navigator.clipboard.writeText(code); } catch (e) { }
+    gameToast('兑换码已生成并尝试复制');
   }
   async function adminLoadMealBalances() {
     if (!isAdmin) return;
@@ -8371,6 +8412,8 @@ const panel = document.getElementById('game-' + gid);
     ).join('');
     refreshStarUI();
     const bal = document.getElementById('star-balance-label'); if (bal) bal.innerText = '⭐ ' + starBalanceText();
+    const ow = document.getElementById('star-code-owner');
+    if (ow) ow.innerText = __scopeKey ? ('当前绑定账号：' + __scopeKey.replace('_', ' · ') + '（指纹 ' + starOwnerHash(__scopeKey) + '）') : '游客模式不能兑换';
     document.getElementById('star-modal').classList.add('show');
   }
   function closeStarShop() { playClick(); document.getElementById('star-modal').classList.remove('show'); }
@@ -8385,6 +8428,124 @@ const panel = document.getElementById('game-' + gid);
     'https://aka.doubaocdn.com/s/yQAhsnsHVS'
   ];
   const STAR_CODE_FALLBACK = {};
+  /* ===== 5.4.1 绑定兑换人的星币码 =====
+     码里只有一段密文，密钥由「账号 key」派生：只有被指定的那个人能解开，
+     转发给别人或换号都解不出来，旧版客户端也读不到面额，无法滥用。 */
+  const STAR_OWNER_SALT = 'dh-star-code-v2';
+  const __starHashCache = {};
+  function dhSha256Hex(msg) {
+    const rrot = (x, n) => (x >>> n) | (x << (32 - n));
+    const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+    const bytes = [];
+    for (let i = 0; i < msg.length; i++) {
+      let c = msg.charCodeAt(i);
+      if (c < 0x80) bytes.push(c);
+      else if (c < 0x800) bytes.push(0xc0 | (c >> 6), 0x80 | (c & 63));
+      else if (c < 0xd800 || c >= 0xe000) bytes.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+      else {
+        i++;
+        const cp = 0x10000 + ((c - 0xd800) << 10) + (msg.charCodeAt(i) - 0xdc00);
+        bytes.push(0xf0 | (cp >> 18), 0x80 | ((cp >> 12) & 63), 0x80 | ((cp >> 6) & 63), 0x80 | (cp & 63));
+      }
+    }
+    const len = bytes.length;
+    bytes.push(0x80);
+    while (bytes.length % 64 !== 56) bytes.push(0);
+    const bits = len * 8;
+    bytes.push(0, 0, 0, 0, (bits >>> 24) & 255, (bits >>> 16) & 255, (bits >>> 8) & 255, bits & 255);
+    let h0 = 0x6a09e667, h1 = 0xbb67ae85, h2 = 0x3c6ef372, h3 = 0xa54ff53a,
+        h4 = 0x510e527f, h5 = 0x9b05688c, h6 = 0x1f83d9ab, h7 = 0x5be0cd19;
+    const w = new Array(64);
+    for (let off = 0; off < bytes.length; off += 64) {
+      for (let i = 0; i < 16; i++) {
+        w[i] = (bytes[off + i * 4] << 24) | (bytes[off + i * 4 + 1] << 16) | (bytes[off + i * 4 + 2] << 8) | bytes[off + i * 4 + 3];
+      }
+      for (let i = 16; i < 64; i++) {
+        const s0 = rrot(w[i - 15], 7) ^ rrot(w[i - 15], 18) ^ (w[i - 15] >>> 3);
+        const s1 = rrot(w[i - 2], 17) ^ rrot(w[i - 2], 19) ^ (w[i - 2] >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+      }
+      let a = h0, b = h1, c = h2, d = h3, e = h4, f = h5, g = h6, h = h7;
+      for (let i = 0; i < 64; i++) {
+        const S1 = rrot(e, 6) ^ rrot(e, 11) ^ rrot(e, 25);
+        const ch = (e & f) ^ (~e & g);
+        const t1 = (h + S1 + ch + K[i] + w[i]) | 0;
+        const S0 = rrot(a, 2) ^ rrot(a, 13) ^ rrot(a, 22);
+        const mj = (a & b) ^ (a & c) ^ (b & c);
+        const t2 = (S0 + mj) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      h0 = (h0 + a) | 0; h1 = (h1 + b) | 0; h2 = (h2 + c) | 0; h3 = (h3 + d) | 0;
+      h4 = (h4 + e) | 0; h5 = (h5 + f) | 0; h6 = (h6 + g) | 0; h7 = (h7 + h) | 0;
+    }
+    return [h0, h1, h2, h3, h4, h5, h6, h7].map(x => (x >>> 0).toString(16).padStart(8, '0')).join('');
+  }
+  function starOwnerHash(key) {
+    const k = String(key || '');
+    if (!k) return '';
+    if (__starHashCache[k]) return __starHashCache[k];
+    const h = dhSha256Hex(STAR_OWNER_SALT + '|' + k).slice(0, 16).toUpperCase();
+    __starHashCache[k] = h;
+    return h;
+  }
+  function starKeystream(hash, len) {
+    let out = '', i = 0;
+    while (out.length < len) out += dhSha256Hex(hash + '#' + (i++));
+    return out;
+  }
+  function starXor(bytes, hash) {
+    const ks = starKeystream(hash, bytes.length);
+    const out = new Uint8Array(bytes.length);
+    for (let i = 0; i < bytes.length; i++) out[i] = bytes[i] ^ (ks.charCodeAt(i) & 0xFF);
+    return out;
+  }
+  function starUtf8(str) {
+    if (window.TextEncoder) return new TextEncoder().encode(str);
+    const esc = unescape(encodeURIComponent(str));
+    const out = new Uint8Array(esc.length);
+    for (let i = 0; i < esc.length; i++) out[i] = esc.charCodeAt(i);
+    return out;
+  }
+  function starUnUtf8(bytes) {
+    if (window.TextDecoder) return new TextDecoder('utf-8').decode(bytes);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return decodeURIComponent(escape(bin));
+  }
+  function starB64ToBytes(b64) {
+    const bin = atob(String(b64).replace(/\s+/g, ''));
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function starBytesToB64(bytes) {
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+  // 用当前账号解开码内载荷；解不开说明这个码不是发给他的
+  function starDecodePayload(pack) {
+    try {
+      const my = starOwnerHash(__scopeKey);
+      if (!my) return null;
+      const payload = pack.p || pack.payload;
+      if (!payload) return null;
+      const obj = JSON.parse(starUnUtf8(starXor(starB64ToBytes(payload), my)));
+      if (!obj || !(Number(obj.coins) > 0)) return null;
+      if (obj.owner && String(obj.owner).toUpperCase() !== my) return null;
+      if (obj.minVC && APP_BUILD < Number(obj.minVC)) return { minVC: obj.minVC };
+      if (obj.exp && Date.now() > Number(obj.exp)) return { expired: true };
+      return obj;
+    } catch (e) { return null; }
+  }
+
   let starRedeemBusy = false;
   function normalizeStarCode(v) { return String(v || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, ''); }
   function applyStarCode(code, pack) {
@@ -8427,6 +8588,18 @@ const panel = document.getElementById('game-' + gid);
         if (pack.onlyVC && Number(pack.onlyVC) !== APP_BUILD) { alert('这个兑换码不适用于当前版本'); return; }
         if (pack.minVC && APP_BUILD < Number(pack.minVC)) { alert('这个兑换码需要更新到新版本后才能使用'); return; }
         if (pack.maxVC && APP_BUILD > Number(pack.maxVC)) { alert('这个兑换码已过期'); return; }
+        // 绑定兑换人的码：只有被指定的账号能解开
+        if (pack.p || pack.payload) {
+          const payload = starDecodePayload(pack);
+          if (!payload) {
+            alert('这个兑换码不是发给当前账号的，无法使用\n兑换码与账号绑定，转发给别人或换号都无效');
+            return;
+          }
+          if (payload.minVC) { alert('这个兑换码需要更新到 v' + payload.minVC + ' 以上才能使用'); return; }
+          if (payload.expired) { alert('这个兑换码已过期'); return; }
+          applyStarCode(code, { coins: payload.coins, label: payload.label });
+          return;
+        }
         applyStarCode(code, pack);
       })
       .catch(e => {
@@ -22189,7 +22362,8 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
         <input id="star-code-input" placeholder="粘贴作者发的兑换码" style="flex:1;min-width:0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:9px;padding:9px;font-size:13px;">
         <button class="btn btn-small" onclick="redeemStarCode()">兑换</button>
       </div>
-      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码兑换后会在本机记录，不能重复使用；当前为本地校验测试版。</div>
+      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码与账号绑定：只有被指定的账号能用，转发给别人或换号都无效；兑换后本机还会记录，不能重复使用。</div>
+      <div id="star-code-owner" style="font-size:11px;color:#5fb8ff;margin-top:4px;"></div>
     </div>
     <div style="display:flex;margin-top:12px;"><button class="btn btn-small btn-outline" style="flex:1;" onclick="closeStarShop()">关闭</button></div>
   </div>
