@@ -1,13 +1,13 @@
 {
-  "hot": "20261211h",
-  "sha": "8440bb8f34ecbc39f09393de8a9851e97173b844f79419e592dbaf0345243e95",
-  "sig": "epd69Zf1bHLRnyDF5fyUiZ6tppyH+/ve4dRSJMCHylL/9JZLecXGRNdFdqGqlR85cY0BGaC4FieuscaWieikriAVe9Vh52fpP8EMv5wj64Nk++NkxhcQtEZZQFG9h98gYxUuOV/2X6Z53FMDgpR9Aiq5fgaQaX5W/WB2VolZ3pw++i4gLfkqRI1WH5Wx6uZS03opelto91LZj9AODPAIZYXxrN3oDgctbmZImp0X7nbCR0C37sW7aVmv8I73kBV/39p/5wIwa6fD9ZD2wylpWcgrkTg9HbWFrPxc9QSF2hBLU+LGNMGID9bAsSoiioXsqHR9k7sHexula8+SNiiozA==",
+  "hot": "20261211i",
+  "sha": "b2558219f4457841ad6ae775d3f8fe247c55dd1cbed039626c6c766c763e1a5f",
+  "sig": "eVElQ7b/ZBjONZtt4WjgspeFlEXssOWo5RSyGkGG8H0JSc68Esh6GZhxYKAFFLwjOGTnZ3RRJ3Q6gbewoFFIV6DYzXADAd8cdRSsmj3ql0YBclWuzOVDAhvGn1dn12ZmiSPWHnHzY5pk9BPp1aiGq8kOod9OZvCjEqo8l886mfhHxKijhnw/bFjupT6veaDFOG1h3XLOK4p5VqPfzDQGKsAbbnu3yjOXeJpBFaR3cnoUM3QhPJ5qyonUabYMqVF/7HMtsXZ+nafX+XpPp5hFIv0ssZiC8BrFtixGhy7YRDBuMR+iSAjXfSbwJdQfr84SIrRe/J4fcBlJ2/ZTERdv4w==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211h.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211i.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211h.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211h.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211i.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211i.html"
   ],
-  "notes": "兑换码改为云端码表，兑成功即从云端删除，任何设备都无法再用"
+  "notes": "云端快照新增重复区与1-5星删除评级，五星禁止私删"
 }

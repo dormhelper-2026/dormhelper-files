@@ -214,7 +214,7 @@ body.theme-forest { background: linear-gradient(180deg, #06130a 0%, #0d2b16 50%,
   .cs-chip { flex:0 0 auto;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#b9c7da;border-radius:999px;padding:5px 9px;font-size:11px;cursor:pointer;line-height:1.35;white-space:nowrap; }
   .cs-chip.active { border-color:rgba(255,215,106,.7);color:#ffd76a;background:rgba(255,215,106,.12); }
   .cs-actions { display:flex;gap:8px;margin:2px 0 8px;flex:0 0 auto; }
-  .cs-actions .btn { margin:0;padding:8px;font-size:12px;flex:1; }
+  .cs-actions .btn { margin:0;padding:8px 6px;font-size:11.5px;flex:1;white-space:nowrap; }
   #cloud-snap-list { flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;border-top:1px solid rgba(255,255,255,.08);padding-top:6px; }
   .cs-row { display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06); }
   .cs-row-main { flex:1;min-width:0; }
@@ -226,6 +226,8 @@ body.theme-forest { background: linear-gradient(180deg, #06130a 0%, #0d2b16 50%,
   .cs-meta { color:#7f8fa6;font-size:10.5px;margin-top:2px; }
   .cs-del { flex:0 0 auto;border:1px solid rgba(255,90,90,.35);background:rgba(255,90,90,.12);color:#ff9b9b;border-radius:8px;padding:5px 8px;font-size:11px;cursor:pointer; }
   .cs-del:active { background:rgba(255,90,90,.24); }
+  .cs-del.lock { border-color:rgba(255,120,120,.5);background:rgba(255,120,120,.18);color:#ffd0d0; }
+  .cs-star { flex:0 0 auto;font-size:10px;letter-spacing:.6px;line-height:1; }
   .cs-empty { color:#7f8fa6;text-align:center;font-size:12px;padding:26px 0; }
   #game-rules-modal .modal-card { max-width:520px; width:94%; max-height:84vh; overflow-y:auto; -webkit-overflow-scrolling:touch; background:linear-gradient(180deg,rgba(12,18,30,.98),rgba(7,10,17,.98)); }
   #game-rules-body { font-size:13.5px; line-height:1.78; color:#dfe7f5; }
@@ -2097,7 +2099,8 @@ body.mc-rot-on .dynamic-island { display:none !important; }
     <div class="cs-chips" id="cloud-snap-chips"></div>
     <div class="cs-actions">
       <button class="btn btn-small" onclick="loadCloudSnapshots()">🔄 刷新</button>
-      <button class="btn btn-small btn-outline" onclick="pruneCloudSnapshotsNow()">🧹 清理过期快照</button>
+      <button class="btn btn-small btn-outline" onclick="pruneDuplicatesNow()">🗑️ 清重复</button>
+      <button class="btn btn-small btn-outline" onclick="pruneCloudSnapshotsNow()">🧹 清过期</button>
     </div>
     <div id="cloud-snap-list"><div class="cs-empty">正在读取云端记录…</div></div>
   </div>
@@ -3426,7 +3429,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211h";
+  const HOT_PKG_ID = "20261211i";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5540,12 +5543,51 @@ document.getElementById('settings-bed').innerText = bed;
   let cloudSnapTimer = null;
   function cloudSnapCat(path) {
     const c = String(path || '').split('/')[0] || 'other';
-    return ['meal', 'notice', 'resp', 'dev', 'acct', 'form', 'pwdlog', 'privkey', 'pubkey', 'contact', 'pwdcmd'].indexOf(c) >= 0 ? c : 'other';
+    return ['meal', 'notice', 'resp', 'dev', 'acct', 'form', 'pwdlog', 'privkey', 'pubkey', 'contact', 'pwdcmd', 'starcodes', 'assistant'].indexOf(c) >= 0 ? c : 'other';
   }
   function cloudSnapCatText(c) {
-    return ({ meal: '饭钱', notice: '通知', resp: '回执', dev: '设备', acct: '账号', form: '表单', pwdlog: '密码日志', privkey: '私钥', pubkey: '公钥', contact: '联系', pwdcmd: '密码指令', other: '其他' })[c] || '其他';
+    return ({ meal: '饭钱', notice: '通知', resp: '回执', dev: '设备', acct: '账号', form: '表单', pwdlog: '密码日志', privkey: '私钥', pubkey: '公钥', contact: '联系', pwdcmd: '密码指令', starcodes: '码表', assistant: '助手', other: '其他' })[c] || '其他';
   }
   function cloudSnapIsCore(c) { return CLOUD_SNAP_CORE.indexOf(c) >= 0; }
+  /* ===== 5.4.1 · 重复区 + 删除评级 ===== */
+  // 同一类同一账号的多条快照，最新的那份是"原本"，其余算重复多余
+  function cloudSnapDupMap() {
+    const groups = {};
+    (cloudSnapEntries || []).forEach(e => {
+      const cat = cloudSnapCat(e.path);
+      if (['dev', 'pwdlog', 'meal'].indexOf(cat) < 0) return;
+      const key = cat + '|' + (String(e.path).split('/')[1] || '');
+      (groups[key] = groups[key] || []).push(e);
+    });
+    const dup = {};
+    Object.keys(groups).forEach(k => {
+      const arr = groups[k].slice().sort((a, b) => (Number(b.updated_at) || 0) - (Number(a.updated_at) || 0) || String(b.path).localeCompare(String(a.path)));
+      arr.slice(1).forEach(e => { dup[e.path] = arr[0].path; });
+    });
+    return dup;
+  }
+  // 1★ 已作废可放心删 · 2★ 影响很小 · 3★ 有一定风险 · 4★ 风险较高 · 5★ 禁止私删
+  function cloudSnapStar(e, dupMap) {
+    const cat = cloudSnapCat(e && e.path);
+    const at = Number(e && e.updated_at) || 0;
+    const age = at ? (Date.now() - at) : 9e15;
+    const isDup = !!(e && dupMap && dupMap[e.path]);
+    if (cat === 'privkey' || cat === 'pubkey' || cat === 'starcodes' || cat === 'acct') return 5;
+    if (cat === 'assistant') return 5;
+    if (cat === 'contact') return 4;
+    if (cat === 'pwdlog') return isDup ? 2 : 4;
+    if (cat === 'dev') return isDup ? 1 : 4;
+    if (cat === 'meal') return isDup ? 2 : 3;
+    if (cat === 'notice' || cat === 'resp' || cat === 'form') return age > 7 * 86400000 ? 1 : (age > CLOUD_SNAP_KEEP_MS ? 2 : 3);
+    return age > 7 * 86400000 ? 1 : 3;
+  }
+  function cloudSnapStarText(n) {
+    return ({ 1: '已作废 · 可放心删', 2: '影响很小', 3: '有一定风险', 4: '风险较高 · 尽量别删', 5: '禁止私自删除' })[n] || '';
+  }
+  function cloudSnapStarHtml(n) {
+    const color = ({ 1: '#7f8fa6', 2: '#9fe8ff', 3: '#ffd76a', 4: '#ffb066', 5: '#ff8a8a' })[n] || '#7f8fa6';
+    return '<span class="cs-star" style="color:' + color + ';" title="' + cloudSnapStarText(n) + '">' + '★'.repeat(n) + '☆'.repeat(5 - n) + '</span>';
+  }
   function cloudSnapTime(ms) {
     const t = Number(ms) || 0;
     if (!t) return '时间未知';
@@ -5595,48 +5637,104 @@ document.getElementById('settings-bed').innerText = bed;
     const counts = {};
     cloudSnapEntries.forEach(e => { const c = cloudSnapCat(e.path); counts[c] = (counts[c] || 0) + 1; });
     const cutoff = Date.now() - CLOUD_SNAP_KEEP_MS;
+    const dupMap = cloudSnapDupMap();
+    const dupList = cloudSnapEntries.filter(e => dupMap[e.path]);
+    const starOf = e => cloudSnapStar(e, dupMap);
+    const safeDup = dupList.filter(e => starOf(e) <= 2).length;
     const over = cloudSnapEntries.filter(e => ['meal','notice','resp','form'].indexOf(cloudSnapCat(e.path)) >= 0 && (Number(e.updated_at) || 0) < cutoff).length;
     summary.innerHTML = '已用 <b style="color:' + (cloudSnapEntries.length >= CLOUD_SNAP_LIMIT ? '#ff9b9b' : '#ffd76a') + ';">' + cloudSnapEntries.length + '</b> / ' + CLOUD_SNAP_LIMIT + ' 条' +
-      ' · 饭钱 ' + (counts.meal || 0) + ' · 通知 ' + (counts.notice || 0) + ' · 回执 ' + (counts.resp || 0) +
-      '<br><span style="color:#7f8fa6;">动态记录（饭钱/通知/回执/表单）最多保留 3 天；饭钱快照每个账号只留最新 1 条。</span>' + (over ? '<br><span style="color:#ff9b9b;">有 ' + over + ' 条动态记录已超 3 天，可点“清理过期快照”。</span>' : '');
-    const filters = [['all', '全部', cloudSnapEntries.length], ['meal', '饭钱', counts.meal || 0], ['notice', '通知', counts.notice || 0], ['resp', '回执', counts.resp || 0], ['dev', '设备', counts.dev || 0], ['acct', '账号', counts.acct || 0], ['form', '表单', counts.form || 0], ['other', '其他', cloudSnapEntries.length - ((counts.meal || 0) + (counts.notice || 0) + (counts.resp || 0) + (counts.dev || 0) + (counts.acct || 0) + (counts.form || 0))]];
+      ' · 重复 <b style="color:' + (dupList.length ? '#ffd76a' : '#7f8fa6') + ';">' + dupList.length + '</b> 条' +
+      ' · 饭钱 ' + (counts.meal || 0) + ' · 通知 ' + (counts.notice || 0) +
+      '<br><span style="color:#7f8fa6;">★越多越不能删：1★可放心删，2★影响很小，3★有风险，4★尽量别删，5★禁止私删。</span>' +
+      (dupList.length ? '<br><span style="color:#ffd76a;">有 ' + dupList.length + ' 条重复多余的快照（同一账号只保留最新那份），其中 ' + safeDup + ' 条可安全清理。</span>' : '') +
+      (over ? '<br><span style="color:#ff9b9b;">有 ' + over + ' 条动态记录已超 3 天，可点“清理过期快照”。</span>' : '');
+    const filters = [['all', '全部', cloudSnapEntries.length], ['dup', '重复', dupList.length], ['meal', '饭钱', counts.meal || 0], ['notice', '通知', counts.notice || 0], ['resp', '回执', counts.resp || 0], ['dev', '设备', counts.dev || 0], ['acct', '账号', counts.acct || 0], ['form', '表单', counts.form || 0], ['other', '其他', cloudSnapEntries.length - ((counts.meal || 0) + (counts.notice || 0) + (counts.resp || 0) + (counts.dev || 0) + (counts.acct || 0) + (counts.form || 0) + (counts.starcodes || 0) + (counts.assistant || 0) + (counts.pwdlog || 0) + (counts.privkey || 0) + (counts.pubkey || 0) + (counts.contact || 0))]];
     chips.innerHTML = filters.map(f => '<span class="cs-chip' + (cloudSnapFilter === f[0] ? ' active' : '') + '" onclick="cloudSnapFilter=\'' + f[0] + '\';renderCloudSnapshots();">' + f[1] + ' ' + f[2] + '</span>').join('');
     const shown = cloudSnapEntries.filter(e => {
       if (cloudSnapFilter === 'all') return true;
-      if (cloudSnapFilter === 'other') return ['meal', 'notice', 'resp', 'dev', 'acct', 'form'].indexOf(cloudSnapCat(e.path)) < 0;
+      if (cloudSnapFilter === 'dup') return !!dupMap[e.path];
+      if (cloudSnapFilter === 'other') return ['meal', 'notice', 'resp', 'dev', 'acct', 'form', 'starcodes', 'assistant', 'pwdlog', 'privkey', 'pubkey', 'contact'].indexOf(cloudSnapCat(e.path)) < 0;
       return cloudSnapCat(e.path) === cloudSnapFilter;
     });
-    if (!shown.length) { list.innerHTML = '<div class="cs-empty">这个分类没有记录</div>'; return; }
+    if (!shown.length) { list.innerHTML = '<div class="cs-empty">' + (cloudSnapFilter === 'dup' ? '没有重复多余的记录，很干净' : '这个分类没有记录') + '</div>'; return; }
     list.innerHTML = shown.map(e => {
       const cat = cloudSnapCat(e.path);
       const core = cloudSnapIsCore(cat);
-      const isOver = cat === 'meal' && (Number(e.updated_at) || 0) < cutoff;
+      const isDup = !!dupMap[e.path];
+      const star = starOf(e);
+      const isOver = ['meal','notice','resp','form'].indexOf(cat) >= 0 && (Number(e.updated_at) || 0) < cutoff;
+      const keepPath = isDup ? dupMap[e.path] : '';
       return '<div class="cs-row"><div class="cs-row-main">' +
-        '<div class="cs-row-top"><span class="cs-badge ' + (core ? 'core' : '') + '">' + cloudSnapCatText(cat) + (core ? ' · 核心' : '') + '</span>' +
+        '<div class="cs-row-top">' + cloudSnapStarHtml(star) +
+        '<span class="cs-badge ' + (core ? 'core' : '') + '">' + cloudSnapCatText(cat) + (core ? ' · 核心' : '') + '</span>' +
+        (isDup ? '<span class="cs-badge over">重复</span>' : '') +
         (isOver ? '<span class="cs-badge over">超3天</span>' : '') +
-        '<span class="cs-path" title="' + formEsc(e.path) + '">' + formEsc(e.path) + '</span></div>' +
-        '<div class="cs-meta">' + cloudSnapTime(e.updated_at) + ' · ' + cloudSnapAgeText(e.updated_at) + (isOver ? ' · 按规则应清理' : '') + '</div></div>' +
-        '<button class="cs-del" data-path="' + formEsc(e.path) + '" onclick="deleteCloudSnapshot(this.getAttribute(\'data-path\'))">删除</button></div>';
+        '</div>' +
+        '<div class="cs-path" title="' + formEsc(e.path) + '">' + formEsc(e.path) + '</div>' +
+        '<div class="cs-meta">' + cloudSnapTime(e.updated_at) + ' · ' + cloudSnapAgeText(e.updated_at) + ' · ' + cloudSnapStarText(star) + (isDup ? ' · 已有更新的同账号快照' : '') + '</div></div>' +
+        '<button class="cs-del' + (star >= 5 ? ' lock' : '') + '" data-path="' + formEsc(e.path) + '" onclick="deleteCloudSnapshot(this.getAttribute(\'data-path\'))">' + (star >= 5 ? '🔒 锁' : '删除') + '</button></div>';
     }).join('');
+  }
+  function cloudSnapDeleteOne(path, onDone) {
+    if (!isAdmin || !path || cloudSnapBusy) return;
+    const cat = cloudSnapCat(path);
+    cloudSnapBusy = true;
+    formDelete(path).then(function () {
+      playSuccess();
+      gameToast('已删除 ' + cloudSnapCatText(cat) + ' 记录');
+      return loadCloudSnapshots(true);
+    }).then(function () { if (onDone) onDone(true); })
+      .catch(function () { alert('删除失败，检查网络后重试'); if (onDone) onDone(false); })
+      .finally(function () { cloudSnapBusy = false; });
   }
   function deleteCloudSnapshot(path) {
     if (!isAdmin || !path || cloudSnapBusy) return;
     const cat = cloudSnapCat(path);
-    const core = cloudSnapIsCore(cat);
-    const warn = core ? '\n\n⚠️ 这是核心数据，删除后可能影响对应账号的密码同步或登录恢复。' : '';
-    showConfirm('确定删除云端记录？\n\n' + path + '\n类型：' + cloudSnapCatText(cat) + warn + '\n\n删除后不可恢复。', async function () {
+    const dupMap = cloudSnapDupMap();
+    const entry = cloudSnapEntries.filter(e => e.path === path)[0] || { path: path, updated_at: 0 };
+    const star = cloudSnapStar(entry, dupMap);
+    const stars = '★'.repeat(star) + '☆'.repeat(5 - star);
+    const head = '记录：' + path + '\n类型：' + cloudSnapCatText(cat) + ' · 评级 ' + stars + '（' + cloudSnapStarText(star) + '）\n\n';
+    if (star >= 5) {
+      if (!confirm(head + '这是五星记录：核心数据或密钥类，删了可能直接坏掉账号、密码恢复或兑换码功能。\n\n确定要进入二次确认流程吗？')) return;
+      const typed = prompt('五星记录需要手动确认。\n请原样输入：确认删除');
+      if (String(typed || '').trim() !== '确认删除') { alert('输入不匹配，已取消'); return; }
+      showConfirm(head + '二次确认：真的要删除这条五星记录吗？\n删掉后无法恢复，只能靠本地备份手工塞回去。', function () {
+        cloudSnapDeleteOne(path);
+      });
+      return;
+    }
+    if (star === 4) {
+      showConfirm(head + '四星记录风险较高，删了会影响对应账号的数据恢复。\n\n还要继续吗？', function () {
+        showConfirm('再确认一次：删除 ' + path + ' ？', function () { cloudSnapDeleteOne(path); });
+      });
+      return;
+    }
+    if (star === 3) {
+      showConfirm(head + '三星记录可以删，但尽量别删，可能影响历史记录完整性。\n\n确定删除吗？', function () { cloudSnapDeleteOne(path); });
+      return;
+    }
+    showConfirm(head + (star === 1 ? '属于已作废/完全没用的记录，可以放心删除。' : '影响很小，删除后几乎没有副作用。') + '\n\n确定删除吗？', function () { cloudSnapDeleteOne(path); });
+  }
+  function pruneDuplicatesNow() {
+    if (!isAdmin || cloudSnapBusy) return;
+    const dupMap = cloudSnapDupMap();
+    const targets = cloudSnapEntries.filter(e => dupMap[e.path] && cloudSnapStar(e, dupMap) <= 2);
+    if (!targets.length) { gameToast('没有可安全清理的重复记录'); return; }
+    const byCat = {};
+    targets.forEach(e => { const c = cloudSnapCatText(cloudSnapCat(e.path)); byCat[c] = (byCat[c] || 0) + 1; });
+    const detail = Object.keys(byCat).map(k => '• ' + k + ' ' + byCat[k] + ' 条').join('\n');
+    showConfirm('只清「重复多余」且评级 1~2★ 的记录，每个账号的最新那份不动，3★以上一条不碰。\n\n将删除 ' + targets.length + ' 条：\n' + detail + '\n\n确定执行吗？', async function () {
       if (cloudSnapBusy) return;
       cloudSnapBusy = true;
-      try {
-        await formDelete(path);
-        playSuccess();
-        gameToast('已删除 ' + cloudSnapCatText(cat) + ' 记录');
-        await loadCloudSnapshots(true);
-      } catch (e) {
-        alert('删除失败，检查网络后重试');
-      } finally {
-        cloudSnapBusy = false;
+      let n = 0;
+      for (const e of targets) {
+        try { await formDelete(e.path); n++; } catch (err) { }
       }
+      cloudSnapBusy = false;
+      playSuccess();
+      gameToast('已清理 ' + n + ' 条重复记录');
+      await loadCloudSnapshots(true);
     });
   }
   async function formPruneCloudSnapshots(silent) {
