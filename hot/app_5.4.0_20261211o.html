@@ -3430,7 +3430,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211n";
+  const HOT_PKG_ID = "20261211o";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5395,7 +5395,7 @@ document.getElementById('settings-bed').innerText = bed;
       <div style="font-size:11px;color:#7f8fa6;line-height:1.55;margin-top:4px;">金额调整不需要领取：增加或扣除都会直接生效，同时发一封邮件提示。这里显示对方设备最新上报的实际余额，对方拉取通知并同步后刷新即可看到。</div>
       <div id="admin-meal-balances" style="margin-top:8px;font-size:12px;color:#9fb0c9;line-height:1.75;">点刷新读取每个人上报的饭价余额。</div>
       <div class="gcfg-head" style="margin-top:14px;">🎓 管理助手</div>
-      <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">室员先通过 10 题考核（90 分，题目随机抽、选项打乱，每天限考 3 次），通过后提交申请；必须你在这里点「通过」才生效。驳回会自动给对方发一封「请重新考核」的邮件。核心考核达标 60 分可转「实习助手」，之后可再转管理助手。目前只加身份，不给管理权限。</div>
+      <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">室员先通过 10 题考核（80 分，题目随机抽、选项打乱，每天限考 3 次），通过后提交申请；必须你在这里点「通过」才生效。驳回会自动给对方发一封「请重新考核」的邮件。核心考核达标 60 分可转「实习助手」，之后可再转管理助手。目前只加身份，不给管理权限。</div>
       <button class="btn btn-small btn-outline" style="width:100%;margin-bottom:10px;" onclick="adminPublishCoreExam()">📨 发布核心考核邮件（全员）</button>
       <button class="btn btn-small" onclick="openAdminAssistant()" style="width:100%;margin:0 0 8px;">查看申请与审批</button>
       <div class="gcfg-head" style="margin-top:14px;">🗂️ 云端记录</div>
@@ -16064,7 +16064,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
   }
   /* ================= 5.2.9 · 管理助手考核 ================= */
   const ASST_PULL = 10;
-  const ASST_PASS_LINE = 9; // 40 题题库随机抽 10 题，答对 9 题（90 分）通过
+  const ASST_PASS_LINE = 8; // 40 题题库随机抽 10 题，答对 8 题（80 分）通过
   const ASST_TRY_PER_DAY = 3; // 每人每天最多考 3 次
   /* 核心考核：题目还没定，先留框架。配置好后往这里加题即可，达标线 60 分，通过后进入「实习助手」 */
   const ASST_CORE_QS = [];
@@ -16232,7 +16232,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     else if (asstState.best >= ASST_PASS_LINE) chip = '<span class="asst-chip approved">考核已通过</span>';
     let html = '';
     html += '<div style="font-size:13px;color:#c9d8ea;line-height:1.75;margin-bottom:10px;">' +
-      '共 10 题，每题 10 分；题目从 40 道题库随机抽、选项顺序也随机打乱，答对 9 题（90 分）才能提交申请。<br>' +
+      '共 10 题，每题 10 分；题目从 40 道题库随机抽、选项顺序也随机打乱，答对 8 题（80 分）才能提交申请。<br>' +
       '提交后由管理员审核，通过审核还要参加核心考核，核心考核 ' + ASST_CORE_PASS + ' 分以上直接成为实习助手；不到 ' + ASST_CORE_PASS + ' 分本次机会失效。每人最多申请 ' + ASST_APPLY_MAX + ' 次。<br>' +
       '实习助手 / 管理助手目前都只是身份标识，暂不附带管理员权限。' +
       '</div>';
@@ -16260,7 +16260,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
       html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="asstStartPaper()">重新考一次</button>';
     } else {
       const left = Math.max(0, ASST_TRY_PER_DAY - asstTriesToday());
-      html += '<div style="font-size:13px;color:#9fb0c9;line-height:1.8;margin-bottom:10px;">从 40 道题库里随机抽 10 题，选项顺序每次也会打乱，答对 9 题（90 分）才通过。<br>今天还剩 <b style="color:' + (left ? '#ffd76a' : '#ff9b9b') + ';">' + left + '</b> / ' + ASST_TRY_PER_DAY + ' 次机会。</div>';
+      html += '<div style="font-size:13px;color:#9fb0c9;line-height:1.8;margin-bottom:10px;">从 40 道题库里随机抽 10 题，选项顺序每次也会打乱，答对 8 题（80 分）才通过。<br>今天还剩 <b style="color:' + (left ? '#ffd76a' : '#ff9b9b') + ';">' + left + '</b> / ' + ASST_TRY_PER_DAY + ' 次机会。</div>';
       html += left
         ? '<button class="btn" style="width:100%;" onclick="asstStartPaper()">开始考核</button>'
         : '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">今天的次数用完了，明天再来</button>';
@@ -16366,7 +16366,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     const score = asstResult.right * 10;
     let html = '<div style="text-align:center;margin:6px 0 14px;">' +
       '<div style="font-size:34px;font-weight:800;color:' + (pass ? '#5fe3c0' : '#ff9b9b') + ';">' + score + ' 分</div>' +
-      '<div style="font-size:13px;color:#9fb0c9;margin-top:4px;">答对 ' + asstResult.right + ' / ' + asstResult.total + ' 题 · ' + (pass ? '达到 90 分，可以提交申请' : '未达到 90 分，可以重考') + '</div></div>';
+      '<div style="font-size:13px;color:#9fb0c9;margin-top:4px;">答对 ' + asstResult.right + ' / ' + asstResult.total + ' 题 · ' + (pass ? '达到 80 分，可以提交申请' : '未达到 80 分，可以重考') + '</div></div>';
     if (asstResult.wrong.length) {
       html += '<div style="font-size:12px;color:#9fb0c9;margin-bottom:6px;">错题回顾</div>';
       asstResult.wrong.forEach(function (w) {
@@ -16476,7 +16476,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     box.innerHTML = html;
   }
   async function asstSubmitApply() {
-    if (asstState.best < ASST_PASS_LINE) { gameToast('先通过考核（90 分）再申请'); return; }
+    if (asstState.best < ASST_PASS_LINE) { gameToast('先通过考核（80 分）再申请'); return; }
     if (asstState.status === 'pending') { gameToast('申请已提交，等待管理员审批'); return; }
     if (asstState.status === 'approved') { gameToast('你已经是管理助手了'); return; }
     if (asstState.status === 'intern') { gameToast('你已经是实习助手了'); return; }
@@ -16520,7 +16520,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
           '• 通过后可以申请进入「实习助手」阶段\n' +
           '• 实习助手表现合格，之后可以被管理员转为「管理助手」\n' +
           '• 实习助手目前同样只加身份，不附带管理权限\n' +
-          '• 前提：必须先通过基础考核（90 分），核心考核才会开放\n\n' +
+          '• 前提：必须先通过基础考核（80 分），核心考核才会开放\n\n' +
           '进「我的 → 管理助手考核 → 核心考核」参加。题目配置好后随时可以考。');
         playSuccess();
         gameToast('核心考核邮件已发给 ' + keys.length + ' 人');
@@ -16603,7 +16603,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
         try {
           await asstSendMail([d.key || ''], '🔄 管理助手申请未通过 · 请重新考核',
             '你提交的管理助手申请这次没有通过。\n\n' +
-            '原因不作说明，请重新参加管理助手考核：题目从题库随机抽取、选项顺序每次打乱，答对 9 题（90 分）才能再次提交申请。\n\n' +
+            '原因不作说明，请重新参加管理助手考核：题目从题库随机抽取、选项顺序每次打乱，答对 8 题（80 分）才能再次提交申请。\n\n' +
             '通过考核后再提交一次申请即可，管理员会重新审核。');
           playSuccess(); gameToast('已发送重考邮件');
         } catch (e) { alert('邮件发送失败，检查网络后重试'); }
@@ -16659,7 +16659,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
           try {
             await asstSendMail([d.key || ''], '🔄 管理助手申请未通过 · 请重新考核',
               '你提交的管理助手申请这次没有通过。\n\n' +
-              '请重新参加管理助手考核：题目从题库随机抽取、选项顺序每次打乱，答对 9 题（90 分）才能再次提交申请。\n\n' +
+              '请重新参加管理助手考核：题目从题库随机抽取、选项顺序每次打乱，答对 8 题（80 分）才能再次提交申请。\n\n' +
               '通过考核后再提交一次申请，管理员会重新审核。');
             gameToast('已驳回，并发送了重考邮件');
           } catch (e) { gameToast('已驳回，但重考邮件没发出去'); }

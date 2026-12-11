@@ -1,13 +1,13 @@
 {
-  "hot": "20261211n",
-  "sha": "b4b121d7d33753e4bca564035588e64440c63702ff7101516319dd5488ff0060",
-  "sig": "Cl+Qm+tECBZ9xAiIf/ieWSjLmAiDjtFQFjGCnG6VGYfNEqJ3JU9M2uAAQNB7C9DY0VJuIcrsRtvuOTOi2wx2JOUDtiQsI3Rn01xrZluQcjL6ZsMBQQnNebewP6TOqM2h236BUzaxag1qcDlQ9J6prn6VmPZ7K7f+s/t1cqXeB3JbZ4/AO2O2A8Y+DnE7hjVy3zAqDWlUQQXhWACocAoNipcgz8v5HkJfXQQbQg59jct5fWuSdf21pqjofwYG72OyLOt95mf8Ozp/N0BS7KztZCOso/IhMrS0RR8XvZp+A4ErrrIhMweWViJl7Dg2oqLKvqR9dCzScDp1/u+OmY2Rnw==",
+  "hot": "20261211o",
+  "sha": "1812e04986d362068c37318efd9eae61990f0613c1bee62c4b29a199a6dcce31",
+  "sig": "LjSGRmUWO9v7cmKl/mh1ou7u7TKF6eCASC9EHD/jK9Csh7sXwgzixwlTiwpnQlGpcTDlbu40N/sczn3DHyc45FFvFFNl917jUtsvYylP/p65ZJidMpUsHUxO4y70/sWnMVk1wR4SvMQSVfLbuiFMwpxtN8eY0v/qXsGMk5w26rbBt96xw/kS+tfiUQJ9HbF67VZyRwfXtzTNCM+ZeTHhQgd0eYfWZGnITe5poV8Ck2Wqt8rsq8ynM1NUk0YeLBWGRzw14g6Kgd5jEwS52wAsBmGORLPhhYcGHksOvp9vHG6rah95UjFsunhzQZmvw/PIDBX/m9b57ytI7kLzabfT0Q==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html"
   ],
-  "notes": "考核新流程：通过审核发核心考核，60分直接实习助手，最多申请3次"
+  "notes": "管理助手考核及格线 9/10 调整为 8/10（80 分）"
 }
