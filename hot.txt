@@ -1,13 +1,13 @@
 {
-  "hot": "20261211q",
-  "sha": "2b09e9bf9b0e1397a2f4257257ffbd217542e6900436578b01ca64ec2228b53e",
-  "sig": "ZE3ZfatweG6ExUR18Zzr/79LarrY/OtACPcVBnn8vZH1cyN7DewHTIXb0xSWb+LWLHt2Sc+gBBWZl2FQ9Ym2iYa2JBQKLbw5l1M+FhSjQxld66JvUlsCoL8iQM9L9g0MBPB76/lObNc860Q5hdYywRWvfjspmxl0N+0wkkfQ7ZX8Ogs3rjiG/FPrDO89zg6XYEn3S6HgAUnEdnhpYCuYVkn/ZFKcd78EbHNYUE7KDWBIM0Nu0OU1Ovt5Y11BBkOJt/u24Y4dK1EiiluE4Fq/f8f5hyo4jK8iX8J/tE9hAs0ffbVWFlWKFiBgyxBn9TSUeTaEOtJJvrISHB+HIJHI9w==",
+  "hot": "20261211r",
+  "sha": "7d799f68633d752ea9968d679a925c58f4adff17b474412b1d1b5022ebf5d009",
+  "sig": "sItWQePt3Dxeq724FbCBZEB6MqVBaG6b6p9Hp2hkgZ48Li9u/8N0SGxPoptmI4RKS+Tgkku3AP6I800nwnOotfQx0UsZyiP53TF+hilfRDhtYU054g/fY+LtLL0F3/GwPRK9FYnsVah13BNckfSBm0qwpCAM44HcxwVTUHN/4UdqtNePYYFzB5ieNPeY6KCT3T4wLF2//TbfqizC3HWvtjpe5aqll5Zqfo8hOcGSQNCM2plf+tJBp56C+jx/niMfYrCqZeQ0syeml2xb3bmeE8IxCaEBemR6D9nHgmHuxkfB865FIxc82m+z3F0/zFjhTj6679kFRyPhiR1OVTeLng==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html"
   ],
-  "notes": "核心考核及格线恢复 60 分，20 题仍逐题解锁"
+  "notes": "核心考核题库改为实习难度：比管理助手题略高，60 分及格"
 }
