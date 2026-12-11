@@ -1,13 +1,13 @@
 {
-  "hot": "20261211k",
-  "sha": "ac717eacf312360cf5b7ee1218993d0f6ebd0ab81ecda96898ca97da2101292e",
-  "sig": "kuEbfsN+LkLjRH5SO5J8S2HpH8mWJKu7SBlwHw18NVR7yHrr6BbOmHqfSzKivHPryCa2dvt+jSAVXdSGjLWgJYjjiaxLG7wMHeFCCPnLfr/14evFtYUN1+9BIRuytpOqR0XV2bFtzrDlVxSzbzF4XNcGddJsXBqfk7h9uBvP1bE8xqd3zn/sCWcNKPra1yQHrlix0IgfItlN2JCt9WBOxXrnSAnN91EErzbBtDaXiZ33kRx0KamitVIU4TwncaiR0ECe2mVCAwbq9DrVp72Z14N/2dfRcqa9JeslQn1qYT6MbrPX0I/owbjd4VPFtCx4f4C0LkpT6Fc9zbbjPVLrOA==",
+  "hot": "20261211l",
+  "sha": "c82e2ca25836e23cd88a8a102bb0ec4614a0b02eca10bf91f3bc243d42d24a27",
+  "sig": "DrXeRuBe//G/GAUW4Xhs1dt0SsGVqwuPxRpcnYzHVUCxOu9E106ajmgfhGqLZp57kybTOVQWxYcuxRMbQW0MD3+uBO5A2bo7J1b0sec6PaY/hIMdk0TMmu1roFQw8dCRh7CowKGvSQpOpPPDBwRaxnppDqzaEj4naqCpx4ns3dsOmmIHb21nxReUu0hAwwC3e/L3ftZViKnrFEbVBpqUBa2FP7WIEkswNEXQEZSJRCDzvdrtag3IKPHTrOCd4CqXdlEVXqpyl9KR21mCUd4I3NZE3U57kxbXZc7FJZx6f1du1oH8V2NETj/FQ/FjLHphtd6EYn5woWxiiyygDuajbg==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html"
   ],
-  "notes": "管理员面板可直接生成公共码（星币/抽奖券，先抢先得）"
+  "notes": "管理助手考核升级：40题库随机+选项打乱+90分及格+每天3次"
 }

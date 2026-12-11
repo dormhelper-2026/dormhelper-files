@@ -3429,7 +3429,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211k";
+  const HOT_PKG_ID = "20261211l";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5394,7 +5394,7 @@ document.getElementById('settings-bed').innerText = bed;
       <div style="font-size:11px;color:#7f8fa6;line-height:1.55;margin-top:4px;">金额调整不需要领取：增加或扣除都会直接生效，同时发一封邮件提示。这里显示对方设备最新上报的实际余额，对方拉取通知并同步后刷新即可看到。</div>
       <div id="admin-meal-balances" style="margin-top:8px;font-size:12px;color:#9fb0c9;line-height:1.75;">点刷新读取每个人上报的饭价余额。</div>
       <div class="gcfg-head" style="margin-top:14px;">🎓 管理助手</div>
-      <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">室员先通过 10 题考核（80 分），通过后才能提交申请；要你在这里点「通过」才算生效，通过后对方身份下方会多一个「管理助手」。目前只加身份，不给管理权限。</div>
+      <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">室员先通过 10 题考核（90 分，题目随机抽、选项打乱，每天限考 3 次），通过后提交申请；必须你在这里点「通过」才生效，之后对方身份下方才会多一个「管理助手」。目前只加身份，不给管理权限。</div>
       <button class="btn btn-small" onclick="openAdminAssistant()" style="width:100%;margin:0 0 8px;">查看申请与审批</button>
       <div class="gcfg-head" style="margin-top:14px;">🗂️ 云端记录</div>
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">查看云端全部记录与占用；饭钱/通知/回执/表单最多保留 3 天，饭钱快照每个账号只留最新 1 条。</div>
@@ -16062,7 +16062,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
   }
   /* ================= 5.2.9 · 管理助手考核 ================= */
   const ASST_PULL = 10;
-  const ASST_PASS_LINE = 8; // 10 题答对 8 题（80 分）视为通过
+  const ASST_PASS_LINE = 9; // 40 题题库随机抽 10 题，答对 9 题（90 分）通过
+  const ASST_TRY_PER_DAY = 3; // 每人每天最多考 3 次
   const ASST_QS = [
     { q: '奖励邮件里的星币、体验卡怎样才能到账？', o: ['打开邮件就自动到账', '必须点邮件里的“领取”按钮', '第二天自动补发', '需要管理员当面发放'], a: 1 },
     { q: '买饭余额被管理员调整后需要领取吗？', o: ['需要在邮件里领取', '直接生效，不用领取', '需要重启 App', '需要重新登录'], a: 1 },
@@ -16090,7 +16091,20 @@ pCanvas.addEventListener('pointerdown',launchPin);
     { q: '管理员调整某人买饭余额前会怎样？', o: ['直接执行', '弹确认框二次确认', '需要对方先同意', '次日 0 点生效'], a: 1 },
     { q: '考核通过、成为管理助手后，是否自动拥有管理员权限？', o: ['是，等同于管理员', '否，只多一个身份，权限另行开放', '拥有一半权限', '需要再考一次'], a: 1 },
     { q: '火柴人战争第 1 关的人口上限是多少？', o: ['5', '10', '15', '20'], a: 1 },
-    { q: '定风珠风盾的持续时间与冷却分别是？', o: ['持续 10 秒 / 冷却 20 秒', '持续 5 秒 / 冷却 10 秒', '持续 20 秒 / 冷却 10 秒', '持续 15 秒 / 冷却 30 秒'], a: 0 }
+    { q: '定风珠风盾的持续时间与冷却分别是？', o: ['持续 10 秒 / 冷却 20 秒', '持续 5 秒 / 冷却 10 秒', '持续 20 秒 / 冷却 10 秒', '持续 15 秒 / 冷却 30 秒'], a: 0 },
+    { q: '同一个账号的云端快照最多保留多久？', o: ['1 天', '3 天', '7 天', '永久'], a: 1 },
+    { q: '热更新（只改前端）会不会让版本号变化？', o: ['会，每次加 1', '不会，版本号保持不变', '会变成测试版', '要手动填新版本号'], a: 1 },
+    { q: '绑定账号的兑换码被兑换成功后，这个码会怎样？', o: ['还能再兑一次', '从云端删除，任何设备都用不了', '变成公共码', '只在本机失效'], a: 1 },
+    { q: '“先抢先得”的公共码最多能被几个人兑到？', o: ['不限人数', '只有 1 个人', '2 个人', '可能都成功'], a: 1 },
+    { q: '云端快照里 5★ 的记录要删除，必须做什么？', o: ['点一下删除就行', '连点两次', '手动输入“确认删除”四个字', '找作者后台删'], a: 2 },
+    { q: '云端快照的 1★ 评级代表什么？', o: ['核心数据不能删', '已作废，可以放心删', '有一定风险', '需要二次确认'], a: 1 },
+    { q: '云端快照的“重复”区里显示的是哪些记录？', o: ['同账号的全部记录', '重复多余的那几份，最新的那份不显示', '只有核心数据', '只有 5★ 记录'], a: 1 },
+    { q: '通过考核后，管理助手的身份什么时候真正生效？', o: ['立刻生效', '要管理员点“通过”才生效', '第二天生效', '自动成为管理员'], a: 1 },
+    { q: '打地鼠一局多少秒、几个洞？', o: ['30 秒 / 6 个洞', '60 秒 / 9 个洞', '60 秒 / 6 个洞', '90 秒 / 9 个洞'], a: 1 },
+    { q: '火柴人战争关卡失败后，从哪一关重新开始？', o: ['从第 1 关', '从当前这一关', '随机一关', '从最近的 Boss 关'], a: 1 },
+    { q: '非 Boss 关时，敌方的初始经济与我方相比？', o: ['只有我方一半', '和我方一样', '永远比我方多', '固定 1000'], a: 1 },
+    { q: '敌方会不会获得称号带来的属性加成？', o: ['会，和我方一样', '不会，只有我方有称号加成', '只在 Boss 关会', '随机获得'], a: 1 },
+    { q: '管理员在云端快照面板点“清重复”时，会删掉哪些？', o: ['所有记录', '只删 1~2★ 的重复项', '连 4~5★ 一起删', '只删 5★'], a: 1 }
   ];
   let asstState = { status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0 };
   let asstAnswers = [];
@@ -16178,7 +16192,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     else if (asstState.best >= ASST_PASS_LINE) chip = '<span class="asst-chip approved">考核已通过</span>';
     let html = '';
     html += '<div style="font-size:13px;color:#c9d8ea;line-height:1.75;margin-bottom:10px;">' +
-      '共 10 题，每题 10 分，答对 8 题（80 分）即可提交申请。<br>' +
+      '共 10 题，每题 10 分；题目从 40 道题库随机抽、选项顺序也随机打乱，答对 9 题（90 分）才能提交申请。<br>' +
       '管理助手是身份标识，暂不附带管理员权限；权限以后开放时会单独说明。' +
       '</div>';
     html += '<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:13px;color:#9fb0c9;">当前状态 ' + chip +
@@ -16195,17 +16209,46 @@ pCanvas.addEventListener('pointerdown',launchPin);
       html += '<button class="btn" style="width:100%;margin-bottom:8px;" onclick="asstSubmitApply()">📨 提交管理助手申请</button>';
       html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="asstStartPaper()">重新考一次</button>';
     } else {
-      html += '<div style="font-size:13px;color:#9fb0c9;line-height:1.8;margin-bottom:10px;">题目覆盖本 App 的规则与玩法：奖励领取、饭钱、云端记录、版本更新、火柴人战争数值与风域设定。答错了可以马上重考。</div>';
-      html += '<button class="btn" style="width:100%;" onclick="asstStartPaper()">开始考核</button>';
+      const left = Math.max(0, ASST_TRY_PER_DAY - asstTriesToday());
+      html += '<div style="font-size:13px;color:#9fb0c9;line-height:1.8;margin-bottom:10px;">从 40 道题库里随机抽 10 题，选项顺序每次也会打乱，答对 9 题（90 分）才通过。<br>今天还剩 <b style="color:' + (left ? '#ffd76a' : '#ff9b9b') + ';">' + left + '</b> / ' + ASST_TRY_PER_DAY + ' 次机会。</div>';
+      html += left
+        ? '<button class="btn" style="width:100%;" onclick="asstStartPaper()">开始考核</button>'
+        : '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">今天的次数用完了，明天再来</button>';
     }
     box.innerHTML = html;
   }
+  function asstShuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    return arr;
+  }
+  function asstTodayStr() {
+    const d = new Date();
+    return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  }
+  function asstTriesKey() { return __scopePrefix() + 'asstTries'; }
+  function asstTriesToday() {
+    try {
+      const o = JSON.parse(localStorage.getItem(asstTriesKey()) || 'null');
+      if (o && o.d === asstTodayStr()) return Math.max(0, Number(o.n) || 0);
+    } catch (e) { }
+    return 0;
+  }
+  function asstBumpTries() {
+    try { localStorage.setItem(asstTriesKey(), JSON.stringify({ d: asstTodayStr(), n: asstTriesToday() + 1 })); } catch (e) { }
+  }
   function asstStartPaper() {
-    const pool = ASST_QS.slice();
-    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = pool[i]; pool[i] = pool[j]; pool[j] = t; }
-    asstPaper = pool.slice(0, ASST_PULL);
+    const used = asstTriesToday();
+    if (used >= ASST_TRY_PER_DAY) { alert('今天的 ' + ASST_TRY_PER_DAY + ' 次考核机会已经用完了，明天再来。'); return; }
+    if (used > 0 && !confirm('这是今天第 ' + (used + 1) + ' 次考核，共 ' + ASST_TRY_PER_DAY + ' 次机会。\n\n开始答题？')) return;
+    const pool = asstShuffle(ASST_QS.slice());
+    // 选项顺序也打乱，背答案没用
+    asstPaper = pool.slice(0, ASST_PULL).map(function (item) {
+      const idx = asstShuffle(item.o.map(function (_, i) { return i; }));
+      return { q: item.q, o: idx.map(function (i) { return item.o[i]; }), a: idx.indexOf(item.a) };
+    });
     asstAnswers = new Array(asstPaper.length).fill(-1);
     asstResult = null;
+    asstBumpTries();
     renderAssistantPaper();
   }
   function renderAssistantPaper() {
@@ -16257,7 +16300,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     const score = asstResult.right * 10;
     let html = '<div style="text-align:center;margin:6px 0 14px;">' +
       '<div style="font-size:34px;font-weight:800;color:' + (pass ? '#5fe3c0' : '#ff9b9b') + ';">' + score + ' 分</div>' +
-      '<div style="font-size:13px;color:#9fb0c9;margin-top:4px;">答对 ' + asstResult.right + ' / ' + asstResult.total + ' 题 · ' + (pass ? '达到 80 分，可以提交申请' : '未达到 80 分，可以重考') + '</div></div>';
+      '<div style="font-size:13px;color:#9fb0c9;margin-top:4px;">答对 ' + asstResult.right + ' / ' + asstResult.total + ' 题 · ' + (pass ? '达到 90 分，可以提交申请' : '未达到 90 分，可以重考') + '</div></div>';
     if (asstResult.wrong.length) {
       html += '<div style="font-size:12px;color:#9fb0c9;margin-bottom:6px;">错题回顾</div>';
       asstResult.wrong.forEach(function (w) {
@@ -16277,7 +16320,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     box.innerHTML = html;
   }
   async function asstSubmitApply() {
-    if (asstState.best < ASST_PASS_LINE) { gameToast('先通过考核（80 分）再申请'); return; }
+    if (asstState.best < ASST_PASS_LINE) { gameToast('先通过考核（90 分）再申请'); return; }
     if (asstState.status === 'pending') { gameToast('申请已提交，等待管理员审批'); return; }
     if (asstState.status === 'approved') { gameToast('你已经是管理助手了'); return; }
     const key = asstAccountKey();
