@@ -1,13 +1,13 @@
 {
-  "hot": "20261211o",
-  "sha": "1812e04986d362068c37318efd9eae61990f0613c1bee62c4b29a199a6dcce31",
-  "sig": "LjSGRmUWO9v7cmKl/mh1ou7u7TKF6eCASC9EHD/jK9Csh7sXwgzixwlTiwpnQlGpcTDlbu40N/sczn3DHyc45FFvFFNl917jUtsvYylP/p65ZJidMpUsHUxO4y70/sWnMVk1wR4SvMQSVfLbuiFMwpxtN8eY0v/qXsGMk5w26rbBt96xw/kS+tfiUQJ9HbF67VZyRwfXtzTNCM+ZeTHhQgd0eYfWZGnITe5poV8Ck2Wqt8rsq8ynM1NUk0YeLBWGRzw14g6Kgd5jEwS52wAsBmGORLPhhYcGHksOvp9vHG6rah95UjFsunhzQZmvw/PIDBX/m9b57ytI7kLzabfT0Q==",
+  "hot": "20261211p",
+  "sha": "29482a64b62454df53024fd2dbedd801646eb0077b8e7dca4a1b34d22d07d786",
+  "sig": "XdQZlB+Kk6u7UWBmedCHV75/Jy/2bEis4xygs40uQ3Eqnxc69JN6IkYJb0ehLuRCzsu1ypKtUO7kweTrY37lPAvNkv/J5EAfnu9TVtnC5WuM9b+1fWPVq5nKE5Y18NW0QAI3UcCyRNkR0KJix1W9eARPVM+2T7QCKJO2p1D1pfqjF4LNVDOaTg11DlKZ+/XQ6fNNnw+i8n4Lt52C+m88HKmdiVfe8S4iXUCWPVyNGYUUuqNbRM+c0JAJK0GWtn8RJeHA9GTFyQycrlKJizOGwpAY8GG0Udf+xdKuo0+ei5CKyHiy6pbM9/qkzA46y3awZlKu50AIGg5EyYXN+R0zmg==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211o.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html"
   ],
-  "notes": "管理助手考核及格线 9/10 调整为 8/10（80 分）"
+  "notes": "核心考核20题上线：逐题解锁、四种题型、80分及格"
 }
