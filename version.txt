@@ -1,15 +1,15 @@
 {
-  "latest": "5.3.0",
-  "version": "5.3.0",
-  "versionName": "5.3.0",
-  "build": 466,
+  "latest": "5.3.1",
+  "version": "5.3.1",
+  "versionName": "5.3.1",
+  "build": 467,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/UrYUUsDU1N",
+  "downloadUrl": "https://aka.doubaocdn.com/s/KphezTklPX",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.0.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.0.apk",
-    "https://aka.doubaocdn.com/s/UrYUUsDU1N"
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.1.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.1.apk",
+    "https://aka.doubaocdn.com/s/KphezTklPX"
   ],
-  "notes": "5.3.0（466）：打开应用检测到新版本后自动开始下载，弹窗内显示下载进度条与下载资源，下载完直接拉起安装；无需再点「本地下载」。检测与安装确认仍在（安卓系统必须由机主点安装）。强制更新。"
+  "notes": "5.3.1（467）：自动下载加看门狗——25 秒收不到下载进度会提示可重试；其余与 5.3.0 相同。用于验证「打开即自动下载」流程。强制更新。"
 }
