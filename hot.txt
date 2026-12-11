@@ -1,0 +1,13 @@
+{
+  "hot": "20261211b",
+  "sha": "dc1b0ecdbf56f694309d9780c1d35c72c81a772794ffb392531f6b3695280553",
+  "sig": "c46dDnzWT0E/TXzaNgZNlZaheU1Vox4BKg/24YA6VxqzoO4ZpREPvvGfvs/xAkgEUKlQLAu4K0q1UBiLbtr90zNrGxCfdeFoZom8jrN9QGWK3yelhV74DBrMLCZhp5MGG/SLy97wt67wC/0/g6bTgUyzb8T4RUtYIIwQsFHsv1bp1J81rZSKb0NMzWTaNbvKkM2jJhWQdfMFsvrMPT5Ie6SQbTYIWBc/Gu7UtSKpI38QxOoC0KYIGA5da6RSOrq5KY4uNLetgVgyTzwvswq+O0oZ5gZLlEN8tg6tz2H6d8IctURFgYu3+rrCe1Kd34x3zu0/vWcG5iE9tWaonydSgA==",
+  "minBuild": 470,
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
+  "urls": [
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html"
+  ],
+  "notes": "热更新通道验证包（仅替换界面资源）"
+}

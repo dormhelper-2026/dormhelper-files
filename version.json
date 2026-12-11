@@ -1,15 +1,14 @@
 {
-  "latest": "5.3.3",
-  "version": "5.3.3",
-  "versionName": "5.3.3",
-  "build": 469,
+  "latest": "5.4.0",
+  "versionName": "5.4.0",
+  "build": 470,
   "force": true,
-  "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/uBFZ2oA96V",
+  "mode": "apk",
+  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.3.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.3.apk",
-    "https://aka.doubaocdn.com/s/uBFZ2oA96V"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk"
   ],
-  "notes": "5.3.3（469）：验证版——启动检测到新版本后，加载条走满再归零，用同一条进度条显示“正在下载资源 XX%”，下载完直接拉起安装，不弹更新窗。强制更新。"
+  "notes": "5.4.0：加入热更新（应用内直接换界面资源，不用装包）；修复联机开不了房间；修复部分游戏回放无画面；火柴人战争只能重开本关；新增小游戏打地鼠（含规则说明）。"
 }
