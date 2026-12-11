@@ -3429,7 +3429,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211i";
+  const HOT_PKG_ID = "20261211j";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -8684,6 +8684,20 @@ const panel = document.getElementById('game-' + gid);
     const t = await starSafeTable();
     return t.codes.find(x => x && normalizeStarCode(x.code) === code && x.enabled !== false) || null;
   }
+  // 公共码（不绑定账号）：先抢一个云端令牌，600ms 后回读，只有抢到的那个能兑
+  async function starGrabToken(code) {
+    const token = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    try { await formPost('grab/' + encodeURIComponent(code), { token: token, at: Date.now(), by: __scopeKey || 'guest' }); }
+    catch (e) { return ''; }
+    await new Promise(function (r) { setTimeout(r, 600); });
+    try {
+      const d = await formGet('grab/' + encodeURIComponent(code));
+      return d && d.token === token ? token : '';
+    } catch (e) { return ''; }
+  }
+  async function starDropToken(code) {
+    try { await formDelete('grab/' + encodeURIComponent(code)); } catch (e) { }
+  }
   // 先删后发：云端把这条删掉并回读确认，确认没了才发货
   async function starConsumeCode(code) {
     for (let attempt = 0; attempt < 3; attempt++) {
@@ -8758,6 +8772,28 @@ const panel = document.getElementById('game-' + gid);
       if (pack.onlyVC && Number(pack.onlyVC) !== APP_BUILD) { alert('这个兑换码不适用于当前版本'); return; }
       if (pack.minVC && APP_BUILD < Number(pack.minVC)) { alert('这个兑换码需要更新到新版本后才能使用'); return; }
       if (pack.maxVC && APP_BUILD > Number(pack.maxVC)) { alert('这个兑换码已过期'); return; }
+      // 公共码：不绑账号，谁先抢到归谁
+      if (pack.pub) {
+        const n = Math.floor(Number(pack.coins) || 0);
+        const t = Math.floor(Number(pack.tickets) || 0);
+        if (n <= 0 && t <= 0) { alert('兑换码面额异常，请联系作者'); return; }
+        const label = pack.label || (n > 0 ? n + ' 星币' : '抽奖券 ' + t + ' 张');
+        if (!confirm('这是拼手速公共码：' + label + '\n只有一个人能兑到，确认后码立即作废。\n\n现在就抢？')) return;
+        gameToast('正在抢占…');
+        const token = await starGrabToken(code);
+        if (!token) { alert('手慢了，这个码已经被别人抢走了'); return; }
+        const r0 = await starConsumeCode(code);
+        if (r0 !== 'ok') { await starDropToken(code); alert(r0 === 'gone' ? '手慢了，这个码已经被别人抢走了' : '网络异常，没有抢到，请稍后重试'); return; }
+        if (n > 0) {
+          addStarCoins(n); refreshStarUI(); playSuccess();
+          alert('抢到了！已到账 ' + n + ' 星币\n当前余额：' + starBalanceText() + '\n该码已从云端删除');
+        } else {
+          addLotteryTicket(t); refreshStarUI(); playSuccess();
+          alert('抢到了！已到账抽奖券 ' + t + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张\n该码已从云端删除');
+        }
+        await starDropToken(code);
+        return;
+      }
       // 绑定兑换人的码：只有被指定的账号能解开
       if (pack.p || pack.payload) {
         const payload = starDecodePayload(pack);
