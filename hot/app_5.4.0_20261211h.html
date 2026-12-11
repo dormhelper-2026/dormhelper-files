@@ -3426,7 +3426,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211g";
+  const HOT_PKG_ID = "20261211h";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5445,13 +5445,13 @@ document.getElementById('settings-bed').innerText = bed;
     }
     return 'DH' + out;
   }
-  function adminGenStarCode() {
+  async function adminGenStarCode() {
     const who = (document.getElementById('adm-code-user') || {}).value || '';
     const coins = Math.floor(Number((document.getElementById('adm-code-coins') || {}).value) || 0);
     const days = Math.floor(Number((document.getElementById('adm-code-days') || {}).value) || 0);
     const box = document.getElementById('adm-code-out');
     if (!who) { gameToast('先选一个账号'); return; }
-    if (coins <= 0) { gameToast('星币数要大于 0'); return; }
+    if (coins <= 0) { gameToast('数量要大于 0'); return; }
     const kind = (document.getElementById('adm-code-type') || {}).value || 'star';
     const hash = starOwnerHash(who);
     const payload = kind === 'ticket'
@@ -5461,14 +5461,29 @@ document.getElementById('settings-bed').innerText = bed;
     const enc = starBytesToB64(starXor(starUtf8(JSON.stringify(payload)), hash));
     const code = adminRandCode();
     const entry = { code: code, p: enc, enabled: true, note: who };
+    if (box) box.innerHTML = '<span style="color:#9fe8ff;">正在写入云端码表…</span>';
+    let ok = false, errText = '';
+    for (let attempt = 0; attempt < 3 && !ok; attempt++) {
+      try {
+        const t = await starSafeTable();
+        t.codes = (t.codes || []).filter(x => !(x && normalizeStarCode(x.code) === code));
+        t.codes.push(entry);
+        t.updated = Date.now();
+        t.format = 2;
+        await formPost(STAR_TABLE_PATH, t);
+        ok = true;
+      } catch (e) { errText = String((e && e.message) || e); }
+    }
     if (box) {
-      box.innerHTML = '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已生成 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + (kind === 'ticket' ? (coins + ' 张抽奖券') : (coins + ' 星币')) + '码</div>'
+      box.innerHTML = (ok
+        ? '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已写入云端 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + (kind === 'ticket' ? (coins + ' 张抽奖券') : (coins + ' 星币')) + '码（兑一次后自动从云端删除）</div>'
+        : '<div style="color:#ff9b9b;font-weight:700;margin-bottom:6px;">⚠️ 写入云端失败：' + formEsc(errText) + '</div><div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">下面这条勉强可用，需要手动补进云端码表：</div>')
         + '<div style="font-family:monospace;font-size:14px;color:#ffd76a;word-break:break-all;margin-bottom:6px;">' + code + '</div>'
-        + '<div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">下面这条追加到 star_codes.json 的 codes 数组：</div>'
+        + '<div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">条目 JSON（备用）：</div>'
         + '<textarea readonly style="width:100%;height:70px;background:rgba(0,0,0,.55);color:#9fb0c9;border:1px solid rgba(255,255,255,.15);border-radius:8px;font-size:11px;padding:6px;">' + JSON.stringify(entry) + '</textarea>';
     }
     try { navigator.clipboard && navigator.clipboard.writeText(code); } catch (e) { }
-    gameToast('兑换码已生成并尝试复制');
+    gameToast(ok ? '兑换码已生成并写入云端' : '生成成功，但云端写入失败');
   }
   async function adminLoadMealBalances() {
     if (!isAdmin) return;
@@ -8553,53 +8568,42 @@ const panel = document.getElementById('game-' + gid);
 
   let starRedeemBusy = false;
   function normalizeStarCode(v) { return String(v || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, ''); }
-  /* ===== 云端核销：兑换成功即在云端作废，换设备也查得到 ===== */
-  const STAR_VOID_PATH = 'starcodes/';
-  const STAR_VOID_SRC = '5.4.0';
-  function starVoidPath(code) { return STAR_VOID_PATH + encodeURIComponent(code); }
-  async function starVoidState(code) {
-    try {
-      await formGet(starVoidPath(code));
-      return 'used';
-    } catch (e) {
-      const msg = String((e && e.message) || e);
-      if (msg.indexOf('404') >= 0) return 'free';
-      return 'unknown';
+  /* ===== 码表放云端：兑换成功直接把这条码从云端删掉，谁再兑都查不到 ===== */
+  const STAR_TABLE_PATH = 'starcodes';
+  async function starCloudTable() {
+    const d = await formGet(STAR_TABLE_PATH);
+    if (d && Array.isArray(d.codes)) return d;
+    return { codes: [] };
+  }
+  async function starSafeTable() {
+    try { return await starCloudTable(); }
+    catch (e) {
+      if (String((e && e.message) || e).indexOf('404') >= 0) return { codes: [] };
+      throw e;
     }
   }
-  async function starVoidPost(code, info, noQueue) {
-    try {
-      await formPost(starVoidPath(code), Object.assign({ code: code, at: Date.now(), by: __scopeKey || 'guest', src: STAR_VOID_SRC }, info || {}));
-      return true;
-    } catch (e) {
-      if (!noQueue) {
-        try {
-          let q = JSON.parse(localStorage.getItem('starVoidPending') || '[]');
-          if (!Array.isArray(q)) q = [];
-          if (q.indexOf(code) < 0) q.push(code);
-          localStorage.setItem('starVoidPending', JSON.stringify(q.slice(-50)));
-        } catch (e2) { }
-      }
-      return false;
-    }
+  async function starLookup(code) {
+    const t = await starSafeTable();
+    return t.codes.find(x => x && normalizeStarCode(x.code) === code && x.enabled !== false) || null;
   }
-  async function starVoidFlush() {
-    let q = [];
-    try { q = JSON.parse(localStorage.getItem('starVoidPending') || '[]'); } catch (e) { q = []; }
-    if (!Array.isArray(q) || !q.length) return;
-    const left = [];
-    for (let i = 0; i < q.length; i++) {
-      const ok = await starVoidPost(q[i], { retry: true }, true);
-      if (!ok) left.push(q[i]);
+  // 先删后发：云端把这条删掉并回读确认，确认没了才发货
+  async function starConsumeCode(code) {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      let t;
+      try { t = await starSafeTable(); } catch (e) { continue; }
+      const before = t.codes.length;
+      t.codes = t.codes.filter(x => !x || normalizeStarCode(x.code) !== code);
+      if (t.codes.length === before) return 'gone';
+      t.updated = Date.now();
+      t.format = 2;
+      try { await formPost(STAR_TABLE_PATH, t); } catch (e) { continue; }
+      try {
+        const chk = await formGet(STAR_TABLE_PATH);
+        if (chk && Array.isArray(chk.codes) && chk.codes.some(x => x && normalizeStarCode(x.code) === code)) continue;
+      } catch (e) { }
+      return 'ok';
     }
-    try { localStorage.setItem('starVoidPending', JSON.stringify(left)); } catch (e) { }
-  }
-  // 兑换前必须先联网确认这个码还没被核销
-  async function starVoidGate(code) {
-    const st = await starVoidState(code);
-    if (st === 'used') { alert('这个兑换码已经被使用过并在云端作废了，请换一个'); return false; }
-    if (st === 'unknown') { alert('无法连接核销服务，请检查网络后再试\n（兑换成功会在云端作废，所以必须先联网确认）'); return false; }
-    return true;
+    return 'fail';
   }
   async function applyStarCode(code, pack) {
     const inp = document.getElementById('star-code-input');
@@ -8610,15 +8614,16 @@ const panel = document.getElementById('game-' + gid);
     const n = Math.floor(Number(pack.coins) || 0);
     if (n <= 0) { alert('兑换码面额异常，请联系作者'); return; }
     if (!confirm('兑换「' + (pack.label || (n + ' 星币')) + '」，确定吗？')) return;
-    if (!(await starVoidGate(code))) return;
+    const r = await starConsumeCode(code);
+    if (r === 'gone') { alert('这个兑换码刚刚已经被使用过了，请换一个'); return; }
+    if (r !== 'ok') { alert('网络异常，兑换码还没被扣掉，请稍后重试'); return; }
     addStarCoins(n);
     used.push(code);
     try { localStorage.setItem('usedStarCodes', JSON.stringify(used.slice(-100))); } catch (e) { }
     refreshStarUI();
     playSuccess();
     if (inp) inp.value = '';
-    const voided = await starVoidPost(code, { kind: 'star', amount: n });
-    alert('兑换成功，已到账 ' + n + ' 星币\n当前余额：' + starBalanceText() + (voided ? '\n该兑换码已在云端作废' : '\n（云端作废暂未成功，联网后会自动补上）'));
+    alert('兑换成功，已到账 ' + n + ' 星币\n当前余额：' + starBalanceText() + '\n该兑换码已从云端删除，无法再次使用');
   }
   async function applyTicketCode(code, payload) {
     const inp = document.getElementById('star-code-input');
@@ -8629,64 +8634,54 @@ const panel = document.getElementById('game-' + gid);
     const n = Math.floor(Number(payload.tickets) || 0);
     if (n <= 0) { alert('兑换码面额异常，请联系作者'); return; }
     if (!confirm('兑换「抽奖券 ' + n + ' 张」，确定吗？')) return;
-    if (!(await starVoidGate(code))) return;
+    const r = await starConsumeCode(code);
+    if (r === 'gone') { alert('这个兑换码刚刚已经被使用过了，请换一个'); return; }
+    if (r !== 'ok') { alert('网络异常，兑换码还没被扣掉，请稍后重试'); return; }
     addLotteryTicket(n);
     used.push(code);
     try { localStorage.setItem('usedStarCodes', JSON.stringify(used.slice(-100))); } catch (e) { }
     refreshStarUI();
     playSuccess();
     if (inp) inp.value = '';
-    const voided = await starVoidPost(code, { kind: 'ticket', amount: n });
-    alert('兑换成功，已到账抽奖券 ' + n + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张' + (voided ? '\n该兑换码已在云端作废' : '\n（云端作废暂未成功，联网后会自动补上）'));
+    alert('兑换成功，已到账抽奖券 ' + n + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张\n该兑换码已从云端删除，无法再次使用');
   }
-  function redeemStarCode() {
+  async function redeemStarCode() {
     if (starRedeemBusy) return;
     const inp = document.getElementById('star-code-input');
     const raw = (inp && inp.value || '').trim();
     const code = normalizeStarCode(raw);
     if (!code) { alert('先粘贴兑换码'); return; }
+    if (!__scopeKey) { alert('游客模式不能兑换，请先登录账号'); return; }
     starRedeemBusy = true;
     gameToast('正在校验兑换码…');
-    const localOnly = () => {
-      const pack = STAR_CODE_FALLBACK[code];
-      if (!pack) { alert('兑换码无效，请核对后再试'); return; }
-      applyStarCode(code, pack);
-    };
-    const sources = [STAR_CODE_URL].concat(STAR_CODE_FALLBACKS || []);
-    const tryOne = (i) => fetch(sources[i] + '?t=' + Date.now(), { cache: 'no-store' })
-      .then(r => { if (!r.ok) throw new Error('http'); return r.json(); })
-      .then(d => {
-        const list = Array.isArray(d) ? d : (d && Array.isArray(d.codes) ? d.codes : []);
-        const pack = list.find(x => x && normalizeStarCode(x.code) === code && x.enabled !== false);
-        if (!pack) { alert('兑换码无效或已停用，请核对后再试'); return; }
-        if (pack.onlyVC && Number(pack.onlyVC) !== APP_BUILD) { alert('这个兑换码不适用于当前版本'); return; }
-        if (pack.minVC && APP_BUILD < Number(pack.minVC)) { alert('这个兑换码需要更新到新版本后才能使用'); return; }
-        if (pack.maxVC && APP_BUILD > Number(pack.maxVC)) { alert('这个兑换码已过期'); return; }
-        // 绑定兑换人的码：只有被指定的账号能解开
-        if (pack.p || pack.payload) {
-          const payload = starDecodePayload(pack);
-          if (!payload) {
-            alert('这个兑换码不是发给当前账号的，无法使用\n兑换码与账号绑定，转发给别人或换号都无效');
-            return;
-          }
-          if (payload.minVC) { alert('这个兑换码需要更新到 v' + payload.minVC + ' 以上才能使用'); return; }
-          if (payload.expired) { alert('这个兑换码已过期'); return; }
-          if (Number(payload.tickets) > 0 && !(Number(payload.coins) > 0)) {
-            applyTicketCode(code, payload);
-            return;
-          }
-          applyStarCode(code, { coins: payload.coins, label: payload.label });
+    try {
+      const pack = await starLookup(code);
+      if (!pack) { alert('兑换码无效或已被使用，请核对后再试'); return; }
+      if (pack.onlyVC && Number(pack.onlyVC) !== APP_BUILD) { alert('这个兑换码不适用于当前版本'); return; }
+      if (pack.minVC && APP_BUILD < Number(pack.minVC)) { alert('这个兑换码需要更新到新版本后才能使用'); return; }
+      if (pack.maxVC && APP_BUILD > Number(pack.maxVC)) { alert('这个兑换码已过期'); return; }
+      // 绑定兑换人的码：只有被指定的账号能解开
+      if (pack.p || pack.payload) {
+        const payload = starDecodePayload(pack);
+        if (!payload) {
+          alert('这个兑换码不是发给当前账号的，无法使用\n兑换码与账号绑定，转发给别人或换号都无效');
           return;
         }
-        applyStarCode(code, pack);
-      })
-      .catch(e => {
-        if (i + 1 < sources.length) return tryOne(i + 1);
-        throw e;
-      });
-    tryOne(0)
-      .catch(() => localOnly())
-      .finally(() => { starRedeemBusy = false; });
+        if (payload.minVC) { alert('这个兑换码需要更新到 v' + payload.minVC + ' 以上才能使用'); return; }
+        if (payload.expired) { alert('这个兑换码已过期'); return; }
+        if (Number(payload.tickets) > 0 && !(Number(payload.coins) > 0)) {
+          await applyTicketCode(code, payload);
+          return;
+        }
+        await applyStarCode(code, { coins: payload.coins, label: payload.label });
+        return;
+      }
+      await applyStarCode(code, pack);
+    } catch (e) {
+      alert('无法连接兑换服务，请检查网络后再试');
+    } finally {
+      starRedeemBusy = false;
+    }
   }
   const SW_QUICK_DEFAULT = ['soldier', 'shield', 'archer', 'catapult', 'burrower', 'breaker'];
   const SW_ARMORY_CATS = [
@@ -19840,8 +19835,6 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
       }, hold);
     }
     try { startNetworkGuard(); } catch (e) { }
-    // 补写上次没写成功的云端核销
-    setTimeout(function () { try { starVoidFlush(); } catch (e) { } }, 3000);
     // 热更心跳：跑通业务层后回执，连续 3 次启动未回执原生会自动回退
     try { if (hotBridge() && typeof window.AndroidBridge.hotConfirm === 'function') window.AndroidBridge.hotConfirm(hotCurrentId()); } catch (e) { }
 

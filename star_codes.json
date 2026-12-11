@@ -1,24 +1,5 @@
 {
   "updated": "2026-12-11",
-  "codes": [
-    {
-      "code": "DHA4JPSBMSUFQ9",
-      "p": "GENRWwsPSxoJUlJWHRAKUAQAVUMKQQEABkLX/v2HiLdDGBRWFAsGQxRZFnAlBFRVUSAKAiVVXXJ4UXYSGkAPAxEWCwkGCgZaBlUCUgpRXAZO",
-      "enabled": true,
-      "note": "韩奕辰_2-4"
-    },
-    {
-      "code": "DHZ3HZ3C8ZAPGT",
-      "p": "GEAJQ18ERERYFH9Re3YlUnIDB3p8JwEABQUWGBRYAEZBC1JSXFRdBgFQDwcBBwlPEURQW15XF0RDXFAVR11XWlEJFQ0b07OIgJehgbDdFwMZ0dnGGhg=",
-      "enabled": true,
-      "note": "陈珂_外寝409"
-    },
-    {
-      "code": "DHCFZZZBPDP7ZY",
-      "p": "GENdQwwEShoJQSYgBgdWBSBcCSIGW3ZxAiMTSkALUUJDDgcOWlNaBgZRAgFVAlNJRxJaUQ0GEUcbXwIcFA4HAABYEwIT1bre1MCkgbDZRQMT3Y/BREs=",
-      "enabled": true,
-      "note": "韩奕辰_2-4"
-    }
-  ],
-  "format": "v2：条目只有 code + p（用账号 key 派生密钥加密的载荷），只有被指定账号能解开；enabled=false 可停用"
+  "codes": [],
+  "format": "v3：码表已迁到云端（MantleDB path starcodes），兑换成功后该条会被直接删除；此文件仅作历史备份，客户端不再读取"
 }
