@@ -3429,7 +3429,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211j";
+  const HOT_PKG_ID = "20261211k";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5378,7 +5378,7 @@ document.getElementById('settings-bed').innerText = bed;
       <div class="gcfg-head" style="margin-top:14px;">🎟️ 兑换码（绑定账号）</div>
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">生成的码只能被指定账号兑换，转发给别人或换号都无效。把「兑换码」发给对方，把「条目」追加到 star_codes.json 的 codes 里。</div>
       <div class="gcfg-row"><span>发给</span><span><select id="adm-code-user" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;">${opts}</select></span></div>
-      <div class="gcfg-row"><span>类型</span><span><select id="adm-code-type" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"><option value="star">星币</option><option value="ticket">抽奖券</option></select></span></div>
+      <div class="gcfg-row"><span>类型</span><span><select id="adm-code-type" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"><option value="star">星币</option><option value="ticket">抽奖券</option><option value="pub_star">公共码 · 星币（先抢先得）</option><option value="pub_ticket">公共码 · 抽奖券（先抢先得）</option></select></span></div>
       <div class="gcfg-row"><span>数量</span><span><input id="adm-code-coins" type="number" min="1" step="1" value="100" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
       <div class="gcfg-row"><span>有效天数</span><span><input id="adm-code-days" type="number" min="0" step="1" value="0" placeholder="0=长期" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
       <button class="btn btn-small" onclick="adminGenStarCode()" style="width:100%;margin:8px 0;">生成兑换码</button>
@@ -5453,17 +5453,27 @@ document.getElementById('settings-bed').innerText = bed;
     const coins = Math.floor(Number((document.getElementById('adm-code-coins') || {}).value) || 0);
     const days = Math.floor(Number((document.getElementById('adm-code-days') || {}).value) || 0);
     const box = document.getElementById('adm-code-out');
-    if (!who) { gameToast('先选一个账号'); return; }
-    if (coins <= 0) { gameToast('数量要大于 0'); return; }
     const kind = (document.getElementById('adm-code-type') || {}).value || 'star';
-    const hash = starOwnerHash(who);
-    const payload = kind === 'ticket'
-      ? { tickets: coins, label: '抽奖券 ' + coins + ' 张', owner: hash, iat: Date.now() }
-      : { coins: coins, label: coins + ' 星币', owner: hash, iat: Date.now() };
-    if (days > 0) payload.exp = Date.now() + days * 86400000;
-    const enc = starBytesToB64(starXor(starUtf8(JSON.stringify(payload)), hash));
+    const isPub = kind === 'pub_star' || kind === 'pub_ticket';
+    if (!who && !isPub) { gameToast('先选一个账号'); return; }
+    if (coins <= 0) { gameToast('数量要大于 0'); return; }
     const code = adminRandCode();
-    const entry = { code: code, p: enc, enabled: true, note: who };
+    let entry;
+    if (isPub) {
+      // 公共码：不绑账号，谁先兑到归谁
+      entry = { code: code, pub: true, enabled: true, note: '公共码（先抢先得）' };
+      if (kind === 'pub_ticket') { entry.tickets = coins; entry.label = '全员福利 抽奖券 ' + coins + ' 张'; }
+      else { entry.coins = coins; entry.label = '全员福利 ' + coins + ' 星币'; }
+      if (days > 0) entry.exp = Date.now() + days * 86400000;
+    } else {
+      const hash = starOwnerHash(who);
+      const payload = kind === 'ticket'
+        ? { tickets: coins, label: '抽奖券 ' + coins + ' 张', owner: hash, iat: Date.now() }
+        : { coins: coins, label: coins + ' 星币', owner: hash, iat: Date.now() };
+      if (days > 0) payload.exp = Date.now() + days * 86400000;
+      const enc = starBytesToB64(starXor(starUtf8(JSON.stringify(payload)), hash));
+      entry = { code: code, p: enc, enabled: true, note: who };
+    }
     if (box) box.innerHTML = '<span style="color:#9fe8ff;">正在写入云端码表…</span>';
     let ok = false, errText = '';
     for (let attempt = 0; attempt < 3 && !ok; attempt++) {
@@ -5478,8 +5488,10 @@ document.getElementById('settings-bed').innerText = bed;
       } catch (e) { errText = String((e && e.message) || e); }
     }
     if (box) {
+      const what = kind === 'ticket' || kind === 'pub_ticket' ? (coins + ' 张抽奖券') : (coins + ' 星币');
+      const target = isPub ? '全员公共码（谁先兑到归谁）' : ('发给 ' + who.replace('_', ' · ') + ' 的绑定码');
       box.innerHTML = (ok
-        ? '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已写入云端 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + (kind === 'ticket' ? (coins + ' 张抽奖券') : (coins + ' 星币')) + '码（兑一次后自动从云端删除）</div>'
+        ? '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已写入云端 · ' + target + ' · ' + what + '（兑一次后自动从云端删除）</div>'
         : '<div style="color:#ff9b9b;font-weight:700;margin-bottom:6px;">⚠️ 写入云端失败：' + formEsc(errText) + '</div><div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">下面这条勉强可用，需要手动补进云端码表：</div>')
         + '<div style="font-family:monospace;font-size:14px;color:#ffd76a;word-break:break-all;margin-bottom:6px;">' + code + '</div>'
         + '<div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">条目 JSON（备用）：</div>'
@@ -8777,6 +8789,7 @@ const panel = document.getElementById('game-' + gid);
         const n = Math.floor(Number(pack.coins) || 0);
         const t = Math.floor(Number(pack.tickets) || 0);
         if (n <= 0 && t <= 0) { alert('兑换码面额异常，请联系作者'); return; }
+        if (pack.exp && Date.now() > Number(pack.exp)) { alert('这个公共码已过期'); return; }
         const label = pack.label || (n > 0 ? n + ' 星币' : '抽奖券 ' + t + ' 张');
         if (!confirm('这是拼手速公共码：' + label + '\n只有一个人能兑到，确认后码立即作废。\n\n现在就抢？')) return;
         gameToast('正在抢占…');

@@ -1,13 +1,13 @@
 {
-  "hot": "20261211j",
-  "sha": "3e84ddb135d3f6c21aa15f4e4525366617276cddacbd4672a370fa5e56f5f4cf",
-  "sig": "ChOTjiUHdCI1c+JzQTRGBz/lGjsrGgllp7fT4ZfaaoXXtu3DOM7tu4a8SwWwG1QwJ9QZ5bOFFKbT9CMX0yLFQUfiZ4Iy6O3WsQLTZLgN0DjBk6QFb4UuF+4xLBmGaPjDeSlnkzin31vGopuXFYh7d7ra/FfHXq+OGfkTqpEI5O2vG933oZ3boiBNgu9IGXMO9njoGcMmhJm2a5fVrZZ3fbvOe/D+hz/awmPXXN5cnOZe1IbsXHSH8cc1011fDxPtwocyC780b1oJUiCvuMTuZSThnNnW/sg5stKuUC2Qz2SG20JjH7Ncpem7lO9YUnbN5moAADJEMXhrSnj6ZpByUw==",
+  "hot": "20261211k",
+  "sha": "ac717eacf312360cf5b7ee1218993d0f6ebd0ab81ecda96898ca97da2101292e",
+  "sig": "kuEbfsN+LkLjRH5SO5J8S2HpH8mWJKu7SBlwHw18NVR7yHrr6BbOmHqfSzKivHPryCa2dvt+jSAVXdSGjLWgJYjjiaxLG7wMHeFCCPnLfr/14evFtYUN1+9BIRuytpOqR0XV2bFtzrDlVxSzbzF4XNcGddJsXBqfk7h9uBvP1bE8xqd3zn/sCWcNKPra1yQHrlix0IgfItlN2JCt9WBOxXrnSAnN91EErzbBtDaXiZ33kRx0KamitVIU4TwncaiR0ECe2mVCAwbq9DrVp72Z14N/2dfRcqa9JeslQn1qYT6MbrPX0I/owbjd4VPFtCx4f4C0LkpT6Fc9zbbjPVLrOA==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211j.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211j.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211j.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211j.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211k.html"
   ],
-  "notes": "公共拼手速码：不绑账号，谁先抢到归谁，抢到即从云端删除"
+  "notes": "管理员面板可直接生成公共码（星币/抽奖券，先抢先得）"
 }
