@@ -1,13 +1,13 @@
 {
-  "hot": "20261211l",
-  "sha": "c82e2ca25836e23cd88a8a102bb0ec4614a0b02eca10bf91f3bc243d42d24a27",
-  "sig": "DrXeRuBe//G/GAUW4Xhs1dt0SsGVqwuPxRpcnYzHVUCxOu9E106ajmgfhGqLZp57kybTOVQWxYcuxRMbQW0MD3+uBO5A2bo7J1b0sec6PaY/hIMdk0TMmu1roFQw8dCRh7CowKGvSQpOpPPDBwRaxnppDqzaEj4naqCpx4ns3dsOmmIHb21nxReUu0hAwwC3e/L3ftZViKnrFEbVBpqUBa2FP7WIEkswNEXQEZSJRCDzvdrtag3IKPHTrOCd4CqXdlEVXqpyl9KR21mCUd4I3NZE3U57kxbXZc7FJZx6f1du1oH8V2NETj/FQ/FjLHphtd6EYn5woWxiiyygDuajbg==",
+  "hot": "20261211m",
+  "sha": "4f75842f76acb0a56797a5fd862562861fab04145fa7a0f627af7fc1ff008199",
+  "sig": "gYRxi/vp35Z9g052PBI7G0HLo9ckGcg+fOMFIDb2DpmZ1qa10U2BMKG6F0aJ9VupdQCqXxbKN9QKEzHILaB8V48wRJhoyCPDhuNpFolxB/W9TXqCq2epUKTpwm7B1w6V8peujpcTrBXxR/S1Ekgm7xDkiOfhoRD5G6aG/1jO11NHKIMRaJ7mkRXxGmkApZdIwTIVMwu+JlBjD0ttaYWKwj3Rv3xyWKdIKoul5r0mQsz5PvIyBICyyl1hyI07nppnetYhHJBGGbEKv7EZiDi/PaCfqEV/WTJKiRouvb1E4nFmnlLAYlqu3TEFVdAHOMU0Qe7PMYTmo5ShVHbcBTW/rw==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211l.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html"
   ],
-  "notes": "管理助手考核升级：40题库随机+选项打乱+90分及格+每天3次"
+  "notes": "驳回自动发重考邮件，新增核心考核框架与实习助手身份"
 }
