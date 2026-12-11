@@ -5,11 +5,11 @@
   "build": 465,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/aNQGCgxpjd",
+  "downloadUrl": "https://aka.doubaocdn.com/s/zM6h3xIko8",
   "urls": [
     "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.9.apk",
     "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.9.apk",
-    "https://aka.doubaocdn.com/s/aNQGCgxpjd"
+    "https://aka.doubaocdn.com/s/zM6h3xIko8"
   ],
-  "notes": "5.2.9（465）：新增「管理助手考核」——个人设置里 10 题答对 8 题（80 分）后可提交申请，管理员在面板里审批，通过后身份下方显示「管理助手」（暂不附带管理权限）。强制更新。"
+  "notes": "5.2.9（465）：新增「管理助手考核」——10 题答对 8 题（80 分）后可提交申请，管理员审批，通过后身份下方显示「管理助手」（暂不附带管理权限）；版本检查加时间戳，避免镜像缓存旧清单。强制更新。"
 }
