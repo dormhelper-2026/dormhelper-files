@@ -1,14 +1,15 @@
 {
-  "latest": "5.2.6",
-  "versionName": "5.2.6",
-  "build": 462,
-  "downloadUrl": "https://aka.doubaocdn.com/s/0HWLJ5Gdk3",
-  "urls": [
-    "https://aka.doubaocdn.com/s/0HWLJ5Gdk3",
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.6.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.6.apk"
-  ],
-  "mode": "native",
+  "latest": "5.2.7",
+  "version": "5.2.7",
+  "versionName": "5.2.7",
+  "build": 463,
   "force": true,
-  "notes": "5.2.6 强制更新：奖励邮件（星币/体验卡）统一改为手动领取；体验卡不再自动到账。"
+  "mode": "native",
+  "downloadUrl": "https://aka.doubaocdn.com/s/NPijtfmfsm",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.7.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.7.apk",
+    "https://aka.doubaocdn.com/s/NPijtfmfsm"
+  ],
+  "notes": "5.2.7（463）：帧率档位新增 90 帧与 165 帧，现为 30 / 60 / 90 / 120 / 144 / 165 六档；其余玩法与数值不变。强制更新。"
 }
