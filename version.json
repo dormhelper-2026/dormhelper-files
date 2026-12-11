@@ -1,15 +1,15 @@
 {
-  "latest": "5.2.7",
-  "version": "5.2.7",
-  "versionName": "5.2.7",
-  "build": 463,
+  "latest": "5.2.8",
+  "version": "5.2.8",
+  "versionName": "5.2.8",
+  "build": 464,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/NPijtfmfsm",
+  "downloadUrl": "https://aka.doubaocdn.com/s/c6UCDc0Irz",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.7.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.7.apk",
-    "https://aka.doubaocdn.com/s/NPijtfmfsm"
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.8.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.8.apk",
+    "https://aka.doubaocdn.com/s/c6UCDc0Irz"
   ],
-  "notes": "5.2.7（463）：帧率档位新增 90 帧与 165 帧，现为 30 / 60 / 90 / 120 / 144 / 165 六档；其余玩法与数值不变。强制更新。"
+  "notes": "5.2.8（464）：新增“智能帧率”档，按场景自动调度——静态页 60 帧、小游戏最高 90 帧、火柴人战争/我的世界上限拉满，屏幕撑不住自动降档，最低 30 帧、最高不超过手机刷新率。强制更新。"
 }
