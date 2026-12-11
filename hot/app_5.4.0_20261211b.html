@@ -19806,10 +19806,12 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
       if (pText) pText.innerText = '正在检测版本更新…';
       if (currentTheme === 'bagua') window.__baguaChecking = true;
       if (currentTheme === 'bagua' && window.__baguaLoader) { try { window.__baguaLoader.set(92, 'checking'); } catch (e) { } }
-      const hotStarted = await (async function () {
+      // 热更清单与版本清单并行取，避免串行拖慢启动
+      const hotPromise = (async function () {
         try { return await hotTryUpdate(); } catch (e) { return false; }
       })();
       const checkOk = await runBootUpdateCheck();
+      const hotStarted = await hotPromise;
       const finishAfterNetwork = async () => {
         const ok = await probeNetworkAvailable(5000);
         if (!ok) return false;
