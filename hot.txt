@@ -1,13 +1,13 @@
 {
-  "hot": "20261211p",
-  "sha": "29482a64b62454df53024fd2dbedd801646eb0077b8e7dca4a1b34d22d07d786",
-  "sig": "XdQZlB+Kk6u7UWBmedCHV75/Jy/2bEis4xygs40uQ3Eqnxc69JN6IkYJb0ehLuRCzsu1ypKtUO7kweTrY37lPAvNkv/J5EAfnu9TVtnC5WuM9b+1fWPVq5nKE5Y18NW0QAI3UcCyRNkR0KJix1W9eARPVM+2T7QCKJO2p1D1pfqjF4LNVDOaTg11DlKZ+/XQ6fNNnw+i8n4Lt52C+m88HKmdiVfe8S4iXUCWPVyNGYUUuqNbRM+c0JAJK0GWtn8RJeHA9GTFyQycrlKJizOGwpAY8GG0Udf+xdKuo0+ei5CKyHiy6pbM9/qkzA46y3awZlKu50AIGg5EyYXN+R0zmg==",
+  "hot": "20261211q",
+  "sha": "2b09e9bf9b0e1397a2f4257257ffbd217542e6900436578b01ca64ec2228b53e",
+  "sig": "ZE3ZfatweG6ExUR18Zzr/79LarrY/OtACPcVBnn8vZH1cyN7DewHTIXb0xSWb+LWLHt2Sc+gBBWZl2FQ9Ym2iYa2JBQKLbw5l1M+FhSjQxld66JvUlsCoL8iQM9L9g0MBPB76/lObNc860Q5hdYywRWvfjspmxl0N+0wkkfQ7ZX8Ogs3rjiG/FPrDO89zg6XYEn3S6HgAUnEdnhpYCuYVkn/ZFKcd78EbHNYUE7KDWBIM0Nu0OU1Ovt5Y11BBkOJt/u24Y4dK1EiiluE4Fq/f8f5hyo4jK8iX8J/tE9hAs0ffbVWFlWKFiBgyxBn9TSUeTaEOtJJvrISHB+HIJHI9w==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211p.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211q.html"
   ],
-  "notes": "核心考核20题上线：逐题解锁、四种题型、80分及格"
+  "notes": "核心考核及格线恢复 60 分，20 题仍逐题解锁"
 }
