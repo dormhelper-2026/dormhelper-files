@@ -3430,7 +3430,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211m";
+  const HOT_PKG_ID = "20261211n";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16070,6 +16070,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
   const ASST_CORE_QS = [];
   const ASST_CORE_PULL = 20;
   const ASST_CORE_PASS = 60;
+  const ASST_APPLY_MAX = 3; // 一个人最多申请 3 次，超过后永久不可申请
   function asstCoreReady() { return ASST_CORE_QS.length >= ASST_CORE_PULL; }
   const ASST_QS = [
     { q: '奖励邮件里的星币、体验卡怎样才能到账？', o: ['打开邮件就自动到账', '必须点邮件里的“领取”按钮', '第二天自动补发', '需要管理员当面发放'], a: 1 },
@@ -16113,7 +16114,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     { q: '敌方会不会获得称号带来的属性加成？', o: ['会，和我方一样', '不会，只有我方有称号加成', '只在 Boss 关会', '随机获得'], a: 1 },
     { q: '管理员在云端快照面板点“清重复”时，会删掉哪些？', o: ['所有记录', '只删 1~2★ 的重复项', '连 4~5★ 一起删', '只删 5★'], a: 1 }
   ];
-  let asstState = { status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0 };
+  let asstState = { status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0, applyCount: 0, coreBest: 0, coreTries: 0, coreAt: 0 };
   let asstAnswers = [];
   let asstPaper = [];
   let asstResult = null;
@@ -16126,16 +16127,18 @@ pCanvas.addEventListener('pointerdown',launchPin);
   function asstLoadLocal() {
     try {
       const d = JSON.parse(LS.getItem(asstLocalKey()) || 'null');
-      if (d && typeof d === 'object') asstState = Object.assign({ status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0 }, d);
+      if (d && typeof d === 'object') asstState = Object.assign({ status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0, applyCount: 0, coreBest: 0, coreTries: 0, coreAt: 0 }, d);
     } catch (e) { }
   }
   function asstSaveLocal() { try { LS.setItem(asstLocalKey(), JSON.stringify(asstState)); } catch (e) { } }
   function asstIsApproved() { return asstState.status === 'approved'; }
   // 权限位先留着：以后要放权时在这里加条目即可
   function assistantCan() { return false; }
+  function asstApplyLeft() { return Math.max(0, ASST_APPLY_MAX - (Number(asstState.applyCount) || 0)); }
   function asstStatusText() {
     if (asstState.status === 'approved') return '管理助手';
     if (asstState.status === 'intern') return '实习助手';
+    if (asstState.status === 'core') return '待核心考核';
     if (asstState.status === 'pending') return '待审核';
     if (asstState.status === 'rejected') return '未通过';
     return (asstState.best >= ASST_PASS_LINE) ? '可提交申请' : '未参加';
@@ -16144,6 +16147,12 @@ pCanvas.addEventListener('pointerdown',launchPin);
     if (asstState.status === 'approved') return '管理助手';
     if (asstState.status === 'intern') return '实习助手';
     return '';
+  }
+  function asstCoreMailBody() {
+    return '你提交的管理助手考核申请已经通过审核。\n\n' +
+      '下一步是「核心考核」：满分 100，达到 60 分即通过，通过后直接成为实习助手；不到 60 分本次机会失效，需要重新完成管理助手考核并再次申请。\n\n' +
+      '注意：一个人最多申请 3 次，用完就不能再申请了。\n\n' +
+      '入口：我的 → 管理助手考核 → 核心考核。';
   }
   function asstSendMail(toKeys, title, body) {
     const id = 'asst' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
@@ -16179,7 +16188,10 @@ pCanvas.addEventListener('pointerdown',launchPin);
         asstState.at = Number(d.at) || 0;
         asstState.by = d.by || '';
         asstState.decidedAt = Number(d.decidedAt) || 0;
+        asstState.applyCount = Number(d.applyCount) || 0;
+        asstState.coreTries = Number(d.coreTries) || 0;
         if (Number(d.best) > asstState.best) asstState.best = Number(d.best) || 0;
+        if (Number(d.coreBest) > asstState.coreBest) asstState.coreBest = Number(d.coreBest) || 0;
       }
       asstSaveLocal();
       asstApplyToUI();
@@ -16221,16 +16233,23 @@ pCanvas.addEventListener('pointerdown',launchPin);
     let html = '';
     html += '<div style="font-size:13px;color:#c9d8ea;line-height:1.75;margin-bottom:10px;">' +
       '共 10 题，每题 10 分；题目从 40 道题库随机抽、选项顺序也随机打乱，答对 9 题（90 分）才能提交申请。<br>' +
-      '管理助手是身份标识，暂不附带管理员权限；权限以后开放时会单独说明。' +
+      '提交后由管理员审核，通过审核还要参加核心考核，核心考核 ' + ASST_CORE_PASS + ' 分以上直接成为实习助手；不到 ' + ASST_CORE_PASS + ' 分本次机会失效。每人最多申请 ' + ASST_APPLY_MAX + ' 次。<br>' +
+      '实习助手 / 管理助手目前都只是身份标识，暂不附带管理员权限。' +
       '</div>';
-    html += '<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:13px;color:#9fb0c9;">当前状态 ' + chip +
-      (asstState.best ? '<span> · 历史最好成绩 ' + asstState.best + '/10</span>' : '') + '</div>';
+    html += '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:13px;color:#9fb0c9;">当前状态 ' + chip +
+      (asstState.best ? '<span> · 历史最好成绩 ' + asstState.best + '/10</span>' : '') +
+      '<span> · 剩余申请机会 ' + asstApplyLeft() + '/' + ASST_APPLY_MAX + '</span></div>';
     if (st === 'approved') {
       html += '<div style="font-size:13px;color:#5fe3c0;line-height:1.8;margin-bottom:10px;">你已经是管理助手，身份会显示在个人页身份下方。</div>';
       html += '<button class="btn" style="width:100%;" onclick="closeAssistantExam()">知道了</button>';
     } else if (st === 'intern') {
       html += '<div style="font-size:13px;color:#9fe8ff;line-height:1.8;margin-bottom:10px;">你现在是实习助手。表现没问题的话，管理员之后会把你转成管理助手。</div>';
       html += '<button class="btn" style="width:100%;" onclick="closeAssistantExam()">知道了</button>';
+    } else if (st === 'core') {
+      html += '<div style="font-size:13px;color:#ffd76a;line-height:1.8;margin-bottom:10px;">管理助手考核已通过审核。接下来完成核心考核：达到 ' + ASST_CORE_PASS + ' 分直接成为实习助手，不到 ' + ASST_CORE_PASS + ' 分本次机会失效。</div>';
+      html += asstCoreReady()
+        ? '<button class="btn" style="width:100%;margin-bottom:8px;" onclick="asstStartCorePaper()">🧪 开始核心考核</button>'
+        : '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;margin-bottom:8px;">核心考核题目还没配置好，等管理员发布后再来。</div>';
     } else if (st === 'pending') {
       html += '<div style="font-size:13px;color:#ffd76a;line-height:1.8;margin-bottom:10px;">申请已提交，等待管理员审批。审批通过后身份会自动生效。</div>';
       html += '<button class="btn btn-small" style="width:100%;margin-bottom:8px;" onclick="asstSync(false)">🔄 刷新审批状态</button>';
@@ -16246,15 +16265,22 @@ pCanvas.addEventListener('pointerdown',launchPin);
         ? '<button class="btn" style="width:100%;" onclick="asstStartPaper()">开始考核</button>'
         : '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">今天的次数用完了，明天再来</button>';
     }
-    // 核心考核入口（题目配置好之前只显示说明）
-    html += '<div style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);">' +
-      '<div style="font-size:13px;color:#ffd76a;font-weight:700;margin-bottom:6px;">🧪 核心考核（实习助手）</div>' +
-      '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">通过核心考核并拿到 60 分以上，就能进入实习助手阶段；之后表现合格可以由管理员转为管理助手。' +
-      (asstState.coreBest ? '<br>历史最好成绩 ' + asstState.coreBest + ' 分' : '') + '</div>' +
-      (asstCoreReady()
-        ? '<button class="btn btn-small" style="width:100%;" onclick="asstStartCorePaper()">开始核心考核</button>'
-        : '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">核心考核题目还没配置好，等管理员发布考核邮件后再来。</div>') +
-      '</div>';
+    // 核心考核：只对已通过基础考核的人开放
+    const coreOpen = asstState.best >= ASST_PASS_LINE || st === 'intern' || st === 'approved';
+    if (coreOpen) {
+      html += '<div style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);">' +
+        '<div style="font-size:13px;color:#ffd76a;font-weight:700;margin-bottom:6px;">🧪 核心考核（实习助手）</div>' +
+        '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">核心考核 60 分以上直接成为实习助手；不到 60 分本次机会失效，要重新完成管理助手考核并再次申请（每人最多 3 次）。' +
+        (asstState.coreBest ? '<br>历史最好成绩 ' + asstState.coreBest + ' 分' : '') + '</div>' +
+        (asstCoreReady()
+          ? '<button class="btn btn-small" style="width:100%;" onclick="asstStartCorePaper()">开始核心考核</button>'
+          : '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">题目还没配置好，等管理员发布考核邮件后再来。</div>') +
+        '</div>';
+    } else {
+      html += '<div style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);">' +
+        '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">🔒 核心考核（实习助手）在通过上面的基础考核后开放。</div>' +
+        '</div>';
+    }
     box.innerHTML = html;
   }
   function asstShuffle(arr) {
@@ -16359,22 +16385,119 @@ pCanvas.addEventListener('pointerdown',launchPin);
     html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="renderAssistantHome()">返回</button>';
     box.innerHTML = html;
   }
+  /* ---------- 核心考核：60 分通过直接成为实习助手，不到 60 本次机会失效 ---------- */
+  let corePaper = [];
+  let coreAnswers = [];
+  let coreResult = null;
+  function asstStartCorePaper() {
+    if (!asstCoreReady()) { alert('核心考核题目还没配置好，等管理员发布'); return; }
+    if (asstState.status !== 'core') { alert('先通过管理助手考核审核，才能参加核心考核'); return; }
+    const pool = asstShuffle(ASST_CORE_QS.slice());
+    corePaper = pool.slice(0, ASST_CORE_PULL).map(function (item) {
+      const idx = asstShuffle(item.o.map(function (_, i) { return i; }));
+      return { q: item.q, o: idx.map(function (i) { return item.o[i]; }), a: idx.indexOf(item.a) };
+    });
+    coreAnswers = new Array(corePaper.length).fill(-1);
+    coreResult = null;
+    renderCorePaper();
+  }
+  function renderCorePaper() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    let html = '<div style="font-size:12px;color:#9fb0c9;margin-bottom:10px;">核心考核 · 共 ' + corePaper.length + ' 题，满分 100，达到 ' + ASST_CORE_PASS + ' 分即通过并直接成为实习助手；不到 ' + ASST_CORE_PASS + ' 分本次机会失效。</div>';
+    corePaper.forEach(function (item, qi) {
+      html += '<div class="asst-q"><div class="asst-q-title">' + (qi + 1) + '. ' + formEsc(item.q) + '</div>';
+      item.o.forEach(function (op, oi) {
+        html += '<div class="asst-opt" id="core-opt-' + qi + '-' + oi + '" onclick="asstCorePick(' + qi + ',' + oi + ')">' +
+          String.fromCharCode(65 + oi) + '. ' + formEsc(op) + '</div>';
+      });
+      html += '</div>';
+    });
+    html += '<div class="msg" id="core-exam-msg" style="font-size:12px;color:#ff9b9b;min-height:16px;margin-bottom:6px;"></div>';
+    html += '<button class="btn" style="width:100%;margin-bottom:8px;" onclick="asstSubmitCorePaper()">提交核心考核</button>';
+    html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">取消</button>';
+    box.innerHTML = html;
+  }
+  function asstCorePick(qi, oi) {
+    coreAnswers[qi] = oi;
+    const item = corePaper[qi];
+    item.o.forEach(function (_, k) {
+      const el = document.getElementById('core-opt-' + qi + '-' + k);
+      if (el) el.className = 'asst-opt' + (k === oi ? ' on' : '');
+    });
+  }
+  async function asstSubmitCorePaper() {
+    const miss = coreAnswers.filter(function (v) { return v < 0; }).length;
+    const msg = document.getElementById('core-exam-msg');
+    if (miss > 0) { if (msg) msg.innerText = '还有 ' + miss + ' 题没选，先选完再提交。'; return; }
+    let right = 0;
+    corePaper.forEach(function (item, i) { if (coreAnswers[i] === item.a) right++; });
+    const score = Math.round(right * 100 / corePaper.length);
+    const pass = score >= ASST_CORE_PASS;
+    coreResult = { right: right, total: corePaper.length, score: score, pass: pass };
+    if (score > (Number(asstState.coreBest) || 0)) asstState.coreBest = score;
+    const key = asstAccountKey();
+    const name = (document.getElementById('settings-name') || {}).innerText || '';
+    const bed = (document.getElementById('settings-bed') || {}).innerText || '';
+    try {
+      if (key) {
+        await formPost(asstPathOf(key), {
+          key: key, name: name, bed: bed,
+          status: pass ? 'intern' : 'rejected',
+          score: asstState.best, total: ASST_PULL,
+          coreBest: asstState.coreBest, coreTries: (Number(asstState.coreTries) || 0) + 1,
+          coreAt: Date.now(), decidedAt: Date.now(), by: pass ? '自动通过' : '核心考核未过',
+          applyCount: Number(asstState.applyCount) || 0,
+          appVersion: (typeof APP_VERSION !== 'undefined' ? APP_VERSION : '')
+        });
+      }
+      asstState.coreTries = (Number(asstState.coreTries) || 0) + 1;
+      asstState.status = pass ? 'intern' : 'rejected';
+      asstSaveLocal(); asstApplyToUI();
+    } catch (e) {
+      alert('成绩提交失败，检查网络后再试');
+      return;
+    }
+    renderCoreResult();
+  }
+  function renderCoreResult() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box || !coreResult) return;
+    const pass = coreResult.pass;
+    let html = '<div style="text-align:center;margin:6px 0 14px;">' +
+      '<div style="font-size:34px;font-weight:800;color:' + (pass ? '#5fe3c0' : '#ff9b9b') + ';">' + coreResult.score + ' 分</div>' +
+      '<div style="font-size:13px;color:#9fb0c9;margin-top:4px;">答对 ' + coreResult.right + ' / ' + coreResult.total + ' 题</div></div>';
+    if (pass) {
+      html += '<div style="font-size:13px;color:#5fe3c0;line-height:1.8;margin-bottom:10px;">核心考核通过，你已经是实习助手了。身份会显示在个人页身份下方。</div>';
+    } else {
+      html += '<div style="font-size:13px;color:#ff9b9b;line-height:1.8;margin-bottom:10px;">没到 ' + ASST_CORE_PASS + ' 分，本次机会失效。需要重新完成管理助手考核并再次申请（剩余申请机会 ' + asstApplyLeft() + ' 次）。</div>';
+    }
+    html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">返回</button>';
+    box.innerHTML = html;
+  }
   async function asstSubmitApply() {
     if (asstState.best < ASST_PASS_LINE) { gameToast('先通过考核（90 分）再申请'); return; }
     if (asstState.status === 'pending') { gameToast('申请已提交，等待管理员审批'); return; }
     if (asstState.status === 'approved') { gameToast('你已经是管理助手了'); return; }
+    if (asstState.status === 'intern') { gameToast('你已经是实习助手了'); return; }
+    if (asstState.status === 'core') { gameToast('已通过审核，去完成核心考核就行'); return; }
+    if (asstApplyLeft() <= 0) { alert('你的 ' + ASST_APPLY_MAX + ' 次申请机会已经全部用完，不能再申请了。'); return; }
     const key = asstAccountKey();
     if (!key) { alert('账号信息异常，先重新登录再试'); return; }
     const name = (document.getElementById('settings-name') || {}).innerText || '';
     const bed = (document.getElementById('settings-bed') || {}).innerText || '';
     try {
+      const used = (Number(asstState.applyCount) || 0) + 1;
+      if (!confirm('这是第 ' + used + ' 次申请（共 ' + ASST_APPLY_MAX + ' 次机会）。\n\n提交后要等管理员审核，通过后还要参加核心考核，60 分才算成为实习助手。确定提交吗？')) return;
       await formPost(asstPathOf(key), {
         key: key, name: name, bed: bed,
         score: asstState.best, total: ASST_PULL,
-        status: 'pending', at: Date.now(),
+        status: 'pending', at: Date.now(), applyCount: used,
+        coreBest: asstState.coreBest || 0, coreTries: asstState.coreTries || 0,
         appVersion: (typeof APP_VERSION !== 'undefined' ? APP_VERSION : '')
       });
       asstState.status = 'pending';
+      asstState.applyCount = used;
       asstState.at = Date.now();
       asstSaveLocal(); asstApplyToUI();
       try { playSuccess(); } catch (e) { }
@@ -16396,7 +16519,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
           '• 核心考核满分 100，达到 60 分即算通过\n' +
           '• 通过后可以申请进入「实习助手」阶段\n' +
           '• 实习助手表现合格，之后可以被管理员转为「管理助手」\n' +
-          '• 实习助手目前同样只加身份，不附带管理权限\n\n' +
+          '• 实习助手目前同样只加身份，不附带管理权限\n' +
+          '• 前提：必须先通过基础考核（90 分），核心考核才会开放\n\n' +
           '进「我的 → 管理助手考核 → 核心考核」参加。题目配置好后随时可以考。');
         playSuccess();
         gameToast('核心考核邮件已发给 ' + keys.length + ' 人');
@@ -16450,15 +16574,17 @@ pCanvas.addEventListener('pointerdown',launchPin);
       asstAdminRows.forEach(function (r, i) {
         const d = r.data;
         const st = d.status || 'pending';
-        const chip = '<span class="asst-chip ' + (st === 'intern' ? 'approved' : st) + '">' + (st === 'approved' ? '管理助手' : st === 'intern' ? '实习助手' : st === 'pending' ? '待审核' : '未通过') + '</span>';
+        const chip = '<span class="asst-chip ' + (st === 'intern' || st === 'core' ? 'approved' : st) + '">' + (st === 'approved' ? '管理助手' : st === 'intern' ? '实习助手' : st === 'core' ? '待核心考核' : st === 'pending' ? '待审核' : '未通过') + '</span>';
         const when = r.updatedAt ? new Date(r.updatedAt).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
         html += '<div class="asst-q" style="padding:10px 12px;">' +
           '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
           '<span style="font-size:14px;color:#eaf2ff;font-weight:600;">' + formEsc(d.name || d.key || '未知') + ' · ' + formEsc(d.bed || '') + '</span>' + chip + '</div>' +
-          '<div style="font-size:12px;color:#9fb0c9;margin-top:5px;">得分 ' + (Number(d.score) || 0) + '/' + (Number(d.total) || ASST_PULL) + ' · 提交 ' + when + '</div>' +
+          '<div style="font-size:12px;color:#9fb0c9;margin-top:5px;">得分 ' + (Number(d.score) || 0) + '/' + (Number(d.total) || ASST_PULL) + ' · 第 ' + (Number(d.applyCount) || 1) + '/' + ASST_APPLY_MAX + ' 次申请 · 提交 ' + when + '</div>' +
+          ((Number(d.coreBest) || 0) ? '<div style="font-size:12px;color:#9fb0c9;margin-top:2px;">核心考核最好成绩 ' + Number(d.coreBest) + ' 分</div>' : '') +
           '<div style="display:flex;gap:8px;margin-top:8px;">';
-        if (st !== 'approved') html += '<button class="btn btn-small" style="flex:1;" onclick="asstDecide(' + i + ',\'approved\')">✅ 通过</button>';
+        if (st !== 'approved' && st !== 'core' && st !== 'intern') html += '<button class="btn btn-small" style="flex:1;" onclick="asstDecide(' + i + ',\'approved\')">✅ 通过审核</button>';
         if (st !== 'intern' && st !== 'approved') html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'intern\')">🧪 转实习</button>';
+        if (st !== 'approved') html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'assist\')">🎖 转助手</button>';
         if (st !== 'rejected') html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'rejected\')">✖ 不通过</button>';
         html += '<button class="btn btn-small btn-outline" style="flex:0 0 74px;" onclick="asstDecide(' + i + ',\'delete\')">🗑 删除</button>';
         html += '</div></div>';
@@ -16491,6 +16617,17 @@ pCanvas.addEventListener('pointerdown',launchPin);
       });
       return;
     }
+    if (action === 'assist') {
+      showConfirm('把 ' + who + ' 转为「管理助手」吗？\n\n注意：这会越过核心考核，直接给管理助手身份。', async function () {
+        try {
+          await formPost(row.path, Object.assign({}, d, { status: 'approved', decidedAt: Date.now(), by: '小缘' }));
+          playSuccess(); gameToast('已转为管理助手');
+          await asstSendMail([d.key || ''], '🎖 你已被转为管理助手', '管理员已把你转为「管理助手」。目前只加身份，不附带管理权限。');
+          await loadAssistantApps();
+        } catch (e) { alert('操作失败，检查网络后重试'); }
+      });
+      return;
+    }
     if (action === 'intern') {
       showConfirm('把 ' + who + ' 转为「实习助手」吗？\n\n实习助手只是身份标识，暂时不带任何权限。', async function () {
         try {
@@ -16504,15 +16641,19 @@ pCanvas.addEventListener('pointerdown',launchPin);
       return;
     }
     const ok = action === 'approved';
-    showConfirm((ok ? '确定通过 ' : '确定驳回 ') + who + ' 的申请吗？\n\n' + (ok ? '通过后对方下次同步会看到「管理助手」身份。' : '对方可以重新考核后再申请。'), async function () {
+    showConfirm((ok ? '确定通过 ' : '确定驳回 ') + who + ' 的考核申请吗？\n\n' + (ok ? '通过审核后会给他发一封「核心考核」邮件；核心考核 60 分以上直接成为实习助手，不到 60 分本次机会失效、需要重新考核申请。' : '对方可以重新考核后再申请（每人最多 3 次）。'), async function () {
       try {
         await formPost(row.path, Object.assign({}, d, {
-          status: action,
+          status: ok ? 'core' : 'rejected',
           decidedAt: Date.now(),
           by: '小缘'
         }));
         playSuccess();
-        gameToast(ok ? '已通过，对方同步后生效' : '已驳回');
+        gameToast(ok ? '已通过审核，并已发送核心考核邮件' : '已驳回');
+        if (ok) {
+          try { await asstSendMail([d.key || ''], '🧪 管理助手考核已通过审核 · 请参加核心考核', asstCoreMailBody()); }
+          catch (e) { gameToast('已通过审核，但核心考核邮件没发出去'); }
+        }
         if (!ok) {
           // 驳回时自动发一封重考提醒邮件
           try {

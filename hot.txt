@@ -1,13 +1,13 @@
 {
-  "hot": "20261211m",
-  "sha": "4f75842f76acb0a56797a5fd862562861fab04145fa7a0f627af7fc1ff008199",
-  "sig": "gYRxi/vp35Z9g052PBI7G0HLo9ckGcg+fOMFIDb2DpmZ1qa10U2BMKG6F0aJ9VupdQCqXxbKN9QKEzHILaB8V48wRJhoyCPDhuNpFolxB/W9TXqCq2epUKTpwm7B1w6V8peujpcTrBXxR/S1Ekgm7xDkiOfhoRD5G6aG/1jO11NHKIMRaJ7mkRXxGmkApZdIwTIVMwu+JlBjD0ttaYWKwj3Rv3xyWKdIKoul5r0mQsz5PvIyBICyyl1hyI07nppnetYhHJBGGbEKv7EZiDi/PaCfqEV/WTJKiRouvb1E4nFmnlLAYlqu3TEFVdAHOMU0Qe7PMYTmo5ShVHbcBTW/rw==",
+  "hot": "20261211n",
+  "sha": "b4b121d7d33753e4bca564035588e64440c63702ff7101516319dd5488ff0060",
+  "sig": "Cl+Qm+tECBZ9xAiIf/ieWSjLmAiDjtFQFjGCnG6VGYfNEqJ3JU9M2uAAQNB7C9DY0VJuIcrsRtvuOTOi2wx2JOUDtiQsI3Rn01xrZluQcjL6ZsMBQQnNebewP6TOqM2h236BUzaxag1qcDlQ9J6prn6VmPZ7K7f+s/t1cqXeB3JbZ4/AO2O2A8Y+DnE7hjVy3zAqDWlUQQXhWACocAoNipcgz8v5HkJfXQQbQg59jct5fWuSdf21pqjofwYG72OyLOt95mf8Ozp/N0BS7KztZCOso/IhMrS0RR8XvZp+A4ErrrIhMweWViJl7Dg2oqLKvqR9dCzScDp1/u+OmY2Rnw==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211m.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211n.html"
   ],
-  "notes": "驳回自动发重考邮件，新增核心考核框架与实习助手身份"
+  "notes": "考核新流程：通过审核发核心考核，60分直接实习助手，最多申请3次"
 }
