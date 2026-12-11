@@ -1,7 +1,7 @@
 {
   "hot": "20261211b",
-  "sha": "dc1b0ecdbf56f694309d9780c1d35c72c81a772794ffb392531f6b3695280553",
-  "sig": "c46dDnzWT0E/TXzaNgZNlZaheU1Vox4BKg/24YA6VxqzoO4ZpREPvvGfvs/xAkgEUKlQLAu4K0q1UBiLbtr90zNrGxCfdeFoZom8jrN9QGWK3yelhV74DBrMLCZhp5MGG/SLy97wt67wC/0/g6bTgUyzb8T4RUtYIIwQsFHsv1bp1J81rZSKb0NMzWTaNbvKkM2jJhWQdfMFsvrMPT5Ie6SQbTYIWBc/Gu7UtSKpI38QxOoC0KYIGA5da6RSOrq5KY4uNLetgVgyTzwvswq+O0oZ5gZLlEN8tg6tz2H6d8IctURFgYu3+rrCe1Kd34x3zu0/vWcG5iE9tWaonydSgA==",
+  "sha": "d5f1c9702ba95b3382bde29c4ba3be98c8681d866fbad3bef3b9dc2e007ee667",
+  "sig": "oBtjtSvOgxXz1J3LNgT6Sh5ySdrmOv2KTaifVgKeh1s/3woPhUtwd6aaC2WVpZxWntb6MGU2ZT3SbQx6YzeQ5DmkB315+vymsbQM7szGOyru0wx8hr30j2uyrGm86cjkkfjPAKotCOG14Bl76AStx1CilsSV6r7gZPxylyVVaDt6u8aBDl/2zk04EB3723ZnERfTOaKt5adbvZE5ZdiyHCzMJzqLR4WS4sbAI5UjTXhpPiBmLGj9Xi753Ey1w4ZjQTovki9ycDcpEoc4VUJjaIupyhCsxk6FQzybayy9Smlzvis/uV94l1VaYIyCHwzpewZ/ax+OQ6d4vSVtJgWb2g==",
   "minBuild": 470,
   "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
   "urls": [

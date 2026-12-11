@@ -3511,8 +3511,14 @@ const BGM_BUILTINS = [
         .then(function (t) { return parseHotManifest(t); }).catch(function () { return null; });
     });
     const res = await Promise.all(tasks);
-    for (let i = 0; i < res.length; i++) { if (res[i]) return res[i]; }
-    return null;
+    let best = null;
+    for (let i = 0; i < res.length; i++) {
+      const d = res[i];
+      if (!d) continue;
+      // 多源可能缓存不同版本的清单，取 id 最大（日期式编号）的那份
+      if (!best || String(d.hot) > String(best.hot)) best = d;
+    }
+    return best;
   }
   function refreshHotPkgText() {
     const el = document.getElementById('hot-pkg-text');
