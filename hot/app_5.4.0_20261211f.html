@@ -3426,7 +3426,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211e";
+  const HOT_PKG_ID = "20261211f";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -5375,7 +5375,8 @@ document.getElementById('settings-bed').innerText = bed;
       <div class="gcfg-head" style="margin-top:14px;">🎟️ 兑换码（绑定账号）</div>
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">生成的码只能被指定账号兑换，转发给别人或换号都无效。把「兑换码」发给对方，把「条目」追加到 star_codes.json 的 codes 里。</div>
       <div class="gcfg-row"><span>发给</span><span><select id="adm-code-user" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;">${opts}</select></span></div>
-      <div class="gcfg-row"><span>星币数</span><span><input id="adm-code-coins" type="number" min="1" step="10" value="100" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
+      <div class="gcfg-row"><span>类型</span><span><select id="adm-code-type" style="background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"><option value="star">星币</option><option value="ticket">抽奖券</option></select></span></div>
+      <div class="gcfg-row"><span>数量</span><span><input id="adm-code-coins" type="number" min="1" step="1" value="100" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
       <div class="gcfg-row"><span>有效天数</span><span><input id="adm-code-days" type="number" min="0" step="1" value="0" placeholder="0=长期" style="width:90px;background:rgba(0,0,0,0.5);color:#fff;border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:4px;"></span></div>
       <button class="btn btn-small" onclick="adminGenStarCode()" style="width:100%;margin:8px 0;">生成兑换码</button>
       <div id="adm-code-out" style="font-size:12px;color:#9fb0c9;line-height:1.7;"></div>
@@ -5451,14 +5452,17 @@ document.getElementById('settings-bed').innerText = bed;
     const box = document.getElementById('adm-code-out');
     if (!who) { gameToast('先选一个账号'); return; }
     if (coins <= 0) { gameToast('星币数要大于 0'); return; }
+    const kind = (document.getElementById('adm-code-type') || {}).value || 'star';
     const hash = starOwnerHash(who);
-    const payload = { coins: coins, label: coins + ' 星币', owner: hash, iat: Date.now() };
+    const payload = kind === 'ticket'
+      ? { tickets: coins, label: '抽奖券 ' + coins + ' 张', owner: hash, iat: Date.now() }
+      : { coins: coins, label: coins + ' 星币', owner: hash, iat: Date.now() };
     if (days > 0) payload.exp = Date.now() + days * 86400000;
     const enc = starBytesToB64(starXor(starUtf8(JSON.stringify(payload)), hash));
     const code = adminRandCode();
     const entry = { code: code, p: enc, enabled: true, note: who };
     if (box) {
-      box.innerHTML = '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已生成 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + coins + ' 星币码</div>'
+      box.innerHTML = '<div style="color:#8fe3ad;font-weight:700;margin-bottom:6px;">✅ 已生成 · 发给 ' + who.replace('_', ' · ') + ' 的 ' + (kind === 'ticket' ? (coins + ' 张抽奖券') : (coins + ' 星币')) + '码</div>'
         + '<div style="font-family:monospace;font-size:14px;color:#ffd76a;word-break:break-all;margin-bottom:6px;">' + code + '</div>'
         + '<div style="font-size:11px;color:#7f8fa6;margin-bottom:4px;">下面这条追加到 star_codes.json 的 codes 数组：</div>'
         + '<textarea readonly style="width:100%;height:70px;background:rgba(0,0,0,.55);color:#9fb0c9;border:1px solid rgba(255,255,255,.15);border-radius:8px;font-size:11px;padding:6px;">' + JSON.stringify(entry) + '</textarea>';
@@ -8538,7 +8542,8 @@ const panel = document.getElementById('game-' + gid);
       const payload = pack.p || pack.payload;
       if (!payload) return null;
       const obj = JSON.parse(starUnUtf8(starXor(starB64ToBytes(payload), my)));
-      if (!obj || !(Number(obj.coins) > 0)) return null;
+      if (!obj) return null;
+      if (!(Number(obj.coins) > 0) && !(Number(obj.tickets) > 0)) return null;
       if (obj.owner && String(obj.owner).toUpperCase() !== my) return null;
       if (obj.minVC && APP_BUILD < Number(obj.minVC)) return { minVC: obj.minVC };
       if (obj.exp && Date.now() > Number(obj.exp)) return { expired: true };
@@ -8564,6 +8569,23 @@ const panel = document.getElementById('game-' + gid);
     playSuccess();
     if (inp) inp.value = '';
     alert('兑换成功，已到账 ' + n + ' 星币\n当前余额：' + starBalanceText());
+  }
+  function applyTicketCode(code, payload) {
+    const inp = document.getElementById('star-code-input');
+    let used = [];
+    try { used = JSON.parse(localStorage.getItem('usedStarCodes') || '[]'); } catch (e) { used = []; }
+    if (!Array.isArray(used)) used = [];
+    if (used.indexOf(code) >= 0) { alert('这个兑换码已经在本机兑换过了，不能重复使用'); return; }
+    const n = Math.floor(Number(payload.tickets) || 0);
+    if (n <= 0) { alert('兑换码面额异常，请联系作者'); return; }
+    if (!confirm('兑换「抽奖券 ' + n + ' 张」，确定吗？')) return;
+    addLotteryTicket(n);
+    used.push(code);
+    try { localStorage.setItem('usedStarCodes', JSON.stringify(used.slice(-100))); } catch (e) { }
+    refreshStarUI();
+    playSuccess();
+    if (inp) inp.value = '';
+    alert('兑换成功，已到账抽奖券 ' + n + ' 张\n当前抽奖券：' + getLotteryTickets() + ' 张');
   }
   function redeemStarCode() {
     if (starRedeemBusy) return;
@@ -8597,6 +8619,10 @@ const panel = document.getElementById('game-' + gid);
           }
           if (payload.minVC) { alert('这个兑换码需要更新到 v' + payload.minVC + ' 以上才能使用'); return; }
           if (payload.expired) { alert('这个兑换码已过期'); return; }
+          if (Number(payload.tickets) > 0 && !(Number(payload.coins) > 0)) {
+            applyTicketCode(code, payload);
+            return;
+          }
           applyStarCode(code, { coins: payload.coins, label: payload.label });
           return;
         }
@@ -22362,7 +22388,7 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
         <input id="star-code-input" placeholder="粘贴作者发的兑换码" style="flex:1;min-width:0;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:9px;padding:9px;font-size:13px;">
         <button class="btn btn-small" onclick="redeemStarCode()">兑换</button>
       </div>
-      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码与账号绑定：只有被指定的账号能用，转发给别人或换号都无效；兑换后本机还会记录，不能重复使用。</div>
+      <div style="font-size:11px;color:#6f8099;margin-top:6px;">兑换码与账号绑定：只有被指定的账号能用，转发给别人或换号都无效；兑换后本机还会记录，不能重复使用。码里可能是星币，也可能是抽奖券。</div>
       <div id="star-code-owner" style="font-size:11px;color:#5fb8ff;margin-top:4px;"></div>
     </div>
     <div style="display:flex;margin-top:12px;"><button class="btn btn-small btn-outline" style="flex:1;" onclick="closeStarShop()">关闭</button></div>
