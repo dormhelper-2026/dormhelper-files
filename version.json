@@ -1,15 +1,15 @@
 {
-  "latest": "5.2.9",
-  "version": "5.2.9",
-  "versionName": "5.2.9",
-  "build": 465,
+  "latest": "5.3.0",
+  "version": "5.3.0",
+  "versionName": "5.3.0",
+  "build": 466,
   "force": true,
   "mode": "native",
-  "downloadUrl": "https://aka.doubaocdn.com/s/zM6h3xIko8",
+  "downloadUrl": "https://aka.doubaocdn.com/s/UrYUUsDU1N",
   "urls": [
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.2.9.apk",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.2.9.apk",
-    "https://aka.doubaocdn.com/s/zM6h3xIko8"
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@main/apk/dormhelper_5.3.0.apk",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.3.0.apk",
+    "https://aka.doubaocdn.com/s/UrYUUsDU1N"
   ],
-  "notes": "5.2.9（465）：新增「管理助手考核」——10 题答对 8 题（80 分）后可提交申请，管理员审批，通过后身份下方显示「管理助手」（暂不附带管理权限）；版本检查加时间戳，避免镜像缓存旧清单。强制更新。"
+  "notes": "5.3.0（466）：打开应用检测到新版本后自动开始下载，弹窗内显示下载进度条与下载资源，下载完直接拉起安装；无需再点「本地下载」。检测与安装确认仍在（安卓系统必须由机主点安装）。强制更新。"
 }
