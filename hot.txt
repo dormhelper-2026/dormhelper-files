@@ -1,13 +1,13 @@
 {
-  "hot": "20261211b",
-  "sha": "68206896050374bac46375047268b865a52cbeae153787031f5cafdf25658069",
-  "sig": "A8bw65MDINEkgcDtVcoHHYGdsEkrNsoNzAuhWOCc0BcO0qvubwAxFSC3+TtW5Ki3LcwLKHBgu//aDegHR4VBq14PMtnZ+xhx4EHu+LAVnlhn+mFsBViEpHp0hKYNJRNcl5anYfvhnlFPwFQDITJGBmNZ6p204ubDL1x+mUDkM1QQSwNXbTtghDdyqXopkJN1WeH33xYISo0PdjG3Zw++33JP8oGNY0effscR/N9hy+4DHa70T1qk/5KbmPtb/wWbrhT0zFW0KHpqMj18HWZhWPk3kLhyCioMFBThHCF6hQ9lsMiGEpEZXUoXq0VqiQ1Gb9prPUQTlufRkc9LKODp7Q==",
+  "hot": "20261211c",
+  "sha": "4ef6407b8ce53a997d16b2798bc1e54cfe22b7ac7bb7e029bab172c2883dbb15",
+  "sig": "Zj+t+35kr2D6QdFi7UfeGtMcxZ92gQTzp09BZTJ1v7w22jpNh3U9OZRCSkygfZNYSvIgGBp4qsrbYA/pGN6x5O0YXUBMEm/8aPOLFPf9CDTowBKxP/S0olIGIyATA+bbsDAaCYcQYc5m4pKlKwhRIOAEY/ENtIH03JzFHkEldQWeh3R5xMJQ6Psta5sP+ffkuEZ/56S1AlFt9eTyiYHqajKykR68z+BFqeJH060mRB0DK0+XLu80dx+5BimPNgqlKQ7LUWfawDSZ69QYKSR95n01pOEnyQOVVkqGBfpfIFIKzUzNqVGeVUrBRFRBQnpc8bzJLUlHLr0AizMUh8xpLw==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211c.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211b.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211c.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211c.html"
   ],
   "notes": "热更新通道验证包（仅替换界面资源）"
 }
