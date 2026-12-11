@@ -1,13 +1,13 @@
 {
-  "hot": "20261211r",
-  "sha": "7d799f68633d752ea9968d679a925c58f4adff17b474412b1d1b5022ebf5d009",
-  "sig": "sItWQePt3Dxeq724FbCBZEB6MqVBaG6b6p9Hp2hkgZ48Li9u/8N0SGxPoptmI4RKS+Tgkku3AP6I800nwnOotfQx0UsZyiP53TF+hilfRDhtYU054g/fY+LtLL0F3/GwPRK9FYnsVah13BNckfSBm0qwpCAM44HcxwVTUHN/4UdqtNePYYFzB5ieNPeY6KCT3T4wLF2//TbfqizC3HWvtjpe5aqll5Zqfo8hOcGSQNCM2plf+tJBp56C+jx/niMfYrCqZeQ0syeml2xb3bmeE8IxCaEBemR6D9nHgmHuxkfB865FIxc82m+z3F0/zFjhTj6679kFRyPhiR1OVTeLng==",
+  "hot": "20261211s",
+  "sha": "a5a5b705c68e26638393bd90fe5f5fb251500e0238d53e79399efbeeae98a81c",
+  "sig": "XFnRdlJ0BJmdnuraaLaZJY9+uok/t37Pv209GRdmUdGmlvO9VVll5W8oj5E3sOHVFC9EeNMuA9Svov8dG2jRojoxLMJB264jP5jLVtQ48Cy8Cl39n/rVg+xCkiWOnS4i9/7bjNubts22b0DoYaUHk5/a5exucGivdisAydj8Z3f0usYQvPQYz0pzppr23fSUHCVIOGMaN3B5l1O9fte7xGxLpQtyU66SY2gS5gEBhToMlOIur+OH8E1ZQJT34Hp0z+hWnHJHVlnO72ZX1Gdf7WVXuoTT22BSMwNaeQLJ/c/uD+w5n4dzXDRP82rTS1ke3qTopYoVQGIMcNNATxMHkg==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211s.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211r.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211s.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211s.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261211s.html"
   ],
-  "notes": "核心考核题库改为实习难度：比管理助手题略高，60 分及格"
+  "notes": "填空题判分容错：支持带单位、中文数字、全角数字"
 }

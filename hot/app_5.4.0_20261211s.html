@@ -3430,7 +3430,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261211r";
+  const HOT_PKG_ID = "20261211s";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16427,10 +16427,24 @@ pCanvas.addEventListener('pointerdown',launchPin);
   let coreAnswers = [];
   let coreStep = 0;
   let coreResult = null;
+  function coreCn2Num(v) {
+    if (!/^[零一二两三四五六七八九十百]+$/.test(v)) return v;
+    const d = { '零': 0, '一': 1, '二': 2, '两': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9 };
+    let total = 0, num = 0;
+    for (const ch of v) {
+      if (ch === '百') { total += (num || 1) * 100; num = 0; }
+      else if (ch === '十') { total += (num || 1) * 10; num = 0; }
+      else num = d[ch];
+    }
+    return String(total + num);
+  }
   function coreNorm(v) {
-    return String(v == null ? '' : v).replace(/\s+/g, '').replace(/[０-９Ａ-Ｚａ-ｚ]/g, function (ch) {
+    let t = String(v == null ? '' : v).replace(/\s+/g, '').replace(/[０-９Ａ-Ｚａ-ｚ]/g, function (ch) {
       return String.fromCharCode(ch.charCodeAt(0) - 65248);
     }).toLowerCase();
+    t = t.replace(/[。．.，,！!？?、；;：:「」“”"'（）()]/g, '');
+    t = t.replace(/(个人|次|题|条|分|人|天|个|张|秒|关|级|遍|名)$/, '');
+    return coreCn2Num(t);
   }
   function asstStartCorePaper() {
     if (!asstCoreReady()) { alert('核心考核题目还没配置好，等管理员发布'); return; }
