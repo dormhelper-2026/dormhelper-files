@@ -1,13 +1,13 @@
 {
-  "hot": "20261212a",
-  "sha": "9b1c8ffdefdb750a419d03774b2af07d9c9bd260ff355cf265a9acebcc0ca6aa",
-  "sig": "Oggip3uERKV9Iv8xQsaLk6ypY7vVBg83sVeYCu1aXhYGlipuZq8AkfTNoiGyorvTcHL75oIyrWwxnUbWEnN473nz7CMJzX7G6dHrEQ2gWxHLynkTenziqPhBZFGM5NSzDqoxQ65egrnLYbGiWWzP7mgFuodwpZGkd7KHcWV+bvVWgaC/oSnT76m92EwPiFVXGWyix+aiNjgsmkdYfsLRkPhEKsHaIGfpEtny6RJHrcouXvNg04ha5NsmUdmOGMR1SIbOA5N3JkUxB6R/WzLoMwbHRjQ1WraRPP/CkgC2X5Q6ZMdrYQ+IJEwAsMxYIblVP51FHj4rsuhEmIb0Gi+j/w==",
+  "hot": "20261212b",
+  "sha": "9add8099cf633688e9cfdd79f549862019e992c8277170a6838bee58dd012775",
+  "sig": "eS9ASVUBa+qn1Lffwcmx1Wn/pMn3RL31gK+zd/yPOvOw+Bl0ufC6fEF7dUPCmf8avR/Mwd9n482mFJg8NR88lY8ZXtfAHuXdwIfb9QPaGLfzz1M3F7iBhh8GRs2Mr/YfS7am66E8hSF/vz+QEeDZkhPjppaZAGRpH+WMctIsCKZrh0nyE5a/2g4RiobCnqhLKfQBiNNsVXKV252FnQj8LImN70HTf57XJw7MbQ2Znh1DHA4tVgMxmICym9jBlGRhz5IUW2glsdY6IPLVcj0k6N1+59///Fe6js9zIGTVImw8czmvmjw21DjDy6l2fswsWW2Qt2blfWbSUQjbeuSrOg==",
   "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212a.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212a.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212a.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212a.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html"
   ],
-  "notes": "题库改普通用户视角：核心20题重写，管理助手40题去掉9道后台题"
+  "notes": "助手十级体系上线：等级徽章、逐级考核框架、助手工作台、管理员定级、回执权限"
 }
