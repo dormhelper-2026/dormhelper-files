@@ -1,13 +1,13 @@
 {
-  "hot": "20261212h",
-  "sha": "a8f5bd6b54000daf20f902ef19011f5962cc5896efe1d0537b792fe6b7e9b08a",
-  "sig": "IdDLW/myDlWyFXydpmd7+Op4pUkv6UjpxSpgGjovB1F7cp2sCZzOMwaLHttFiHWSaG1Shjusr7saidThHurkFxfeEUX+U8aMeESJuZdooVV6ABDc+f2X372F5Ckwu5aMAplEC1QviivKZKj5O7xL4mObsQo1uQstBS3zLJ+LcZSfHN8yJ6krxl04VNmEpUSV22MqkmOVK2d+Sv8uqpXd0ROqW2J4EZ/95Ewukc+nRDZmUczke48oVwAvIZUelQ5HP1edKaypShCSq2mvik+z3teLEd5/9Vjz+0tCH4Z/JoUf1mSomHnKB9Rx+3E5nNywcEB3OMQEqAwqVqiTv9p8ow==",
+  "hot": "20261212i",
+  "sha": "48328cb8b635240e71354b34ce649c66d5bf1170c61874bb1666ef5fd935f16f",
+  "sig": "nPrMdCisuExSaAPKr6maArQ7gY++8yP2R2yzxafRvVGpNCDv9EhkzDckevvNSVn+LGCLFy4N1ePNJUMECh9GwnSkXVSki8yCwtgi9ZCHHctuZ5qtG+IohSAiLTvhnGRg9SN6d+idVKwuVH9cNeTGFeElQ292U5aqrP+v7iqM9IjShvbhKc52n9bs6qipdM2YFUDyY1rhQiXWgjiRNHitjQkkpYq02kpdI24jQxlp0GjIs1Nb6S1J5luskRbaj36opeQQWm3zoqJVlXLx1yP5Y15mi7kO5sq8G2XU12s3HZ7FbMeNWS1fa6/4o1bE96XPjba5nAfn2EGKQugSpBHEnQ==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html"
   ],
-  "notes": "床位密码名单不再显示管理号与测试号，按床位排序"
+  "notes": "游戏数据查看改为按人两级页：名单→详细战绩（含各游戏分项）"
 }

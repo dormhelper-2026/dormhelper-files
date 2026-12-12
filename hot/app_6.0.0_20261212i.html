@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212h";
+  const HOT_PKG_ID = "20261212i";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16494,8 +16494,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
     asstSync(true);
     renderAssistantDesk();
   }
-  function deskGo(v) { deskView = v; renderAssistantDesk(); }
-  function deskBack() { deskView = 'home'; renderAssistantDesk(); }
+  function deskGo(v) { deskView = v; if (v !== 'stats') deskStatsKey = ''; renderAssistantDesk(); }
+  function deskBack() { deskView = 'home'; deskStatsKey = ''; renderAssistantDesk(); }
   function renderAssistantDesk() {
     const box = document.getElementById('assistant-exam-body');
     if (!box) return;
@@ -16600,39 +16600,100 @@ pCanvas.addEventListener('pointerdown',launchPin);
       '<button class="btn btn-small btn-outline" style="width:100%;" onclick="deskRenderVault()">🔄 刷新</button>' +
       '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskBack()">返回</button>';
   }
-  /* ---------- 本机游戏数据 ---------- */
+  /* ---------- 游戏数据查看 ---------- */
+  const DESK_GAME_NAMES = { gomoku: '五子棋', mine: '扫雷', race: '极速赛车', g2048: '2048', snake: '贪吃蛇', tetris: '俄罗斯方块', memory: '记忆翻牌', chess: '国际象棋', xiangqi: '中国象棋', junqi: '军棋', pin: '扎针', jump: '跳一跳', go: '围棋' };
+  let deskStatsKey = '';
+  function deskStatsRead(key) {
+    try {
+      const raw = localStorage.getItem(key + '::gameStats');
+      if (!raw) return null;
+      return JSON.parse(raw);
+    } catch (e) { return null; }
+  }
+  function deskStatsHead(title, back) {
+    return '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">' + title + '</span>' +
+      '<span onclick="' + back + '" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>';
+  }
   function deskRenderStats() {
     const box = document.getElementById('assistant-exam-body');
     if (!box) return;
+    if (deskStatsKey) return deskStatsDetail(deskStatsKey);
+    const seen = {};
     const rows = [];
+    try {
+      (typeof ROSTER !== 'undefined' ? ROSTER : []).forEach(function (u) {
+        if (!u || !u.name) return;
+        if (!u.bed || /管理员|测试/.test(String(u.name)) || /管理员|测试/.test(String(u.bed))) return;
+        const k = String(u.name) + '_' + String(u.bed);
+        seen[k] = 1;
+        rows.push({ key: k, name: String(u.name), bed: String(u.bed) });
+      });
+    } catch (e) { }
     try {
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (!k || k.indexOf('::gameStats') < 0) continue;
         const who = k.split('::')[0];
-        let st = null;
-        try { st = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { st = null; }
-        if (!st) continue;
-        rows.push({ who: who, st: st });
+        if (!who || seen[who]) continue;
+        const bd = who.split('_')[1] || '';
+        if (!bd || /管理员|测试/.test(bd) || /管理员|测试/.test(who.split('_')[0])) continue;
+        seen[who] = 1;
+        rows.push({ key: who, name: who.split('_')[0], bed: bd });
       }
     } catch (e) { }
-    rows.sort(function (a, b) { return (b.st.plays || 0) - (a.st.plays || 0); });
-    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
-      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">📊 游戏数据查看</span>' +
-      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>';
-    html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">只能看到这台设备上登录过的账号的对局记录，云端不存游戏战绩。</div>';
-    if (!rows.length) {
-      html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">这台设备还没有任何对局记录</div>';
-    } else {
-      rows.forEach(function (r) {
-        const st = r.st;
-        html += '<div class="asst-q" style="padding:10px 12px;">' +
-          '<div style="font-size:14px;color:#eaf2ff;font-weight:600;">' + formEsc(String(r.who).split('_')[0]) + '</div>' +
-          '<div style="font-size:12px;color:#9fb0c9;margin-top:4px;">总对局 ' + (st.plays || 0) + ' · 胜 ' + (st.wins || 0) + ' · 负 ' + (st.losses || 0) + ' · 双人 ' + (st.pvp || 0) + '</div>' +
-          '</div>';
-      });
-    }
+    rows.sort(function (x, y) { return String(x.bed).localeCompare(String(y.bed), 'zh-Hans-CN'); });
+    let total = 0;
+    rows.forEach(function (r) { r.st = deskStatsRead(r.key); if (r.st && r.st.plays) total += r.st.plays; });
+    let html = deskStatsHead('📊 游戏数据查看', 'deskBack()');
+    html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">点一个人看他的详细战绩。数据来自本机存的对局记录，云端不存游戏战绩，所以只有在别的设备上玩过的账号这里才看得到。</div>';
+    html += '<div style="font-size:12px;color:#9fb0c9;margin-bottom:8px;">共 ' + rows.length + ' 人 · 本机累计 <b style="color:#ffd76a;">' + total + '</b> 局</div>';
+    if (!rows.length) html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">名单是空的</div>';
+    rows.forEach(function (r) {
+      const plays = r.st ? (r.st.plays || 0) : 0;
+      const right = plays
+        ? '<b style="color:#ffd76a;font-size:13px;">' + plays + '</b><span style="font-size:11px;color:#8ea3bf;margin-left:3px;">局</span>'
+        : '<span style="font-size:11px;color:#8ea3bf;">无记录</span>';
+      html += '<div class="asst-q" style="padding:10px 12px;cursor:pointer;" onclick="deskStatsKey=\'' + formEsc(r.key).replace(/'/g, "\\'") + '\';deskRenderStats()">' +
+        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
+        '<span style="font-size:13px;color:#eaf2ff;">' + formEsc(r.name) + ' <span style="color:#9fb0c9;">· ' + formEsc(r.bed) + '</span></span>' +
+        '<span>' + right + '<span style="color:#4a5a70;margin-left:6px;">›</span></span></div>' +
+        '</div>';
+    });
     html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskBack()">返回</button>';
+    box.innerHTML = html;
+  }
+  function deskStatsDetail(key) {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    const k = String(key || '');
+    const name = k.split('_')[0] || k;
+    const bed = k.split('_')[1] || '';
+    let html = deskStatsHead('📊 ' + formEsc(name) + (bed ? ' · ' + formEsc(bed) : ''), 'deskStatsKey="";deskRenderStats()');
+    const st = deskStatsRead(k);
+    if (!st) {
+      html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">该账号在本机暂无游戏记录</div>';
+    } else {
+      html += '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px;">' +
+        '<div class="stat-tile"><b>' + (st.plays || 0) + '</b><span>总对局</span></div>' +
+        '<div class="stat-tile"><b style="color:#67e08a;">' + (st.wins || 0) + '</b><span>胜利</span></div>' +
+        '<div class="stat-tile"><b style="color:#ff6b6b;">' + (st.losses || 0) + '</b><span>失败</span></div>' +
+        '<div class="stat-tile"><b>' + (st.pvp || 0) + '</b><span>双人</span></div></div>';
+      if (!st.plays) html += '<div style="font-size:13px;color:#8ea3bf;">有存档但还没打完过一整局</div>';
+      const games = st.games || {};
+      const gs = Object.keys(games).filter(function (g) { return games[g] && games[g].plays > 0; });
+      gs.sort(function (a, b) { return (games[b].plays || 0) - (games[a].plays || 0); });
+      if (gs.length) {
+        html += '<div style="font-size:12px;color:#8ea3bf;margin:10px 0 4px;">按游戏分开</div>';
+        gs.forEach(function (g) {
+          const d = games[g] || {};
+          html += '<div class="asst-q" style="padding:8px 12px;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;">' +
+            '<span style="font-size:13px;color:#eaf2ff;">' + formEsc(DESK_GAME_NAMES[g] || g) + '</span>' +
+            '<span style="font-size:12px;color:#9fb0c9;">' + (d.plays || 0) + ' 场 · 胜 ' + (d.wins || 0) + ' · 负 ' + (d.losses || 0) + '</span></div>';
+        });
+      }
+    }
+    html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskStatsKey=\'\';deskRenderStats()">‹ 返回名单</button>';
     box.innerHTML = html;
   }
   /* ---------- 提交待审内容（公告 / 表单） ---------- */
