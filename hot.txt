@@ -1,13 +1,13 @@
 {
-  "hot": "20261212e",
-  "sha": "c6134d8154f267a2a96c7018285e38ecba28437d75e7fd7d2e5997cdfe2fab95",
-  "sig": "rtTGbtQTOKvoV7i93nCcX+R62QtQeYCcwXcDkkKN6xprjN7iuXSM+bpRvjPj2rrF8pJLAxt8jgbDTKCyqz4LDFbOZHHEBmEUjsJ3KQk0EGK/dLuOf7QFeDbcF0A4gbQha/19xyCPqQ1CejPoOW5pygginbgMOpYIttzLURfGvgEII4evanB2gpCs0g/Z3k90hQqGRxNjPp1l1lhARkCbqHnDsDmRziv1knm9pa3HYuB2KLEG4tXWdMtxiwYrkz0nHhU8kgMklX7tSFdqaM4JsstIeZYp8SXdHu+Ake7vEtvOGzOdtn8MBdZnL9xsgGiTcRV8lkrO5uqpdGud/KhqGQ==",
+  "hot": "20261212f",
+  "sha": "785d8d1df1afecc633698f05705feda89aca8a97ebe979628e1d50ace419e6f4",
+  "sig": "G1WmmkgX0oG8+OIpBhoXdoQHqAQbJ8ZIe6dQOkwhe7AGkKIUJLuAQ8bBTB190aJX+tJZg6MfLkZqBrdN3UsW59zAGJ74h2z2IPQ+ZQJRYuj+d20TxPhQUE5XA3Nl22zFEPGpDLG6wVyVFmGLWkEKi7aA9Xds5VqG1SihwiqlG5KG3E5hWHwCy8bBbbzmvt1yhkDYfg4HwYQSVgpOkzhqFAhsa2o3dwFfKg9Vg0ydAUUJNP4fUBVAix+LvhQ6bwQ915cblJcqd2sZbuz2O7C1s/r2bRvgAphyV1e8ZaHFsQmujih6BH/ROHA4S9fu/mdrtUy92O+o67icOhGY+hbhig==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212e.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212f.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212e.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212e.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212e.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212f.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212f.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212f.html"
   ],
-  "notes": "修复八卦阵主题加载页：进度条跳满重置后不再退回双鱼重播，标题改为“正在下载资源”，外圈刻度按下载进度点亮"
+  "notes": "1 级助手的「床位与密码」改为只读名单，不再进管理员的改密面板"
 }
