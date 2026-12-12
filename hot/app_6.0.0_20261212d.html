@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212c";
+  const HOT_PKG_ID = "20261212d";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16502,6 +16502,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     if (deskView === 'submit') return deskRenderSubmit();
     if (deskView === 'guest') return deskRenderGuest();
     if (deskView === 'review') return deskRenderReview();
+    if (deskView === 'stats') return deskRenderStats();
     const lv = asstLevelOf();
     const d = asstLevelDef(lv) || { name: '', desc: '' };
     const perms = asstPermsOf(lv);
@@ -16510,9 +16511,11 @@ pCanvas.addEventListener('pointerdown',launchPin);
       '<span class="asst-chip approved">' + lv + ' 级 · ' + formEsc(d.name) + '</span></div>';
     html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">本级说明：' + formEsc(d.desc) + '</div>';
     const items = [];
-    if (assistantHas('receipt')) items.push({ icon: '📬', name: '回执查看', fn: "openFormInbox('')" });
+    if (assistantHas('pwd') || assistantHas('bed')) items.push({ icon: '🔑', name: '床位与密码', fn: 'closeAssistantExam();openPasswordVault()' });
+    if (assistantHas('gamedata')) items.push({ icon: '📊', name: '游戏数据查看', fn: 'deskGo(\'stats\')' });
+    if (assistantHas('receipt')) items.push({ icon: '📬', name: '回执查看', fn: 'closeAssistantExam();openFormInbox(\'\')' });
     if (assistantHas('form')) items.push({ icon: '📝', name: '发表单 / 公告', fn: 'deskGo(\'submit\')' });
-    if (assistantHas('glowSelf')) items.push({ icon: '🌈', name: '光影同步（给自己）', fn: 'openGlowModal()' });
+    if (assistantHas('glowSelf')) items.push({ icon: '🌈', name: '光影同步（给自己）', fn: 'closeAssistantExam();openGlowModal()' });
     if (assistantHas('glowAll')) items.push({ icon: '🌍', name: '光影同步（给所有人）', fn: 'deskPushGlow()' });
     if (assistantHas('guestTime')) items.push({ icon: '⏱', name: '游客时间设置', fn: 'deskGo(\'guest\')' });
     if (assistantHas('asstReview')) items.push({ icon: '🎓', name: '助手申请预审', fn: 'deskGo(\'review\')' });
@@ -16529,6 +16532,41 @@ pCanvas.addEventListener('pointerdown',launchPin);
     html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;margin:8px 0 10px;">已解锁权限：' + (perms.length ? perms.map(function (p0) { return formEsc(ASST_PERM_NAME[p0] || p0); }).join('、') : '暂无') + '</div>';
     html += '<div style="margin-top:6px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);">' + asstLevelBlock() + '</div>';
     html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:10px;" onclick="closeAssistantExam()">关闭</button>';
+    box.innerHTML = html;
+  }
+  /* ---------- 本机游戏数据 ---------- */
+  function deskRenderStats() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    const rows = [];
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k || k.indexOf('::gameStats') < 0) continue;
+        const who = k.split('::')[0];
+        let st = null;
+        try { st = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { st = null; }
+        if (!st) continue;
+        rows.push({ who: who, st: st });
+      }
+    } catch (e) { }
+    rows.sort(function (a, b) { return (b.st.plays || 0) - (a.st.plays || 0); });
+    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">📊 游戏数据查看</span>' +
+      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>';
+    html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">只能看到这台设备上登录过的账号的对局记录，云端不存游戏战绩。</div>';
+    if (!rows.length) {
+      html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">这台设备还没有任何对局记录</div>';
+    } else {
+      rows.forEach(function (r) {
+        const st = r.st;
+        html += '<div class="asst-q" style="padding:10px 12px;">' +
+          '<div style="font-size:14px;color:#eaf2ff;font-weight:600;">' + formEsc(String(r.who).split('_')[0]) + '</div>' +
+          '<div style="font-size:12px;color:#9fb0c9;margin-top:4px;">总对局 ' + (st.plays || 0) + ' · 胜 ' + (st.wins || 0) + ' · 负 ' + (st.losses || 0) + ' · 双人 ' + (st.pvp || 0) + '</div>' +
+          '</div>';
+      });
+    }
+    html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskBack()">返回</button>';
     box.innerHTML = html;
   }
   /* ---------- 提交待审内容（公告 / 表单） ---------- */
@@ -17895,7 +17933,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     formCleanupTimer = setInterval(() => { if (isAdmin && !document.hidden) formCleanupHistory(); }, 6 * 3600 * 1000);
   }
   function openPasswordVault() {
-    if (!isAdmin) { gameToast('只有管理员能看账号密码'); return; }
+    if (!adminGate('pwd')) { gameToast('你的等级还不能查看账号密码'); return; }
     playClick();
     document.getElementById('pwd-vault-modal').classList.add('show');
     loadPasswordVault();

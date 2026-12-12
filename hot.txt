@@ -1,13 +1,13 @@
 {
-  "hot": "20261212c",
-  "sha": "32c170111e2f90caf05bf1e972d687e3b3cb00eefa5e65b88b06b784a9bbec82",
-  "sig": "LreJaQFjKVoXEikgtWYtymsGFCtcBLxllC1aGf4wRTMZmRQt10DR2xO5pu4fZgWFA2GEm3KuBpybNjX2FN1CJxaBwlQRf7N8ICHUpJaYFJfCj4zjY/AyQQZ9jsKA9bPf6z8MS6iMI+uoptude16x9slwx1Ab8ONIM1tGbgzWJGDXETUh67OhfUj8/jg1SabH+pUsYLPH2AfqWMDBsA0cUmrjwubwMo3LmBkOY3mqCHm0eBBYWBjlYmlp3pXxhR9DpKSUbpxeMsk/Pzirlth0BS5V3XCEPL5ebxYhfv1UaRBEibc3JZAUMPt0Gx9Rnyq5bW6byfw7fanG+CG7ZdUWKQ==",
+  "hot": "20261212d",
+  "sha": "c36cec8f289df9dca683dc127a092eeee0e975f28c75512aa330f862ee235b51",
+  "sig": "ng2gwaEv2EGe/nJw4c/gbGuOPJ8ExIJ+qsEO+tK2H+OPXaCNq/AkGzpPNyDhZmixVYV4tlztYPvId5Vkq4Ky3vNhSIPPnt2tuyG+64Zk8qJ6jdle7VOYl0mjEXbpe5a4OUKKBRAgKK8UH1qj4fwUPN+BUSM7KOCI221dNYerMlCias/YoeqtmoKP58mnt/cWA7ElUSXBCI8LFd8vcMNNkZMHtXbKo0j+YRB3CTTWW+0DU721Owy8+HVNuAjpJMqsjryTkyvmQOD3jHJZvc8IBwNvKGtaJ/rsFUHvxib1AbKs4JN6Vf738Kv71yYSHrI8QsVXbRT6O9udGBfDkX6t0w==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212d.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212d.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212d.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212d.html"
   ],
-  "notes": "6.0.0 首个热更基线：助手十级 + 逐级冷却 + 分级题库 + 待审内容中心"
+  "notes": "6.0.0 热更基线：助手十级 + 逐级冷却 + 分级题库 + 待审内容中心"
 }

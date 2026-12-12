@@ -4,11 +4,11 @@
   "build": 471,
   "force": true,
   "mode": "apk",
-  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk"
   ],
-  "notes": "6.0.0：助手十级体系全面接通。1 级实习助手起逐级考核（升 2 级要满 3 天，之后每级满 1 天），2~10 级各自 8 道题、考的是本级及以下权限；发表单/公告要审核、光影推全员要同意、游客时长要同意这三项全部真实生效；5~10 级开放申请预审、发奖励、定级、公告直发、云端低星清理和总控台。"
+  "notes": "6.0.0：助手十级体系全面接通。1 级实习助手起逐级考核，升 2 级要等满 3 天、之后每级满 1 天；2~10 级各 8 道题，只考本级及以下权限。发表单/公告要审核、光影推全员要同意、游客时长要同意三项全部真实生效；5~10 级开放申请预审、发奖励、定级、公告直发、云端低星清理与总控台。工作台前四级都有真实可点的功能。"
 }
