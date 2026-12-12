@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212f";
+  const HOT_PKG_ID = "20261212g";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16535,70 +16535,66 @@ pCanvas.addEventListener('pointerdown',launchPin);
     html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:10px;" onclick="closeAssistantExam()">关闭</button>';
     box.innerHTML = html;
   }
-  /* ---------- 床位与密码（只读，不能改） ---------- */
+  /* ---------- 床位与密码：只看状态，不看明文 ---------- */
   async function deskRenderVault() {
     const box = document.getElementById('assistant-exam-body');
     if (!box) return;
-    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+    const head = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
       '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">🔑 床位与密码</span>' +
-      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>';
-    html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">这里只能看，不能改。改密码只有管理员能做，改完会自动同步到对方设备。</div>';
-    box.innerHTML = html + '<div style="font-size:13px;color:#9fb0c9;">正在读取名单…</div>';
-    const rows = [];
-    let canDecrypt = false;
-    try { canDecrypt = !!formAdminPrivCache; } catch (e) { canDecrypt = false; }
+      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>' +
+      '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">这里只看每个人设没设密码、睡哪张床，看不到密码本身。明文密码是更高等级的权限，现在不开放。</div>';
+    box.innerHTML = head + '<div style="font-size:13px;color:#9fb0c9;">正在读取名单…</div>';
+    const setMap = {};
     try {
       const entries = await formListEntries();
       const acctE = entries.filter(function (e) { return e && String(e.path || '').indexOf('acct/') === 0; });
-      const pwdE = entries.filter(function (e) { return e && String(e.path || '').indexOf('pwdlog/') === 0; });
-      const [accts, pwds] = await Promise.all([
-        Promise.all(acctE.map(function (e) { return formGetCached(e.path, e.updated_at).catch(function () { return null; }); })),
-        Promise.all(pwdE.map(function (e) { return formGetCached(e.path, e.updated_at).catch(function () { return null; }); }))
-      ]);
-      const pwdMap = {};
-      pwds.filter(Boolean).forEach(function (pp) {
-        if (!pp || !pp.key) return;
-        const k = String(pp.key);
-        if (!pwdMap[k] || (Number(pp.pwdEncAt) || 0) > (Number(pwdMap[k].pwdEncAt) || 0)) pwdMap[k] = pp;
-      });
+      const accts = await Promise.all(acctE.map(function (e) {
+        return formGetCached(e.path, e.updated_at).catch(function () { return null; });
+      }));
       accts.filter(Boolean).forEach(function (a) {
         const k = String(a.key || '');
         if (!k) return;
-        const l = pwdMap[k];
-        if (l && (Number(l.pwdEncAt) || 0) > (Number(a.pwdEncAt) || 0)) { a.pwdEnc = l.pwdEnc; a.pwdEncAt = l.pwdEncAt; }
-        rows.push(a);
+        setMap[k] = { has: !!a.pwdEnc, at: Number(a.pwdEncAt) || 0, bed: a.bed || '', name: a.name || '' };
       });
     } catch (e) {
-      box.innerHTML = html + '<div style="font-size:13px;color:#ff9b9b;">读取失败，检查网络后重试。</div><button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskRenderVault()">重试</button>';
+      box.innerHTML = head + '<div style="font-size:13px;color:#ff9b9b;">读取失败，检查网络后重试。</div>' +
+        '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskRenderVault()">重试</button>';
       return;
     }
-    rows.sort(function (x, y) { return String(x.bed || '').localeCompare(String(y.bed || '')); });
-    if (!rows.length) {
-      box.innerHTML = html + '<div style="font-size:13px;color:#7f8fa6;line-height:1.8;padding:8px 0;">云端还没有账号上报记录。<br>室友用新版登录一次之后，这里就会出现他的床位和密码。</div>' +
-        '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskBack()">返回</button>';
-      return;
-    }
+    const rows = [];
+    try {
+      (typeof ROSTER !== 'undefined' ? ROSTER : []).forEach(function (u) {
+        if (!u || !u.name) return;
+        const k = String(u.name) + '_' + String(u.bed);
+        const st = setMap[k];
+        rows.push({ key: k, name: String(u.name), bed: String(u.bed || ''), has: st ? st.has : false, at: st ? st.at : 0, reported: !!st });
+        delete setMap[k];
+      });
+    } catch (e) { }
+    Object.keys(setMap).forEach(function (k) {
+      const st = setMap[k];
+      if (k === (asstAccountKey() || '')) return;
+      rows.push({ key: k, name: st.name || k.split('_')[0], bed: st.bed || (k.split('_')[1] || ''), has: st.has, at: st.at, reported: true });
+    });
+    rows.sort(function (x, y) { return String(x.bed).localeCompare(String(y.bed)); });
+    let setN = 0;
+    rows.forEach(function (r) { if (r.has) setN++; });
     let list = '';
-    for (let i = 0; i < rows.length; i++) {
-      const a = rows[i];
-      const k = String(a.key || '');
-      let pwd = '未上报', note = '';
-      if (a.pwdEnc) {
-        if (canDecrypt) {
-          try { pwd = await formDecryptPwd(a.pwdEnc); } catch (e) { pwd = '解锁后可见'; }
-        } else { pwd = '解锁后可见'; note = '需要管理员先解锁一次'; }
-        if (!note && a.pwdEncAt) note = '最后上报 ' + new Date(Number(a.pwdEncAt)).toLocaleDateString();
-      }
-      const masked = /^[一-龥A-Za-z0-9]/.test(pwd) && pwd !== '解锁后可见' && pwd !== '未上报';
+    rows.forEach(function (r) {
+      const chip = r.has
+        ? '<span style="font-size:11px;color:#5fe3c0;border:1px solid rgba(95,227,192,.45);border-radius:999px;padding:1px 8px;">已设置</span>'
+        : '<span style="font-size:11px;color:#ff9b9b;border:1px solid rgba(255,155,155,.4);border-radius:999px;padding:1px 8px;">未设置</span>';
+      const when = r.has && r.at ? '<span style="font-size:11px;color:#8ea3bf;margin-left:6px;">' + new Date(r.at).toLocaleDateString() + '</span>' : '';
       list += '<div class="asst-q" style="padding:9px 12px;">' +
-        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;">' +
-        '<span style="font-size:13px;color:#9fe8ff;">' + formEsc(a.name || k.split('_')[0]) + (a.bed ? ' · ' + formEsc(a.bed) : '') + '</span>' +
-        '<span style="font-size:12px;color:#dfe7f5;">' + (masked ? '<b style="color:#ffd76a;">' + formEsc(pwd) + '</b>' : formEsc(pwd)) + '</span></div>' +
-        (note ? '<div style="font-size:11px;color:#8ea3bf;margin-top:3px;">' + formEsc(note) + '</div>' : '') +
+        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
+        '<span style="font-size:13px;color:#eaf2ff;">' + formEsc(r.name) + (r.bed ? ' <span style="color:#9fb0c9;">· ' + formEsc(r.bed) + '</span>' : '') + '</span>' +
+        '<span>' + chip + when + '</span></div>' +
         '</div>';
-    }
-    box.innerHTML = html + list +
-      '<div style="font-size:11px;color:#7f8fa6;line-height:1.7;margin:8px 0;">共 ' + rows.length + ' 个账号。密码只在你（或管理员）解锁后才能显示，不要截图外传。</div>' +
+    });
+    box.innerHTML = head +
+      '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">共 ' + rows.length + ' 人 · 已设置 <b style="color:#5fe3c0;">' + setN + '</b> 人 · 未设置 <b style="color:#ff9b9b;">' + (rows.length - setN) + '</b> 人</div>' +
+      list +
+      '<div style="font-size:11px;color:#7f8fa6;line-height:1.7;margin:8px 0;">「已设置」表示这个人在新版登录过并同步了密码；「未设置」可能是还没用新版登录，或者真的没设密码。</div>' +
       '<button class="btn btn-small btn-outline" style="width:100%;" onclick="deskRenderVault()">🔄 刷新</button>' +
       '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskBack()">返回</button>';
   }
