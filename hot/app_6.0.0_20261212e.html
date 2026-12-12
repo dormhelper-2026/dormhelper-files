@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212d";
+  const HOT_PKG_ID = "20261212e";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -20851,7 +20851,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
   /* 4.3.0 八卦阵加载页：双鱼合并 → 阵盘层层展开 → 旋转一圈 → 检测未完成则续转 */
   window.__baguaLoader = (function(){
     let cv = null, ctx = null, W = 1, H = 1, DPR = 1;
-    let raf = 0, active = false, started = 0, last = 0, progress = 0, phase = 'boot', doneAt = 0;
+    let raf = 0, active = false, started = 0, last = 0, progress = 0, disp = 0, phase = 'boot', doneAt = 0;
     const FONT = '"Songti SC","STSong","Noto Serif SC","Times New Roman",serif';
     const TRIGRAM = ['☰','☱','☲','☳','☴','☵','☶','☷'];
     function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
@@ -20978,16 +20978,21 @@ pCanvas.addEventListener('pointerdown',launchPin);
       }
       // 阵盘层层展开；boot 内转满一圈，checking 继续旋转
       let angle = 0;
-      if (phase === 'checking' || phase === 'done') angle = Math.PI * 2 + elapsed * (.95 + .22 * Math.sin(elapsed * 1.4));
+      if (phase === 'download') angle = Math.PI * 2 + (disp / 100) * Math.PI * 2 + elapsed * .30;
+      else if (phase === 'checking' || phase === 'done') angle = Math.PI * 2 + elapsed * (.95 + .22 * Math.sin(elapsed * 1.4));
       else angle = (progress / 92) * Math.PI * 2;
       if (reveal > 0) {
         ctx.save(); ctx.globalAlpha = .92; drawRings(cx, cy, R, angle, reveal); ctx.restore();
       }
       // 外圈刻度始终轻微转，形成“还在检测”的延续
-      if (phase === 'checking') {
-        ctx.save(); ctx.strokeStyle = 'rgba(255,251,235,.45)'; ctx.lineWidth = .9;
+      if (phase === 'checking' || phase === 'download') {
+        const spin = phase === 'download' ? -elapsed * .55 : elapsed * .6;
+        ctx.save(); ctx.strokeStyle = 'rgba(255,251,235,' + (phase === 'download' ? '.34' : '.45') + ')'; ctx.lineWidth = .9;
         for (let i = 0; i < 72; i++) {
-          const a = i / 72 * Math.PI * 2 + elapsed * .6;
+          const a = i / 72 * Math.PI * 2 + spin;
+          const lit = phase !== 'download' || (i / 72) <= (disp / 100);
+          if (!lit) { ctx.strokeStyle = 'rgba(255,251,235,.12)'; }
+          else { ctx.strokeStyle = phase === 'download' ? 'rgba(255,251,235,.72)' : 'rgba(255,251,235,.45)'; }
           ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * R * 1.33, cy + Math.sin(a) * R * 1.33);
           ctx.lineTo(cx + Math.cos(a) * R * 1.37, cy + Math.sin(a) * R * 1.37); ctx.stroke();
         }
@@ -21008,15 +21013,18 @@ pCanvas.addEventListener('pointerdown',launchPin);
       const pct = document.getElementById('bagua-load-pct');
       const name = document.getElementById('bagua-load-name');
       const sub = document.getElementById('bagua-load-sub');
-      if (fill) fill.style.width = clamp(progress, 0, 100) + '%';
-      if (pct) pct.innerText = Math.round(clamp(progress, 0, 100)) + '%';
+      const shown = (phase === 'download') ? disp : progress;
+      if (fill) fill.style.width = clamp(shown, 0, 100) + '%';
+      if (pct) pct.innerText = Math.round(clamp(shown, 0, 100)) + '%';
       if (name) {
-        if (phase === 'boot') name.innerText = progress < 36 ? '双鱼 · 相向而行' : progress < 46 ? '双鱼 · 交合归一' : '阵盘 · 层层展开';
+        if (phase === 'download') name.innerText = '阵盘运化 · 正在下载资源';
+        else if (phase === 'boot') name.innerText = progress < 36 ? '双鱼 · 相向而行' : progress < 46 ? '双鱼 · 交合归一' : '阵盘 · 层层展开';
         else if (phase === 'checking') name.innerText = '阵盘续转 · 检测更新中';
         else name.innerText = '更新检测完成 · 静待入席';
       }
       if (sub) {
-        if (phase === 'checking') sub.innerText = 'VERSION CHECK · ROTATING UNTIL COMPLETE';
+        if (phase === 'download') sub.innerText = 'RESOURCE SYNC · DOWNLOADING';
+        else if (phase === 'checking') sub.innerText = 'VERSION CHECK · ROTATING UNTIL COMPLETE';
         else if (phase === 'done') sub.innerText = 'ARRAY READY · WELCOME';
         else sub.innerText = 'DORM HELPER · BAGUA THEME';
       }
@@ -21028,8 +21036,10 @@ pCanvas.addEventListener('pointerdown',launchPin);
       raf = requestAnimationFrame(draw);
     }
     function set(p, ph) {
-      progress = Number(p) || 0;
+      disp = clamp(Number(p) || 0, 0, 100);
       phase = ph || 'boot';
+      // 下载阶段：阵盘保持全展开，不退回双鱼重播，进度只体现在进度条与外圈刻度上
+      progress = (phase === 'download') ? 100 : disp;
       if (phase === 'done') doneAt = performance.now();
       init(); start(); dom();
     }
@@ -21280,7 +21290,12 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
     const pFill = document.getElementById('load-fill');
     const draw = () => {
       const p = Math.floor(prog);
-      if (currentTheme === 'bagua' && window.__baguaLoader) { try { window.__baguaLoader.set(p, p >= 100 ? 'done' : (window.__baguaChecking ? 'checking' : 'boot')); } catch (e) { } }
+      if (currentTheme === 'bagua' && window.__baguaLoader) {
+        try {
+          const ph = window.__baguaDown ? 'download' : (p >= 100 ? 'done' : (window.__baguaChecking ? 'checking' : 'boot'));
+          window.__baguaLoader.set(p, ph);
+        } catch (e) { }
+      }
       if (pFill) {
         if (currentTheme === 'inkbamboo') { pFill.style.width = '100%'; pFill.style.height = p + '%'; }
         else { pFill.style.width = p + '%'; pFill.style.height = ''; }
@@ -21303,6 +21318,7 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
     };
     window.__bootDlFinish = function (ok) {
       __bootDlActive = false;
+      window.__baguaDown = false;
       if (ok) {
         bootNoticeShown = true; // 已下载完，进应用时不再弹窗
         prog = 100; draw();
@@ -21317,6 +21333,7 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
     // 热更复用同一条进度条：走满 → 归零 → 下载进度 → 完成后重启界面
     const startBootInlineDl = function (label) {
       __bootDlActive = true;
+      window.__baguaDown = true;
       prog = 100; draw();
       if (pText) pText.innerText = label || '发现新资源';
       setTimeout(function () {
@@ -21331,6 +21348,7 @@ if (key && db[key] && db[key].resetLockUntil && db[key].resetLockUntil > Date.no
       if (!canNative) return false;
       __bootDlActive = true;
       __autoDlDone[String(updateInfo.version || '')] = true;
+      window.__baguaDown = true;
       prog = 100; draw();
       if (pText) pText.innerText = '检测到新版本 v' + updateInfo.version;
       setTimeout(function () {
