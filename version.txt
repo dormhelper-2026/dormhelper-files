@@ -1,14 +1,14 @@
 {
-  "latest": "5.4.0",
-  "versionName": "5.4.0",
-  "build": 470,
+  "latest": "6.0.0",
+  "versionName": "6.0.0",
+  "build": 471,
   "force": true,
   "mode": "apk",
-  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_5.4.0.apk"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0.apk"
   ],
-  "notes": "5.4.0：加入热更新（应用内直接换界面资源，不用装包）；修复联机开不了房间；修复部分游戏回放无画面；火柴人战争只能重开本关；新增小游戏打地鼠（含规则说明）。"
+  "notes": "6.0.0：助手十级体系全面接通。1 级实习助手起逐级考核（升 2 级要满 3 天，之后每级满 1 天），2~10 级各自 8 道题、考的是本级及以下权限；发表单/公告要审核、光影推全员要同意、游客时长要同意这三项全部真实生效；5~10 级开放申请预审、发奖励、定级、公告直发、云端低星清理和总控台。"
 }

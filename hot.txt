@@ -1,13 +1,13 @@
 {
-  "hot": "20261212b",
-  "sha": "9add8099cf633688e9cfdd79f549862019e992c8277170a6838bee58dd012775",
-  "sig": "eS9ASVUBa+qn1Lffwcmx1Wn/pMn3RL31gK+zd/yPOvOw+Bl0ufC6fEF7dUPCmf8avR/Mwd9n482mFJg8NR88lY8ZXtfAHuXdwIfb9QPaGLfzz1M3F7iBhh8GRs2Mr/YfS7am66E8hSF/vz+QEeDZkhPjppaZAGRpH+WMctIsCKZrh0nyE5a/2g4RiobCnqhLKfQBiNNsVXKV252FnQj8LImN70HTf57XJw7MbQ2Znh1DHA4tVgMxmICym9jBlGRhz5IUW2glsdY6IPLVcj0k6N1+59///Fe6js9zIGTVImw8czmvmjw21DjDy6l2fswsWW2Qt2blfWbSUQjbeuSrOg==",
-  "minBuild": 470,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
+  "hot": "20261212c",
+  "sha": "32c170111e2f90caf05bf1e972d687e3b3cb00eefa5e65b88b06b784a9bbec82",
+  "sig": "LreJaQFjKVoXEikgtWYtymsGFCtcBLxllC1aGf4wRTMZmRQt10DR2xO5pu4fZgWFA2GEm3KuBpybNjX2FN1CJxaBwlQRf7N8ICHUpJaYFJfCj4zjY/AyQQZ9jsKA9bPf6z8MS6iMI+uoptude16x9slwx1Ab8ONIM1tGbgzWJGDXETUh67OhfUj8/jg1SabH+pUsYLPH2AfqWMDBsA0cUmrjwubwMo3LmBkOY3mqCHm0eBBYWBjlYmlp3pXxhR9DpKSUbpxeMsk/Pzirlth0BS5V3XCEPL5ebxYhfv1UaRBEibc3JZAUMPt0Gx9Rnyq5bW6byfw7fanG+CG7ZdUWKQ==",
+  "minBuild": 471,
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_5.4.0_20261212b.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212c.html"
   ],
-  "notes": "助手十级体系上线：等级徽章、逐级考核框架、助手工作台、管理员定级、回执权限"
+  "notes": "6.0.0 首个热更基线：助手十级 + 逐级冷却 + 分级题库 + 待审内容中心"
 }

@@ -2090,6 +2090,15 @@ body.mc-rot-on .dynamic-island { display:none !important; }
     <div id="admin-assistant-body"><div style="font-size:13px;color:#9fb0c9;">正在读取…</div></div>
   </div>
 </div>
+<div id="draft-review-modal" class="modal" onclick="if(event.target===this)closeDraftReview()">
+  <div class="modal-card glass-panel" style="max-width:560px;width:95%;max-height:86vh;overflow-y:auto;background:linear-gradient(180deg,rgba(12,18,30,0.98),rgba(6,9,16,0.98));">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+      <span style="font-size:17px;font-weight:700;color:#9fe8ff;">📥 助手提交 · 待审内容</span>
+      <span onclick="closeDraftReview()" style="cursor:pointer;color:#8ea3bf;font-size:20px;">✕</span>
+    </div>
+    <div id="draft-review-body"><div style="font-size:13px;color:#9fb0c9;">正在读取…</div></div>
+  </div>
+</div>
 <div id="cloud-snap-modal" class="modal" onclick="if(event.target===this)closeCloudSnapshots()">
   <div class="modal-card glass-panel">
     <div class="cs-head">
@@ -3423,8 +3432,8 @@ const BGM_BUILTINS = [
     } catch (e) { }
   })();
   const FORCE_OWN_LOGIN = false;
-  const APP_VERSION = "5.4.0";
-  const APP_BUILD = 470;
+  const APP_VERSION = "6.0.0";
+  const APP_BUILD = 471;
   const VERSION_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/version.txt";
   const VERSION_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/version.txt",
@@ -3434,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212b";
+  const HOT_PKG_ID = "20261212c";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -4400,13 +4409,17 @@ function isForceEffectTheme() { return currentTheme === 'timeriver' || currentTh
   /* 游客模式 */
   const GUEST_RESTRICTED=['duty','timetable','courses','notice','meal'];
   function todayStr(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+  function guestDailyCap(){
+    const v = parseInt(LS.getItem('guestLimitSec') || '', 10);
+    return (isNaN(v) || v < 0) ? 3600 : v;
+  }
   function loadGuestRemain(){
-    if (LS.getItem('guestDate') !== todayStr()) return 3600;
+    if (LS.getItem('guestDate') !== todayStr()) return guestDailyCap();
     return Math.max(0, parseInt(LS.getItem('guestRemain') || '0', 10) || 0);
   }
   function saveGuest(){
     // 跨零点自动刷新游客额度（此前每秒写日期，导致第二天仍是昨天的剩余时间）
-    if (LS.getItem('guestDate') && LS.getItem('guestDate') !== todayStr()) guestRemain = 3600;
+    if (LS.getItem('guestDate') && LS.getItem('guestDate') !== todayStr()) guestRemain = guestDailyCap();
     LS.setItem('guestDate', todayStr());
     LS.setItem('guestRemain', String(guestRemain));
   }
@@ -5252,6 +5265,7 @@ document.getElementById('settings-bed').innerText = bed;
     document.getElementById('nav-mode-select').value = navMode;
     initAppFpsSelect();initAppQualitySelect();
     try { asstLoadLocal(); asstApplyToUI(); asstSync(true); } catch (e) { }
+    try { syncGlobalGlow(); syncGuestCfg(); } catch (e) { }
     try {
       if (!isAdmin && !asstSyncTimer) asstSyncTimer = setInterval(function () { if (!document.hidden) asstSync(true); }, 300000);
     } catch (e) { }
@@ -5402,6 +5416,7 @@ document.getElementById('settings-bed').innerText = bed;
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">室员先通过 10 题考核（80 分，题目随机抽、选项打乱，每天限考 3 次），通过后提交申请；必须你在这里点「通过」才生效。驳回会自动给对方发一封「请重新考核」的邮件。核心考核达标 60 分可转「实习助手」，之后可再转管理助手。目前只加身份，不给管理权限。</div>
       <button class="btn btn-small btn-outline" style="width:100%;margin-bottom:10px;" onclick="adminPublishCoreExam()">📨 发布核心考核邮件（全员）</button>
       <button class="btn btn-small" onclick="openAdminAssistant()" style="width:100%;margin:0 0 8px;">查看申请与审批</button>
+      <button class="btn btn-small btn-outline" onclick="openDraftReview()" style="width:100%;margin:0 0 10px;">📥 助手提交的待审内容</button>
       <div class="gcfg-head" style="margin-top:14px;">🗂️ 云端记录</div>
       <div style="font-size:12px;color:#9fb0c9;line-height:1.6;margin-bottom:8px;">查看云端全部记录与占用；饭钱/通知/回执/表单最多保留 3 天，饭钱快照每个账号只留最新 1 条。</div>
       <button class="btn btn-small" onclick="openCloudSnapshots()" style="width:100%;margin:0 0 8px;">查看云端快照与删除</button>
@@ -5864,8 +5879,14 @@ document.getElementById('settings-bed').innerText = bed;
     const el = document.getElementById('admin-notice-msg');
     if (el) { el.innerText = txt || ''; el.className = 'msg ' + (ok ? 'success' : 'error'); }
   }
+  function canIssueNotice(kind) {
+    if (isAdmin) return true;
+    if (kind === 'reward') return assistantHas('reward');
+    if (kind === 'notice') return assistantHas('noticeDirect');
+    return false;
+  }
   function openAdminNotice(kind) {
-    if (!isAdmin) return;
+    if (!canIssueNotice((kind === 'reward' || kind === 'notice') ? kind : 'notice')) { gameToast('你的等级还没有这个权限'); return; }
     playClick();
     adminNoticeKind = (kind === 'reward' || kind === 'ban' || kind === 'unban') ? kind : 'notice';
     const isReward = adminNoticeKind === 'reward';
@@ -5913,7 +5934,7 @@ document.getElementById('settings-bed').innerText = bed;
     if (modal) modal.classList.remove('show');
   }
   async function submitAdminNotice() {
-    if (!isAdmin) return;
+    if (!canIssueNotice(adminNoticeKind)) { adminNoticeMsg('你的等级没有这个权限', false); return; }
     const kind = adminNoticeKind;
     const isReward = kind === 'reward';
     const isBan = kind === 'ban';
@@ -5968,18 +5989,49 @@ document.getElementById('settings-bed').innerText = bed;
       scopedSet(k, 'appTheme', theme); scopedSet(k, 'effectsEnabled', eff); scopedSet(k, 'lightGrade', light);
       localStorage.setItem('lastTheme', theme);
     });
-    document.getElementById('msg-admin-panel').innerText = '已同步给 ' + adminKeys().length + ' 个账号';
-    document.getElementById('msg-admin-panel').className = 'msg success';
-    playSuccess();
+    const panelMsg = document.getElementById('msg-admin-panel');
+    if (panelMsg) { panelMsg.innerText = '本机已同步给 ' + adminKeys().length + ' 个账号，正在推送云端…'; panelMsg.className = 'msg'; }
+    let g = {};
+    try { g = JSON.parse(light) || {}; } catch (e) { g = {}; }
+    const cfg = { v: 2, t: theme, e: eff !== 'false', g: g, s: scopedGet(src, 'glowScope') || 'full' };
+    formPost('broadcast/glow', { v: 1, ts: Date.now(), by: '管理员', src: src, cfg: cfg }).then(function () {
+      if (panelMsg) { panelMsg.innerText = '本机已同步给 ' + adminKeys().length + ' 个账号，云端已广播，所有人下次打开自动套用'; panelMsg.className = 'msg success'; }
+      playSuccess();
+    }).catch(function () {
+      if (panelMsg) { panelMsg.innerText = '本机已同步，云端广播失败，检查网络后重试'; panelMsg.className = 'msg error'; }
+    });
   }
   function openGlowModal() {
     playClick();
     document.getElementById('glow-modal').classList.add('show');
   }
-  function exportGlowCode() {
+  function buildGlowCfg() {
     let g = lightGrade;
     try { const raw = JSON.parse(LS.getItem('lightGrade') || 'null'); if (raw) g = Object.assign({}, LG_DEF, raw); } catch (e) { }
-    const cfg = { v: 2, t: currentTheme, e: effectsEnabled, g: g, s: glowScope };
+    return { v: 2, t: currentTheme, e: effectsEnabled, g: g, s: glowScope };
+  }
+  function applyGlowCfg(cfg) {
+    const theme = (cfg && cfg.t) || 'starry';
+    applyTheme(theme, true);
+    effectsEnabled = (cfg && (cfg.e === false || cfg.e === 'false')) ? false : true;
+    LS.setItem('effectsEnabled', effectsEnabled ? 'true' : 'false');
+    glowScope = (cfg && cfg.s === 'bg') ? 'bg' : 'full';
+    LS.setItem('glowScope', glowScope);
+    try { initEffectsSwitch(); } catch (e) { }
+    if (cfg && cfg.g && typeof cfg.g === 'object') {
+      const incoming = Object.assign({}, LG_DEF, cfg.g);
+      LG_ITEMS.forEach(function (it) {
+        let v = parseFloat(incoming[it.k]);
+        if (isNaN(v)) v = LG_DEF[it.k];
+        lightGrade[it.k] = Math.max(it.min, Math.min(it.max, Math.round(v)));
+      });
+      LS.setItem('lightGrade', JSON.stringify(lightGrade));
+    }
+    try { lgBuild(); } catch (e) { }
+    try { updateEffects(); } catch (e) { }
+  }
+  function exportGlowCode() {
+    const cfg = buildGlowCfg();
     const code = 'GLOW-' + btoa(unescape(encodeURIComponent(JSON.stringify(cfg)))).replace(/=/g, '');
     document.getElementById('glow-code-out').value = code;
     playSuccess();
@@ -5991,25 +6043,7 @@ document.getElementById('settings-bed').innerText = bed;
       const body = raw.replace(/^GLOW-/, '');
       const pad = body + '==='.slice(0, (4 - body.length % 4) % 4);
       const cfg = JSON.parse(decodeURIComponent(escape(atob(pad))));
-      const theme = cfg.t || 'starry';
-      // 关键：必须走 applyTheme，且把特效开关、光影参数一起落到本机，否则只改了变量不生效
-      applyTheme(theme, true);
-      effectsEnabled = (cfg.e === false || cfg.e === 'false') ? false : true;
-      LS.setItem('effectsEnabled', effectsEnabled ? 'true' : 'false');
-      glowScope = (cfg.s === 'bg') ? 'bg' : 'full';
-      LS.setItem('glowScope', glowScope);
-      initEffectsSwitch();
-      if (cfg.g && typeof cfg.g === 'object') {
-        const incoming = Object.assign({}, LG_DEF, cfg.g);
-        LG_ITEMS.forEach(it => {
-          let v = parseFloat(incoming[it.k]);
-          if (isNaN(v)) v = LG_DEF[it.k];
-          lightGrade[it.k] = Math.max(it.min, Math.min(it.max, Math.round(v)));
-        });
-        LS.setItem('lightGrade', JSON.stringify(lightGrade));
-      }
-      lgBuild();
-      updateEffects();
+      applyGlowCfg(cfg);
       document.getElementById('glow-modal').classList.remove('show');
       playSuccess();
       alert('光影导入成功：主题、特效和光影参数已全部套用');
@@ -6017,7 +6051,33 @@ document.getElementById('settings-bed').innerText = bed;
       alert('光影码无效');
     }
   }
-
+  /* 云端下发：全员光影（管理员 / 3 级以上助手推送并获准后生效） */
+  async function syncGlobalGlow() {
+    try {
+      const cfg = await formGet('broadcast/glow');
+      if (!cfg || !cfg.ts) return;
+      const applied = Number(LS.getItem('appliedGlowTs') || 0);
+      if (Number(cfg.ts) <= applied) return;
+      applyGlowCfg(cfg.cfg || {});
+      LS.setItem('appliedGlowTs', String(cfg.ts));
+      try { gameToast('🌈 已套用管理员下发的光影'); } catch (e) { }
+    } catch (e) { }
+  }
+  /* 云端下发：游客每日时长 */
+  async function syncGuestCfg() {
+    try {
+      const cfg = await formGet('cfg/guest');
+      if (!cfg || cfg.ts == null) return;
+      const applied = Number(LS.getItem('guestCfgTs') || 0);
+      if (Number(cfg.ts) <= applied) return;
+      const hours = Math.max(0, Math.min(24, Number(cfg.hours) || 0));
+      LS.setItem('guestCfgTs', String(cfg.ts));
+      LS.setItem('guestLimitSec', String(Math.round(hours * 3600)));
+      const rem = loadGuestRemain();
+      const cap = Math.round(hours * 3600);
+      if (rem > cap) { LS.setItem('guestRemain', String(cap)); guestRemain = cap; try { renderGuestCount(); } catch (e) { } }
+    } catch (e) { }
+  }
   /* ================= 系统弹窗与锁屏 ================= */
   function showForgotModal() {
     playClick();
@@ -16114,20 +16174,122 @@ pCanvas.addEventListener('pointerdown',launchPin);
   const ASST_APPLY_MAX = 3; // 一个人最多申请 3 次，超过后永久不可申请
   /* 助手十级：每级单独考核，权限逐级累加 */
   const ASST_LEVELS = [
-    { lv: 1, name: '实习助手', perm: ['bed', 'pwd', 'gamedata'], desc: '床位与密码、游戏数据查看' },
-    { lv: 2, name: '入门助手', perm: ['receipt', 'form'], desc: '回执查看、发表单 / 公告（需管理员审核）' },
-    { lv: 3, name: '中级助手', perm: ['glowSelf', 'glowAll'], desc: '光影同步给自己；同步给所有人需管理员同意' },
-    { lv: 4, name: '高级助手', perm: ['guestTime'], desc: '游客时间设置（需管理员同意）' },
-    { lv: 5, name: '顶级助手', perm: [], desc: '更多权限待开放' },
-    { lv: 6, name: '星级助手', perm: [], desc: '待定' },
-    { lv: 7, name: '月级助手', perm: [], desc: '待定' },
-    { lv: 8, name: '日级助手', perm: [], desc: '待定' },
-    { lv: 9, name: '系级助手', perm: [], desc: '待定' },
-    { lv: 10, name: '域级助手', perm: [], desc: '待定' }
+    { lv: 1, name: '实习助手', perm: ['bed', 'pwd', 'gamedata'], wait: 0, desc: '床位与密码、游戏数据查看' },
+    { lv: 2, name: '入门助手', perm: ['receipt', 'form'], wait: 3, desc: '回执查看、发表单 / 公告（需管理员审核）' },
+    { lv: 3, name: '中级助手', perm: ['glowSelf', 'glowAll'], wait: 1, desc: '光影同步给自己；同步给所有人需管理员同意' },
+    { lv: 4, name: '高级助手', perm: ['guestTime'], wait: 1, desc: '游客时间设置（需管理员同意）' },
+    { lv: 5, name: '顶级助手', perm: ['asstReview'], wait: 1, desc: '助手申请预审：查看申请、通过 / 驳回（不含定级）' },
+    { lv: 6, name: '星级助手', perm: ['reward'], wait: 1, desc: '给单个账号发奖励邮件（星币 / 抽奖券）' },
+    { lv: 7, name: '月级助手', perm: ['rank'], wait: 1, desc: '给 1~4 级助手定级，不能超过自己的等级' },
+    { lv: 8, name: '日级助手', perm: ['noticeDirect'], wait: 1, desc: '发公告免审核，直接送达' },
+    { lv: 9, name: '系级助手', perm: ['snapshot'], wait: 1, desc: '云端快照查看，清理重复与 1~2 星旧记录' },
+    { lv: 10, name: '域级助手', perm: ['allAdmin'], wait: 1, desc: '总控台：以上全部权限同时开放' }
   ];
-  const ASST_PERM_NAME = { bed: '床位与密码', pwd: '密码查看', gamedata: '游戏数据查看', receipt: '回执查看', form: '发表单 / 公告', glowSelf: '光影同步给自己', glowAll: '光影同步给所有人', guestTime: '游客时间设置' };
+  const ASST_PERM_NAME = { bed: '床位与密码', pwd: '密码查看', gamedata: '游戏数据查看', receipt: '回执查看', form: '发表单 / 公告', glowSelf: '光影同步给自己', glowAll: '光影同步给所有人', guestTime: '游客时间设置', asstReview: '助手申请预审', reward: '发奖励邮件', rank: '助手定级', noticeDirect: '公告免审核直发', snapshot: '云端快照管理', allAdmin: '总控（等同管理员）' };
+  const ASST_LEVEL_PASS = 80; // 每级考核及格线（百分制）
+  const ASST_LV_DAY = 86400000;
   /* 每级考核题库：2~10 级还没出题，留空时显示「待配置」 */
-  const ASST_LEVEL_EXAM = {};
+  const ASST_LEVEL_EXAM = {
+    /* ===== 2 级 · 考实习助手权限 ===== */
+    2: [
+    {t:'single', q:'实习助手能直接查看下面哪一项？', o:['床位与密码、游戏数据', '发表公告、审核申请', '云端快照、助手定级', '全部后台数据'], a:0},
+    {t:'single', q:'实习助手的「游戏数据查看」看的是什么？', o:['室友的小游戏对局记录', '云端数据库原始文件', '服务器运行日志', '明星榜单数据'], a:0},
+    {t:'judge', q:'实习助手可以不经审核直接发公告。', o:['对','错'], a:1},
+    {t:'judge', q:'助手权限是一级一级往上的，高等级自动包含低等级的全部权限。', o:['对','错'], a:0},
+    {t:'fill', q:'从实习助手升到入门助手，要等满几天才有资格参加考核？', a:['3', '三', '3天', '三天']},
+    {t:'fill', q:'每级考核的及格线是多少分（百分制）？', a:['80', '八十']},
+    {t:'single', q:'能不能跳过入门考核直接考中级？', o:['能，管理员同意就行', '不能，必须一级一级来', '能，等级越高越容易', '能，交星币就行'], a:1},
+    {t:'order', q:'把成为实习助手的流程按顺序排好。', s:['参加管理助手考核并拿到 80 分', '提交申请等管理员审核', '参加核心考核并拿到 60 分', '身份变成 1 级实习助手']},
+    ],
+    /* ===== 3 级 · 考入门助手权限 ===== */
+    3: [
+    {t:'single', q:'入门助手在「回执查看」里看到的是什么？', o:['别人填过的表单答案汇总', 'App 运行日志', '聊天记录', '云端快照'], a:0},
+    {t:'single', q:'助手想发一条公告，正确做法是？', o:['直接发出去', '先提交内容，等管理员审核通过才发布', '让管理员替自己发', '发到聊天群里'], a:1},
+    {t:'judge', q:'提交的公告被驳回后，内容不会发出去。', o:['对','错'], a:0},
+    {t:'judge', q:'回执里能看到是谁、什么时候提交的。', o:['对','错'], a:0},
+    {t:'fill', q:'从入门助手升到中级助手，要等满几天？', a:['1', '一', '1天', '一天']},
+    {t:'single', q:'下面哪一项不是入门助手的权限？', o:['回执查看', '提交公告等待审核', '把光影推给所有人', '查看表单回执'], a:2},
+    {t:'order', q:'把「助手发一条公告」的流程排好。', s:['在工作台打开提交内容', '填写标题和正文', '提交后进入待审', '管理员点通过', '公告送达到全员邮件']},
+    {t:'single', q:'助手提交的公告由谁审核？', o:['自己审', '管理员审', '系统自动通过', '其他助手投票'], a:1},
+    ],
+    /* ===== 4 级 · 考中级助手权限 ===== */
+    4: [
+    {t:'single', q:'「光影同步给自己」是什么意思？', o:['把自己调好的光影套用到本机', '把配置推给所有人', '备份到云端', '给别人发邮件'], a:0},
+    {t:'single', q:'想把自己的光影配置推给全员，需要？', o:['在工作台点一下就推出去', '提交后由管理员同意才生效', '发到群里让大家自己导入', '让管理员替自己操作'], a:1},
+    {t:'judge', q:'光影码里包含主题、特效开关和光影参数。', o:['对','错'], a:0},
+    {t:'judge', q:'导入光影码后只改了一个变量，界面不会变化。', o:['对','错'], a:1},
+    {t:'fill', q:'从中级助手升到高级助手，要等满几天？', a:['1', '一', '1天', '一天']},
+    {t:'single', q:'全员光影生效后，其他人看到的是？', o:['自己原来的配置', '推送人提交并且获准的那套配置', '随机一套', '系统默认主题'], a:1},
+    {t:'order', q:'把「推一套光影给全员」的流程排好。', s:['先把自己的光影调好', '在工作台提交推送申请', '管理员审核同意', '云端记录这份最新配置', '其他人下次打开自动套用']},
+    {t:'single', q:'光影相关的入口在哪？', o:['设置页的光影码', '助手工作台里的光影项', '管理员面板', '邮件'], a:1},
+    ],
+    /* ===== 5 级 · 考高级助手权限 ===== */
+    5: [
+    {t:'single', q:'游客模式默认每天有多少可用时长？', o:['30 分钟', '60 分钟', '120 分钟', '不限时长'], a:1},
+    {t:'single', q:'游客时间设置允许的范围是？', o:['0 到 24 小时', '0 到 1 小时', '1 到 10 小时', '0 到 60 分钟'], a:0},
+    {t:'judge', q:'游客模式下可以正常看公告、课表、分工和饭价。', o:['对','错'], a:1},
+    {t:'judge', q:'修改游客时长要管理员同意才生效。', o:['对','错'], a:0},
+    {t:'fill', q:'从高级助手升到顶级助手，要等满几天？', a:['1', '一', '1天', '一天']},
+    {t:'single', q:'改完游客时长后，谁受影响？', o:['只有自己', '所有用游客模式的人', '只有管理员', '只有新登录的人'], a:1},
+    {t:'order', q:'把「改游客时长」的流程排好。', s:['在工作台填新的时长', '提交申请', '管理员同意', '云端记录新配置', '游客端下次打开按新时长计算']},
+    {t:'single', q:'游客时长用完之后会怎样？', o:['自动续时', '提示今日时长已用完并退出游客', '自动变成正式账号', '完全没有影响'], a:1},
+    ],
+    /* ===== 6 级 · 考顶级助手权限 ===== */
+    6: [
+    {t:'single', q:'预审助手申请时，能看到申请人的哪些信息？', o:['考核得分、申请次数、提交时间', '只有名字', '只有密码', '什么都没有'], a:0},
+    {t:'single', q:'点「通过审核」之后系统会自动做什么？', o:['直接给他助手身份', '给他发一封核心考核邮件', '什么都不做', '扣他 100 星币'], a:1},
+    {t:'judge', q:'点了通过审核就等于正式成为助手了。', o:['对','错'], a:1},
+    {t:'judge', q:'一个人最多申请 3 次，用完就永久不能再申请。', o:['对','错'], a:0},
+    {t:'fill', q:'核心考核多少分算通过？', a:['60', '六十']},
+    {t:'single', q:'顶级助手能不能给别人定级？', o:['能，随便定', '不能，定级要 7 级（月级）以上才行', '能，但要先申请', '只能降不能升'], a:1},
+    {t:'order', q:'把「一个人从申请到成为实习助手」排好。', s:['助手考核拿到 80 分', '提交申请', '顶级助手预审通过', '核心考核拿到 60 分', '成为 1 级实习助手']},
+    {t:'single', q:'申请被驳回后，对方还能再申请吗？', o:['不能，永久封死', '能，只要还有剩余申请次数', '要交星币才能再申请', '要管理员重新开通账号'], a:1},
+    ],
+    /* ===== 7 级 · 考星级助手权限 ===== */
+    7: [
+    {t:'single', q:'助手发的星币奖励，对方什么时候真正到账？', o:['立即自动到账', '对方在邮件里点领取才到账', '第二天自动到账', '永远不会到'], a:1},
+    {t:'judge', q:'饭钱（买饭余额）调整需要对方手动领取。', o:['对','错'], a:1},
+    {t:'single', q:'发奖励时星币和抽奖券能不能都填 0？', o:['能，当作纯通知', '不能，至少有一项要大于 0', '能，但会被系统退回', '能，表示取消奖励'], a:1},
+    {t:'judge', q:'奖励邮件可以只发给指定的某一个账号。', o:['对','错'], a:0},
+    {t:'fill', q:'从星级助手升到月级助手，要等满几天？', a:['1', '一', '1天', '一天']},
+    {t:'single', q:'发奖励时选「全员」是什么意思？', o:['只发给管理员', '所有账号各收到一份', '只发一份，谁抢到归谁', '只发给游客'], a:1},
+    {t:'order', q:'把「给一个人发 100 星币」排好。', s:['打开发奖励', '选择接收人', '填上星币数量', '发布', '对方在邮件里点领取']},
+    {t:'single', q:'奖励邮件和公告邮件最大的区别是？', o:['奖励要点领取，公告只是通知', '公告要点领取', '两者完全一样', '奖励不占邮件位置'], a:0},
+    ],
+    /* ===== 8 级 · 考月级助手权限 ===== */
+    8: [
+    {t:'single', q:'定级时填 0 表示什么？', o:['变成 1 级', '取消助手身份，回到普通室员', '直接升到最高级', '不做任何改变'], a:1},
+    {t:'judge', q:'月级助手可以把别人定成比自己更高的等级。', o:['对','错'], a:1},
+    {t:'judge', q:'被定级的人要重新打开 App，身份才会更新。', o:['对','错'], a:0},
+    {t:'fill', q:'助手一共分几个等级？', a:['10', '十']},
+    {t:'single', q:'定级的入口在哪？', o:['助手工作台里的定级', '设置页最下面', '邮件里', '游戏里'], a:0},
+    {t:'single', q:'被定级的人会收到什么？', o:['什么都不会收到', '一封等级更新邮件', '一笔星币奖励', '一条公告'], a:1},
+    {t:'order', q:'把「给某人定 3 级」排好。', s:['打开定级', '选中该账号', '输入 3', '确认', '对方下次打开生效']},
+    {t:'single', q:'月级助手能不能取消别人的助手身份？', o:['能，填 0 就是取消', '不能', '只有管理员能取消', '只有域级能取消'], a:0},
+    ],
+    /* ===== 9 级 · 考日级助手权限 ===== */
+    9: [
+    {t:'single', q:'日级助手发公告还要审核吗？', o:['要审核', '不用，直接送达', '要管理员签字', '只能发给自己'], a:1},
+    {t:'single', q:'公告发出后，对方什么时候收到？', o:['立刻弹窗', '下次拉取邮件时收到', '永远收不到', '第二天 0 点'], a:1},
+    {t:'judge', q:'公告可以只发给指定的人，不必发给全员。', o:['对','错'], a:0},
+    {t:'judge', q:'日级助手同时也拥有星级助手的发奖励权限。', o:['对','错'], a:0},
+    {t:'fill', q:'从日级助手升到系级助手，要等满几天？', a:['1', '一', '1天', '一天']},
+    {t:'single', q:'日级助手想给全员发星币，应该用哪个入口？', o:['发公告', '发奖励', '回执查看', '光影同步'], a:1},
+    {t:'order', q:'把「发一条全员公告」排好。', s:['打开发布公告', '标题写清楚', '正文写清楚', '接收人选全员', '发布']},
+    {t:'single', q:'权限累加的情况下，日级助手还拥有下面哪一项？', o:['回执查看', '什么都没有', '只有公告权限', '只有密码查看'], a:0},
+    ],
+    /* ===== 10 级 · 考系级助手权限 ===== */
+    10: [
+    {t:'single', q:'云端免费库最多能放多少条记录？', o:['50 条', '100 条', '500 条', '不限条数'], a:1},
+    {t:'single', q:'「重复区」里显示的是什么？', o:['全部记录', '只显示重复多出来的那一份', '已经删掉的记录', '管理员的记录'], a:1},
+    {t:'judge', q:'1~2 星的记录可以放心清理掉。', o:['对','错'], a:0},
+    {t:'judge', q:'5 星的记录可以自己决定删掉。', o:['对','错'], a:1},
+    {t:'fill', q:'删除评级一共分几档星？', a:['5', '五']},
+    {t:'single', q:'把云端快照里的「饭钱」记录删掉会怎样？', o:['没有任何影响', '该账号的买饭余额会丢', '自动变成 0 但能恢复', '系统会自动备份'], a:1},
+    {t:'order', q:'把「清理云端空间」排好。', s:['打开云端快照', '先看重复区', '清掉 1~2 星的旧记录', '确认剩余条数', '关掉面板']},
+    {t:'single', q:'到 10 级（域级）代表什么？', o:['只是一个称号', '上面所有等级的权限同时开放', '等于注册了一个管理员账号', '不能再用助手功能'], a:1},
+    ],
+  };
   function asstLevelDef(lv) { return ASST_LEVELS[(Number(lv) || 0) - 1] || null; }
   function asstLevelOf() {
     let lv = Number(asstState.level) || 0;
@@ -16136,6 +16298,27 @@ pCanvas.addEventListener('pointerdown',launchPin);
   }
   function asstLevelName() { const d = asstLevelDef(asstLevelOf()); return d ? d.name : ''; }
   function asstLevelReach(lv) { return asstLevelOf() >= Number(lv); }
+  function asstLevelAt() { return Number(asstState.levelAt) || 0; }
+  /* 升级冷却：升到 lv 级要等上一级达成后 wait 天 */
+  function asstLevelWaitDays(lv) {
+    const d = asstLevelDef(lv);
+    return d && d.wait ? d.wait : 0;
+  }
+  function asstLevelReady(lv) {
+    const days = asstLevelWaitDays(lv);
+    const at = asstLevelAt();
+    const need = days * ASST_LV_DAY;
+    const left = Math.max(0, at + need - Date.now());
+    return { ok: left <= 0, left: left, days: days, at: at };
+  }
+  function asstLeftText(ms) {
+    const d = Math.floor(ms / ASST_LV_DAY);
+    const h = Math.floor((ms % ASST_LV_DAY) / 3600000);
+    const m = Math.floor((ms % 3600000) / 60000);
+    if (d > 0) return d + ' 天 ' + h + ' 小时';
+    if (h > 0) return h + ' 小时 ' + m + ' 分';
+    return Math.max(1, m) + ' 分钟';
+  }
   function assistantHas(perm) {
     if (isAdmin) return true;
     const lv = asstLevelOf();
@@ -16145,6 +16328,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     }
     return false;
   }
+  function adminGate(perm) { return isAdmin || assistantHas(perm); }
   function asstPermsOf(lv) {
     const out = [];
     for (let i = 0; i < (Number(lv) || 0); i++) {
@@ -16197,7 +16381,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     { q: '敌方会不会获得称号带来的属性加成？', o: ['会，和我方一样', '不会，只有我方有称号加成', '只在 Boss 关会', '随机获得'], a: 1 },
     { q: '付费背景体验卡使用后什么时候生效？', o: ['第二天 0 点', '立即生效并开始计时', '要重启 App', '要管理员激活'], a: 1 }
   ];
-  let asstState = { status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0, applyCount: 0, coreBest: 0, coreTries: 0, coreAt: 0, level: 0 };
+  let asstState = { status: 'none', score: 0, total: 0, at: 0, best: 0, by: '', decidedAt: 0, applyCount: 0, coreBest: 0, coreTries: 0, coreAt: 0, level: 0, levelAt: 0 };
   let asstAnswers = [];
   let asstPaper = [];
   let asstResult = null;
@@ -16272,8 +16456,13 @@ pCanvas.addEventListener('pointerdown',launchPin);
         asstState.decidedAt = Number(d.decidedAt) || 0;
         asstState.applyCount = Number(d.applyCount) || 0;
         asstState.coreTries = Number(d.coreTries) || 0;
+        const prevLvBefore = Number(asstState.level) || 0;
         if (d.level != null) asstState.level = Math.max(0, Math.min(ASST_LEVELS.length, Number(d.level) || 0));
         else if (d.status === 'intern' || d.status === 'approved') asstState.level = Math.max(asstLevelOf(), 1);
+        asstState.levelAt = Number(d.levelAt) || 0;
+        if (!asstState.levelAt && (Number(asstState.level) || 0) > 0) asstState.levelAt = Number(d.decidedAt) || Number(d.coreAt) || Number(d.at) || 0;
+        // 本地刚升级、云端还没来得及写 levelAt 时，本机先记下来
+        if (!asstState.levelAt && prevLvBefore === 0 && (Number(asstState.level) || 0) > 0) asstState.levelAt = Date.now();
         if (Number(d.best) > asstState.best) asstState.best = Number(d.best) || 0;
         if (Number(d.coreBest) > asstState.coreBest) asstState.coreBest = Number(d.coreBest) || 0;
       }
@@ -16294,17 +16483,25 @@ pCanvas.addEventListener('pointerdown',launchPin);
       }
     }
   }
+  let deskView = 'home';
+  let deskRows = [];
   function openAssistantDesk() {
     if (isGuest || isAdmin) return;
     if (asstLevelOf() <= 0) { gameToast('还不是助手，先通过考核'); return; }
     playClick();
+    deskView = 'home';
     document.getElementById('assistant-exam-modal').classList.add('show');
     asstSync(true);
     renderAssistantDesk();
   }
+  function deskGo(v) { deskView = v; renderAssistantDesk(); }
+  function deskBack() { deskView = 'home'; renderAssistantDesk(); }
   function renderAssistantDesk() {
     const box = document.getElementById('assistant-exam-body');
     if (!box) return;
+    if (deskView === 'submit') return deskRenderSubmit();
+    if (deskView === 'guest') return deskRenderGuest();
+    if (deskView === 'review') return deskRenderReview();
     const lv = asstLevelOf();
     const d = asstLevelDef(lv) || { name: '', desc: '' };
     const perms = asstPermsOf(lv);
@@ -16313,21 +16510,212 @@ pCanvas.addEventListener('pointerdown',launchPin);
       '<span class="asst-chip approved">' + lv + ' 级 · ' + formEsc(d.name) + '</span></div>';
     html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">本级说明：' + formEsc(d.desc) + '</div>';
     const items = [];
-    if (assistantHas('receipt')) items.push({ icon: '📬', name: '回执查看', ok: true, fn: 'openFormInbox(\'\')' });
-    if (assistantHas('form')) items.push({ icon: '📝', name: '发表单 / 公告', ok: false, note: '要管理员审核通过才发布' });
-    if (assistantHas('glowSelf')) items.push({ icon: '🌈', name: '光影同步（给自己）', ok: true, fn: 'openGlowModal()' });
-    if (assistantHas('glowAll')) items.push({ icon: '🌍', name: '光影同步（给所有人）', ok: false, note: '要管理员同意' });
-    if (assistantHas('guestTime')) items.push({ icon: '⏱', name: '游客时间设置', ok: false, note: '要管理员同意' });
-    if (!items.length) html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">本级暂时没有可用的操作，等管理员开放。</div>';
+    if (assistantHas('receipt')) items.push({ icon: '📬', name: '回执查看', fn: "openFormInbox('')" });
+    if (assistantHas('form')) items.push({ icon: '📝', name: '发表单 / 公告', fn: 'deskGo(\'submit\')' });
+    if (assistantHas('glowSelf')) items.push({ icon: '🌈', name: '光影同步（给自己）', fn: 'openGlowModal()' });
+    if (assistantHas('glowAll')) items.push({ icon: '🌍', name: '光影同步（给所有人）', fn: 'deskPushGlow()' });
+    if (assistantHas('guestTime')) items.push({ icon: '⏱', name: '游客时间设置', fn: 'deskGo(\'guest\')' });
+    if (assistantHas('asstReview')) items.push({ icon: '🎓', name: '助手申请预审', fn: 'deskGo(\'review\')' });
+    if (assistantHas('rank')) items.push({ icon: '🎚', name: '助手定级', fn: 'deskGo(\'review\')' });
+    if (assistantHas('reward')) items.push({ icon: '🎁', name: '发奖励邮件', fn: "closeAssistantExam();openAdminNotice('reward')" });
+    if (assistantHas('noticeDirect')) items.push({ icon: '📢', name: '公告免审直发', fn: "closeAssistantExam();openAdminNotice('notice')" });
+    if (assistantHas('snapshot')) items.push({ icon: '🗂', name: '云端低星清理', fn: 'deskCleanCloud()' });
+    if (!items.length) html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">本级还没有开通操作。</div>';
     items.forEach(function (it) {
-      html += '<div class="setting-item inner-glass" style="margin-bottom:8px;' + (it.ok ? 'cursor:pointer;' : 'opacity:.6;') + '"' +
-        (it.ok ? ' onclick="closeAssistantExam();' + it.fn + '"' : '') + '>' +
+      html += '<div class="setting-item inner-glass" style="margin-bottom:8px;cursor:pointer;" onclick="' + it.fn + '">' +
         '<span>' + it.icon + ' ' + formEsc(it.name) + '</span>' +
-        '<span style="font-size:12px;color:' + (it.ok ? '#5fe3c0' : '#9fb0c9') + ';">' + (it.ok ? '可用 ›' : formEsc(it.note || '待开放')) + '</span></div>';
+        '<span style="font-size:12px;color:#5fe3c0;">可用 ›</span></div>';
     });
     html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;margin:8px 0 10px;">已解锁权限：' + (perms.length ? perms.map(function (p0) { return formEsc(ASST_PERM_NAME[p0] || p0); }).join('、') : '暂无') + '</div>';
-    html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="closeAssistantExam()">关闭</button>';
+    html += '<div style="margin-top:6px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);">' + asstLevelBlock() + '</div>';
+    html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:10px;" onclick="closeAssistantExam()">关闭</button>';
     box.innerHTML = html;
+  }
+  /* ---------- 提交待审内容（公告 / 表单） ---------- */
+  function deskRenderSubmit() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">📝 发表单 / 公告</span>' +
+      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>' +
+      '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">提交后进入待审，管理员点通过才会真正发出；被驳回会收到一封邮件说明。</div>';
+    html += '<div style="font-size:12px;color:#8ea3bf;margin:6px 0 4px;">标题</div>' +
+      '<input id="desk-d-title" maxlength="40" placeholder="例如：本周卫生检查提醒" style="width:100%;box-sizing:border-box;background:rgba(0,0,0,.45);color:#eaf2ff;border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:8px 10px;font-size:13px;">';
+    html += '<div style="font-size:12px;color:#8ea3bf;margin:10px 0 4px;">正文</div>' +
+      '<textarea id="desk-d-body" maxlength="800" placeholder="写清楚时间、内容和要求" style="width:100%;box-sizing:border-box;height:96px;resize:none;background:rgba(0,0,0,.45);color:#eaf2ff;border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:8px 10px;font-size:13px;"></textarea>';
+    html += '<button class="btn" style="width:100%;margin-top:10px;" onclick="deskSubmitNotice()">提交公告待审</button>';
+    html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="closeAssistantExam();openFormCompose()">发起表单（同样走审核）</button>';
+    box.innerHTML = html;
+  }
+  async function asstSubmitDraft(type, title, body, payload) {
+    const key = asstAccountKey();
+    if (!key) throw new Error('no-key');
+    const id = 'df' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+    const name = (document.getElementById('settings-name') || {}).innerText || '';
+    const def = {
+      v: 1, id: id, type: type, title: String(title || '').slice(0, 60), body: String(body || '').slice(0, 1200),
+      payload: payload || null, from: key, fromName: name, fromLv: asstLevelOf(),
+      ts: Date.now(), status: 'pending', by: ''
+    };
+    await formPost('draft/' + encodeURIComponent(id), def);
+    return id;
+  }
+  async function deskSubmitNotice() {
+    const t = String((document.getElementById('desk-d-title') || {}).value || '').trim();
+    const b = String((document.getElementById('desk-d-body') || {}).value || '').trim();
+    if (!t) { gameToast('先写标题'); return; }
+    if (!b) { gameToast('先写正文'); return; }
+    try {
+      await asstSubmitDraft('notice', t, b, null);
+      playSuccess(); gameToast('已提交，等管理员审核');
+      deskBack();
+    } catch (e) { alert('提交失败，检查网络后重试'); }
+  }
+  async function deskPushGlow() {
+    const cfg = buildGlowCfg();
+    showConfirm('把你现在这套光影推给全员吗？\n\n主题：' + cfg.t + '\n提交后要管理员同意才会真正生效。', async function () {
+      try {
+        await asstSubmitDraft('glow', '光影全员同步申请', '申请把当前这套光影推给全员', cfg);
+        playSuccess(); gameToast('已提交，等管理员同意');
+        deskBack();
+      } catch (e) { alert('提交失败，检查网络后重试'); }
+    });
+  }
+  function deskRenderGuest() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">⏱ 游客时间设置</span>' +
+      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>' +
+      '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">游客模式每人每天可用时长，范围 0~24 小时，默认 1 小时。提交后要管理员同意才生效。</div>';
+    html += '<div style="font-size:12px;color:#8ea3bf;margin:6px 0 4px;">新时长（小时）</div>' +
+      '<input id="desk-g-hours" type="number" min="0" max="24" step="0.5" value="1" style="width:100%;box-sizing:border-box;background:rgba(0,0,0,.45);color:#eaf2ff;border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:8px 10px;font-size:13px;">';
+    html += '<button class="btn" style="width:100%;margin-top:10px;" onclick="deskSubmitGuest()">提交申请</button>';
+    box.innerHTML = html;
+  }
+  async function deskSubmitGuest() {
+    const h = parseFloat((document.getElementById('desk-g-hours') || {}).value);
+    if (isNaN(h) || h < 0 || h > 24) { gameToast('填 0~24 之间的数字'); return; }
+    try {
+      await asstSubmitDraft('guest', '游客时长调整申请', '申请把游客模式每日可用时长改为 ' + h + ' 小时', { hours: h });
+      playSuccess(); gameToast('已提交，等管理员同意');
+      deskBack();
+    } catch (e) { alert('提交失败，检查网络后重试'); }
+  }
+  /* ---------- 助手侧：申请预审 / 定级 ---------- */
+  function deskGoReview() { deskView = 'review'; deskLoadReview(); }
+  async function deskLoadReview() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    box.innerHTML = '<div style="font-size:13px;color:#9fb0c9;">正在读取助手名单…</div>';
+    try {
+      const entries = await formListEntries();
+      const rows = entries.filter(function (e) { return e && String(e.path || '').indexOf('assistant/') === 0; });
+      const detail = await Promise.all(rows.map(function (e) {
+        return formGet(e.path).then(function (d) { return { path: e.path, updatedAt: Number(e.updated_at) || 0, data: d || {} }; }).catch(function () { return null; });
+      }));
+      deskRows = detail.filter(Boolean).map(function (r) {
+        r.data = r.data || {};
+        if (!r.data.key) { try { r.data.key = decodeURIComponent(String(r.path).split('/')[1] || ''); } catch (e) { r.data.key = String(r.path).split('/')[1] || ''; } }
+        return r;
+      }).sort(function (a, b) {
+        const pa = a.data.status === 'pending' ? 0 : 1, pb = b.data.status === 'pending' ? 0 : 1;
+        if (pa !== pb) return pa - pb;
+        return (b.updatedAt || 0) - (a.updatedAt || 0);
+      });
+    } catch (e) {
+      box.innerHTML = '<div style="font-size:13px;color:#ff9b9b;">读取失败，检查网络后重试。</div><button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="deskLoadReview()">重试</button>';
+      return;
+    }
+    deskRenderReview();
+  }
+  function deskRenderReview() {
+    const box = document.getElementById('assistant-exam-body');
+    if (!box) return;
+    const canReview = assistantHas('asstReview');
+    const canRank = assistantHas('rank');
+    const myLv = asstLevelOf();
+    const pending = deskRows.filter(function (r) { return r.data.status === 'pending'; }).length;
+    let html = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">' +
+      '<span style="font-size:15px;color:#eaf2ff;font-weight:700;">🎓 助手申请预审</span>' +
+      '<span onclick="deskBack()" style="cursor:pointer;color:#8ea3bf;font-size:13px;">‹ 返回</span></div>';
+    html += '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">待审 ' + pending + ' 人 · 通过后会给他发核心考核邮件；核心考核过 60 分才成为 1 级实习生。' +
+      (canRank ? '<br>你还能定级，最高只能定到你自己这一级（' + myLv + ' 级）。' : '') + '</div>';
+    if (!deskRows.length) html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">还没有人提交申请</div>';
+    deskRows.forEach(function (r, i) {
+      const d = r.data;
+      const st = d.status || 'pending';
+      const dlv = Number(d.level) || (st === 'intern' ? 1 : 0);
+      const dname = (ASST_LEVELS[dlv - 1] || {}).name || '';
+      const chip = '<span class="asst-chip ' + (dlv > 0 || st === 'core' ? 'approved' : st) + '">' + (dlv > 0 ? (dlv + ' 级 · ' + dname) : st === 'core' ? '待核心考核' : st === 'pending' ? '待审核' : '未通过') + '</span>';
+      html += '<div class="asst-q" style="padding:10px 12px;">' +
+        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
+        '<span style="font-size:14px;color:#eaf2ff;font-weight:600;">' + formEsc(d.name || d.key || '未知') + ' · ' + formEsc(d.bed || '') + '</span>' + chip + '</div>' +
+        '<div style="font-size:12px;color:#9fb0c9;margin-top:5px;">得分 ' + (Number(d.score) || 0) + '/' + (Number(d.total) || ASST_PULL) + ' · 第 ' + (Number(d.applyCount) || 1) + '/' + ASST_APPLY_MAX + ' 次申请</div>';
+      html += '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">';
+      if (canReview && st === 'pending') {
+        html += '<button class="btn btn-small" style="flex:1;" onclick="deskReviewAct(' + i + ',\'approve\')">✅ 通过</button>';
+        html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="deskReviewAct(' + i + ',\'reject\')">✖ 驳回</button>';
+      }
+      if (canRank) html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="deskRank(' + i + ')">🎚 定级</button>';
+      html += '</div></div>';
+    });
+    html += '<button class="btn btn-small" style="width:100%;margin-top:8px;" onclick="deskLoadReview()">🔄 刷新</button>';
+    box.innerHTML = html;
+  }
+  function deskReviewAct(idx, act) {
+    const row = deskRows[idx];
+    if (!row) return;
+    const d = row.data || {};
+    const who = (d.name || d.key || '该同学') + (d.bed ? '（' + d.bed + '）' : '');
+    const ok = act === 'approve';
+    showConfirm((ok ? '通过 ' : '驳回 ') + who + ' 的助手申请吗？\n\n' + (ok ? '通过后会自动发核心考核邮件。' : '驳回会自动发一封重考提醒邮件，对方可以重新考再申请。'), async function () {
+      try {
+        await formPost(row.path, Object.assign({}, d, { status: ok ? 'core' : 'rejected', decidedAt: Date.now(), by: (document.getElementById('settings-name') || {}).innerText || '助手' }));
+        playSuccess();
+        if (ok) {
+          try { await asstSendMail([d.key || ''], '🧪 助手申请已通过 · 请参加核心考核', asstCoreMailBody()); } catch (e) { }
+          gameToast('已通过，核心考核邮件已发出');
+        } else {
+          try {
+            await asstSendMail([d.key || ''], '🔄 助手申请未通过 · 请重新考核',
+              '你提交的助手申请这次没有通过。\n\n请重新参加管理助手考核：答对 8 题（80 分）就能再次提交申请。');
+          } catch (e) { }
+          gameToast('已驳回，重考邮件已发出');
+        }
+        deskLoadReview();
+      } catch (e) { alert('操作失败，检查网络后重试'); }
+    });
+  }
+  function deskRank(idx) {
+    const row = deskRows[idx];
+    if (!row) return;
+    const d = row.data || {};
+    const who = (d.name || d.key || '该同学') + (d.bed ? '（' + d.bed + '）' : '');
+    const myLv = asstLevelOf();
+    const cur = Number(d.level) || 0;
+    const v = prompt('把 ' + who + ' 定到几级？\n\n0 = 取消助手身份\n你最高只能定到 ' + myLv + ' 级', String(Math.min(cur, myLv)));
+    if (v === null) return;
+    let lv = Math.max(0, Math.min(ASST_LEVELS.length, parseInt(v, 10) || 0));
+    if (lv > myLv) { alert('不能超过你自己的等级（' + myLv + ' 级）'); return; }
+    const nm = (ASST_LEVELS[lv - 1] || {}).name || '';
+    showConfirm('把 ' + who + ' 设为 ' + (lv > 0 ? lv + ' 级 · ' + nm : '普通室员') + ' 吗？', async function () {
+      try {
+        await formPost(row.path, Object.assign({}, d, { level: lv, status: lv > 0 ? 'intern' : 'none', levelAt: Date.now(), decidedAt: Date.now(), by: (document.getElementById('settings-name') || {}).innerText || '助手' }));
+        playSuccess(); gameToast('已设为 ' + (lv > 0 ? lv + ' 级' : '普通室员'));
+        if (lv > 0) { try { await asstSendMail([d.key || ''], '🎖 你的助手等级已更新', '已把你设为「' + lv + ' 级 · ' + nm + '」。重新打开 App 后生效。'); } catch (e) { } }
+        deskLoadReview();
+      } catch (e) { alert('操作失败，检查网络后重试'); }
+    });
+  }
+  async function deskCleanCloud() {
+    showConfirm('清理云端 1~2 星的旧记录和重复项吗？\n\n只会删掉最安全的那一批，4~5 星不会被碰。', async function () {
+      try {
+        const n = await formPruneCloudSnapshots(false);
+        gameToast(n ? ('已清理 ' + n + ' 条') : '没有需要清理的记录');
+        playSuccess();
+      } catch (e) { alert('清理失败，检查网络后重试'); }
+    });
   }
   function openAssistantExam() {
     if (isGuest) { gameToast('游客模式不能参加考核'); return; }
@@ -16352,17 +16740,22 @@ pCanvas.addEventListener('pointerdown',launchPin);
     if (nextLv <= ASST_LEVELS.length) {
       const nd = asstLevelDef(nextLv);
       const bank = ASST_LEVEL_EXAM[nextLv] || [];
+      const ready = asstLevelReady(nextLv);
       html += '<div style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);">' +
         '<div style="font-size:13px;color:#ffd76a;font-weight:700;margin-bottom:6px;">' + nextLv + ' 级 · ' + formEsc(nd.name) + '（未解锁）</div>' +
         '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:8px;">' + formEsc(nd.desc) + '</div>';
-      if (bank.length) {
-        html += '<button class="btn btn-small" style="width:100%;" onclick="asstStartLevelExam(' + nextLv + ')">参加 ' + nextLv + ' 级考核</button>';
+      if (!ready.ok) {
+        html += '<div style="font-size:12px;color:#ffd76a;line-height:1.7;margin-bottom:8px;">⏳ 冷却中：升到 ' + lv + ' 级要满 ' + ready.days + ' 天才能参加下一级考核，还剩 <b>' + asstLeftText(ready.left) + '</b>。</div>' +
+          '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantDesk()">还没到时间</button>';
+      } else if (bank.length) {
+        html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;margin-bottom:8px;">共 ' + bank.length + ' 题，答对 ' + Math.ceil(bank.length * ASST_LEVEL_PASS / 100) + ' 题（' + ASST_LEVEL_PASS + ' 分）通过，题目考的是你本级及以下的权限。</div>' +
+          '<button class="btn btn-small" style="width:100%;" onclick="asstStartLevelExam(' + nextLv + ')">参加 ' + nextLv + ' 级考核</button>';
       } else {
         html += '<div style="font-size:12px;color:#7f8fa6;line-height:1.7;">该等级考核题目还没配置好，等管理员发布后再来。</div>';
       }
       html += '</div>';
     } else {
-      html += '<div style="font-size:12px;color:#ffd76a;line-height:1.7;margin-top:10px;">已经是最高等级。</div>';
+      html += '<div style="font-size:12px;color:#ffd76a;line-height:1.7;margin-top:10px;">已经是最高等级（10 级 · 域级助手）。</div>';
     }
     return html;
   }
@@ -16372,6 +16765,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
     const bank = ASST_LEVEL_EXAM[lv] || [];
     if (!bank.length) { alert('该等级考核题目还没配置好'); return; }
     if (!asstLevelReach(lv - 1)) { alert('要先通过 ' + (lv - 1) + ' 级考核才能考这一级'); return; }
+    const rd = asstLevelReady(lv);
+    if (!rd.ok) { alert('还要等 ' + asstLeftText(rd.left) + ' 才有资格参加 ' + lv + ' 级考核。\n\n升到 ' + (lv - 1) + ' 级要满 ' + rd.days + ' 天才开考。'); return; }
     if (!confirm(lv + ' 级考核一共 ' + bank.length + ' 题，一题一题往下走，交卷后当场出分。\n\n现在开始吗？')) return;
     coreMode = 'level'; coreTargetLv = Number(lv) || 1;
     corePaper = asstShuffle(bank.slice()).map(function (item) {
@@ -16714,7 +17109,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
     corePaper.forEach(function (it, i) { if (coreIsRight(it, coreAnswers[i])) right++; });
     const score = Math.round(right * 100 / corePaper.length);
     const mode = coreMode || 'core';
-    const pass = score >= ASST_CORE_PASS;
+    const passLine = (mode === 'level') ? ASST_LEVEL_PASS : ASST_CORE_PASS;
+    const pass = score >= passLine;
     coreResult = { right: right, total: corePaper.length, score: score, pass: pass, mode: mode, lv: coreTargetLv };
     if (mode === 'core' && score > (Number(asstState.coreBest) || 0)) asstState.coreBest = score;
     const key = asstAccountKey();
@@ -16729,6 +17125,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
           coreBest: asstState.coreBest, coreTries: (Number(asstState.coreTries) || 0) + 1,
           coreAt: Date.now(), decidedAt: Date.now(), by: pass ? '自动通过' : '考核未过',
           level: pass ? (mode === 'core' ? Math.max(asstLevelOf(), 1) : Math.max(asstLevelOf(), coreTargetLv)) : asstLevelOf(),
+          levelAt: pass ? Date.now() : (Number(asstLevelAt()) || 0),
           applyCount: Number(asstState.applyCount) || 0,
           appVersion: (typeof APP_VERSION !== 'undefined' ? APP_VERSION : '')
         });
@@ -16736,9 +17133,9 @@ pCanvas.addEventListener('pointerdown',launchPin);
       if (mode === 'core') {
         asstState.coreTries = (Number(asstState.coreTries) || 0) + 1;
         asstState.status = pass ? 'intern' : 'rejected';
-        if (pass) asstState.level = Math.max(asstLevelOf(), 1);
+        if (pass) { asstState.level = Math.max(asstLevelOf(), 1); asstState.levelAt = Date.now(); }
       } else {
-        if (pass) { asstState.level = Math.max(asstLevelOf(), coreTargetLv); asstState.status = 'intern'; }
+        if (pass) { asstState.level = Math.max(asstLevelOf(), coreTargetLv); asstState.status = 'intern'; asstState.levelAt = Date.now(); }
       }
       asstSaveLocal(); asstApplyToUI();
     } catch (e) {
@@ -16760,7 +17157,8 @@ pCanvas.addEventListener('pointerdown',launchPin);
         (coreResult.mode === 'level' ? '考核通过，你现在是 ' + coreResult.lv + ' 级 · ' + formEsc(nm) + '。' : '核心考核通过，你已经是实习助手了。') +
         '身份会显示在个人页身份下方。</div>';
     } else {
-      html += '<div style="font-size:13px;color:#ff9b9b;line-height:1.8;margin-bottom:10px;">没到 ' + ASST_CORE_PASS + ' 分，本次机会失效。需要重新完成管理助手考核并再次申请（剩余申请机会 ' + asstApplyLeft() + ' 次）。</div>';
+      html += '<div style="font-size:13px;color:#ff9b9b;line-height:1.8;margin-bottom:10px;">没到 ' + (coreResult.mode === 'level' ? ASST_LEVEL_PASS : ASST_CORE_PASS) + ' 分，这次没过。' +
+        (coreResult.mode === 'level' ? '等级不变，随时可以重新考一次，不消耗申请机会。' : '本次机会失效。需要重新完成管理助手考核并再次申请（剩余申请机会 ' + asstApplyLeft() + ' 次）。') + '</div>';
     }
     html += '<button class="btn btn-small btn-outline" style="width:100%;" onclick="renderAssistantHome()">返回</button>';
     box.innerHTML = html;
@@ -16820,8 +17218,121 @@ pCanvas.addEventListener('pointerdown',launchPin);
     });
   }
   /* ---------- 管理员侧：审批 ---------- */
+  /* ---------- 管理员侧：助手提交的待审内容 ---------- */
+  let draftRows = [];
+  function openDraftReview() {
+    if (isGuest || !adminGate('asstReview')) { gameToast('你的等级没有这个权限'); return; }
+    playClick();
+    document.getElementById('draft-review-modal').classList.add('show');
+    loadDraftReview();
+  }
+  function closeDraftReview() { document.getElementById('draft-review-modal').classList.remove('show'); }
+  async function loadDraftReview() {
+    const box = document.getElementById('draft-review-body');
+    if (!box) return;
+    box.innerHTML = '<div style="font-size:13px;color:#9fb0c9;">正在读取待审内容…</div>';
+    try {
+      const entries = await formListEntries();
+      const rows = entries.filter(function (e) { return e && String(e.path || '').indexOf('draft/') === 0; });
+      const detail = await Promise.all(rows.map(function (e) {
+        return formGet(e.path).then(function (d) { return { path: e.path, updatedAt: Number(e.updated_at) || 0, data: d || {} }; }).catch(function () { return null; });
+      }));
+      draftRows = detail.filter(Boolean).map(function (r) {
+        r.data = r.data || {};
+        if (!r.data.id) { try { r.data.id = decodeURIComponent(String(r.path).split('/')[1] || ''); } catch (e) { r.data.id = String(r.path).split('/')[1] || ''; } }
+        return r;
+      }).sort(function (a, b) {
+        const pa = a.data.status === 'pending' ? 0 : 1, pb = b.data.status === 'pending' ? 0 : 1;
+        if (pa !== pb) return pa - pb;
+        return (Number(b.data.ts) || 0) - (Number(a.data.ts) || 0);
+      });
+    } catch (e) {
+      box.innerHTML = '<div style="font-size:13px;color:#ff9b9b;">读取失败，检查网络后重试。</div><button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="loadDraftReview()">重试</button>';
+      return;
+    }
+    renderDraftReview();
+  }
+  const DRAFT_TYPE_NAME = { notice: '📢 公告', form: '📝 表单', glow: '🌈 光影全员', guest: '⏱ 游客时长' };
+  function renderDraftReview() {
+    const box = document.getElementById('draft-review-body');
+    if (!box) return;
+    const pending = draftRows.filter(function (r) { return (r.data.status || 'pending') === 'pending'; }).length;
+    let html = '<div style="font-size:12px;color:#9fb0c9;line-height:1.7;margin-bottom:10px;">待审 ' + pending + ' 条 · 通过后立即生效（公告/表单直接送达，光影与游客时长写进云端，所有人下次打开自动套用）。</div>';
+    if (!draftRows.length) html += '<div style="font-size:13px;color:#7f8fa6;padding:10px 0;">还没有助手提交内容</div>';
+    draftRows.forEach(function (r, i) {
+      const d = r.data;
+      const st = d.status || 'pending';
+      const tname = DRAFT_TYPE_NAME[d.type] || d.type || '内容';
+      const chip = '<span class="asst-chip ' + (st === 'approved' ? 'approved' : st === 'rejected' ? 'rejected' : 'pending') + '">' + (st === 'approved' ? '已发布' : st === 'rejected' ? '已驳回' : '待审核') + '</span>';
+      const when = d.ts ? new Date(Number(d.ts)).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }) : '';
+      let extra = '';
+      if (d.type === 'guest' && d.payload) extra = '<div style="font-size:12px;color:#9fe8ff;margin-top:4px;">目标时长：' + formEsc(String(d.payload.hours)) + ' 小时</div>';
+      if (d.type === 'glow' && d.payload) extra = '<div style="font-size:12px;color:#9fe8ff;margin-top:4px;">主题：' + formEsc(String(d.payload.t || '')) + '</div>';
+      if (d.type === 'form' && d.payload) extra = '<div style="font-size:12px;color:#9fe8ff;margin-top:4px;">题目 ' + ((d.payload.questions || []).length) + ' 道 · 截止 ' + Math.max(1, Math.round(((Number(d.payload.deadline) || 0) - Date.now()) / 86400000)) + ' 天</div>';
+      html += '<div class="asst-q" style="padding:10px 12px;">' +
+        '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">' +
+        '<span style="font-size:14px;color:#eaf2ff;font-weight:600;">' + formEsc(d.title || '（无标题）') + '</span>' + chip + '</div>' +
+        '<div style="font-size:12px;color:#9fb0c9;margin-top:4px;">' + tname + ' · 来自 ' + formEsc(d.fromName || d.from || '助手') + ' · ' + formEsc(when) + '</div>' +
+        (d.body ? '<div style="font-size:12px;color:#dfe7f5;line-height:1.6;margin-top:6px;white-space:pre-wrap;">' + formEsc(String(d.body).slice(0, 300)) + '</div>' : '') +
+        extra;
+      if (st === 'pending') {
+        html += '<div style="display:flex;gap:8px;margin-top:8px;">' +
+          '<button class="btn btn-small" style="flex:1;" onclick="draftDecide(' + i + ',\'approve\')">✅ 发布</button>' +
+          '<button class="btn btn-small btn-outline" style="flex:1;" onclick="draftDecide(' + i + ',\'reject\')">✖ 驳回</button>' +
+          '</div>';
+      }
+      html += '</div>';
+    });
+    html += '<button class="btn btn-small" style="width:100%;margin-top:8px;" onclick="loadDraftReview()">🔄 刷新</button>';
+    html += '<button class="btn btn-small btn-outline" style="width:100%;margin-top:8px;" onclick="closeDraftReview()">关闭</button>';
+    box.innerHTML = html;
+  }
+  function draftDecide(idx, act) {
+    const row = draftRows[idx];
+    if (!row) return;
+    const d = row.data || {};
+    const who = d.fromName || d.from || '助手';
+    const ok = act === 'approve';
+    const typeName = (DRAFT_TYPE_NAME[d.type] || '内容').replace(/^[^ ]+ /, '');
+    showConfirm((ok ? '通过并发布' : '驳回') + '「' + (d.title || '') + '」吗？\n\n来自 ' + who + '。' +
+      (ok ? (d.type === 'notice' || d.type === 'form' ? '通过后会直接送到全员。' : '通过后写进云端，所有人下次打开自动生效。') : '驳回会给他发一封邮件。'), async function () {
+      try {
+        if (ok) {
+          if (d.type === 'notice') {
+            const nid = 'nt' + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36);
+            await formPost('notice/' + encodeURIComponent(nid), {
+              v: 1, id: nid, title: String(d.title || '寝室公告'), body: String(d.body || ''),
+              ts: Date.now(), to: ['*'], minVC: 350, fromDraft: d.id, fromAssistant: d.from
+            });
+          } else if (d.type === 'form') {
+            const def = Object.assign({}, d.payload || {});
+            if (!def.id) throw new Error('bad-form');
+            await formPost('form/' + encodeURIComponent(def.id), def);
+          } else if (d.type === 'glow') {
+            await formPost('broadcast/glow', { v: 1, ts: Date.now(), by: who, from: d.from, cfg: d.payload || {} });
+          } else if (d.type === 'guest') {
+            const h = Math.max(0, Math.min(24, Number((d.payload || {}).hours) || 0));
+            await formPost('cfg/guest', { v: 1, ts: Date.now(), hours: h, by: who });
+          } else {
+            throw new Error('bad-type');
+          }
+        }
+        try { await formDelete(row.path); } catch (e) { }
+        playSuccess();
+        try {
+          await asstSendMail([d.from || ''], ok ? '✅ 你提交的内容已发布' : '✖ 你提交的内容被驳回',
+            ok ? ('你提交的「' + (d.title || '') + '」已经通过审核并发布。') : ('你提交的「' + (d.title || '') + '」这次没有通过审核，可以修改后重新提交。'));
+        } catch (e) { }
+        gameToast(ok ? '已发布' : '已驳回');
+        if (ok) setTimeout(function () { try { mailFetch(true); } catch (e) { } }, 400);
+        loadDraftReview();
+      } catch (e) {
+        alert('操作失败，检查网络后重试');
+      }
+    });
+  }
   function openAdminAssistant() {
-    if (isGuest || !isAdmin) { gameToast('只有管理员能审批管理助手'); return; }
+    if (isGuest || !adminGate('asstReview')) { gameToast('只有管理员或 5 级以上助手能审批'); return; }
     playClick();
     document.getElementById('admin-assistant-modal').classList.add('show');
     loadAssistantApps();
@@ -16876,7 +17387,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
           '<div style="display:flex;gap:8px;margin-top:8px;">';
         if (st !== 'approved' && st !== 'core' && st !== 'intern') html += '<button class="btn btn-small" style="flex:1;" onclick="asstDecide(' + i + ',\'approved\')">✅ 通过审核</button>';
         if (st !== 'intern' && st !== 'approved') html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'intern\')">🧪 转实习</button>';
-        html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'level\')">🎚 定级</button>';
+        if (adminGate('rank')) html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'level\')">🎚 定级</button>';
         if (st !== 'rejected') html += '<button class="btn btn-small btn-outline" style="flex:1;" onclick="asstDecide(' + i + ',\'rejected\')">✖ 不通过</button>';
         html += '<button class="btn btn-small btn-outline" style="flex:0 0 74px;" onclick="asstDecide(' + i + ',\'delete\')">🗑 删除</button>';
         html += '</div></div>';
@@ -16910,16 +17421,20 @@ pCanvas.addEventListener('pointerdown',launchPin);
       return;
     }
     if (action === 'level') {
+      if (!adminGate('rank')) { gameToast('你的等级没有定级权限'); return; }
+      const myLv = isAdmin ? 99 : asstLevelOf();
       const cur = Number(d.level) || (d.status === 'intern' ? 1 : 0);
       const v = prompt('设定 ' + who + ' 的助手等级：\n\n0 = 取消助手身份\n1 实习 / 2 入门 / 3 中级 / 4 高级\n5 顶级 / 6 星 / 7 月 / 8 日 / 9 系 / 10 域', String(cur));
       if (v === null) return;
       const lv = Math.max(0, Math.min(ASST_LEVELS.length, parseInt(v, 10) || 0));
+      if (lv > myLv) { alert('不能定到比自己高的等级（最高 ' + myLv + ' 级）'); return; }
       const nm = (ASST_LEVELS[lv - 1] || {}).name || '';
       showConfirm('把 ' + who + ' 设为 ' + (lv > 0 ? lv + ' 级 · ' + nm : '普通室员') + ' 吗？', async function () {
         try {
           await formPost(row.path, Object.assign({}, d, {
             level: lv,
             status: lv > 0 ? 'intern' : 'none',
+            levelAt: Date.now(),
             decidedAt: Date.now(), by: '小缘'
           }));
           playSuccess(); gameToast('已设为 ' + (lv > 0 ? lv + ' 级' : '普通室员'));
@@ -17712,7 +18227,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     return formRewardText(def);
   }
   function openFormCompose() {
-    if (!isAdmin) { gameToast('只有管理员能发表单邮件'); return; }
+    if (!adminGate('form')) { gameToast('你的等级还不能发表单'); return; }
     playClick();
     formDraft = { title: '', intro: '', deadlineDays: 3, questions: [{ id: 'q1', label: '', type: 'text', required: true, options: '' }], scope: 'all', to: [] };
     document.getElementById('form-title').value = '';
@@ -17828,7 +18343,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
       </div>`).join('');
   }
   async function formSendMail() {
-    if (!isAdmin || !formDraft) return;
+    if (!adminGate('form') || !formDraft) return;
     const title = (document.getElementById('form-title').value || '').trim();
     const intro = (document.getElementById('form-intro').value || '').trim();
     const days = Math.max(1, Math.min(30, Number(document.getElementById('form-deadline').value) || 3));
@@ -17861,13 +18376,20 @@ pCanvas.addEventListener('pointerdown',launchPin);
     const btn = (typeof event !== 'undefined' && event) ? event.target : null;
     if (btn) { btn.disabled = true; btn.innerText = '发送中…'; }
     try {
-      await formPost('form/' + encodeURIComponent(id), def);
-      formMergeMail(def);
-      mailSave();
-      renderMailList();
-      closeFormCompose();
-      gameToast('📝 表单邮件已发送，等待回执');
-      playSuccess();
+      if (isAdmin) {
+        await formPost('form/' + encodeURIComponent(id), def);
+        formMergeMail(def);
+        mailSave();
+        renderMailList();
+        closeFormCompose();
+        gameToast('📝 表单邮件已发送，等待回执');
+        playSuccess();
+      } else {
+        await asstSubmitDraft('form', title, intro || title, def);
+        closeFormCompose();
+        gameToast('📝 表单已提交待审，管理员通过后才会发出去');
+        playSuccess();
+      }
     } catch (e) {
       gameToast('表单发送失败，检查网络后再试');
     } finally {
