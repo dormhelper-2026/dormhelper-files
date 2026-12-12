@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212g";
+  const HOT_PKG_ID = "20261212h";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -16565,6 +16565,7 @@ pCanvas.addEventListener('pointerdown',launchPin);
     try {
       (typeof ROSTER !== 'undefined' ? ROSTER : []).forEach(function (u) {
         if (!u || !u.name) return;
+        if (!u.bed || /管理员|测试/.test(String(u.name)) || /管理员|测试/.test(String(u.bed))) return;
         const k = String(u.name) + '_' + String(u.bed);
         const st = setMap[k];
         rows.push({ key: k, name: String(u.name), bed: String(u.bed || ''), has: st ? st.has : false, at: st ? st.at : 0, reported: !!st });
@@ -16573,10 +16574,11 @@ pCanvas.addEventListener('pointerdown',launchPin);
     } catch (e) { }
     Object.keys(setMap).forEach(function (k) {
       const st = setMap[k];
-      if (k === (asstAccountKey() || '')) return;
-      rows.push({ key: k, name: st.name || k.split('_')[0], bed: st.bed || (k.split('_')[1] || ''), has: st.has, at: st.at, reported: true });
+      const bd = String(st.bed || k.split('_')[1] || '');
+      if (!bd || /管理员|测试/.test(bd) || /管理员|测试/.test(String(st.name || ''))) return;
+      rows.push({ key: k, name: st.name || k.split('_')[0], bed: bd, has: st.has, at: st.at, reported: true });
     });
-    rows.sort(function (x, y) { return String(x.bed).localeCompare(String(y.bed)); });
+    rows.sort(function (x, y) { return String(x.bed).localeCompare(String(y.bed), 'zh-Hans-CN'); });
     let setN = 0;
     rows.forEach(function (r) { if (r.has) setN++; });
     let list = '';

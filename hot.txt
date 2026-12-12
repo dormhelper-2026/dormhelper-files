@@ -1,13 +1,13 @@
 {
-  "hot": "20261212g",
-  "sha": "ac728714fff849d09e5579c9a01a317d1be91e85ceb866b1a478518fc35c21b9",
-  "sig": "eHF7nf1tZQt1Eov+fR097+7oTfc0dXKbrb5JMpXpvd+uqy2iqzorpY0icl14UO6R0KepReVkedIxKhOgZO7/+4lfNyAoxBui+ciOSaDvrLYDqMNGQwufws7hI+0vA0P6DbjnJcLqy+xfqtVA8xzb/2X72P9LqVSeKIGp3SVLSn203BMhlSfgn9/ymhj04oTWiQtnQYsjWqHMSCji2F8S3nazUl4nRoAL/tplLZ7mirPKNJUUr5/IJI5lqLYuu0ytukzqkPKFBgXDhTBFpxsAjvFuaWQoPq4fuCgNnMzXMm9/4FBEOBv6KsJAfA3faCw1LkdnKAluz71c283fCTIHpA==",
+  "hot": "20261212h",
+  "sha": "a8f5bd6b54000daf20f902ef19011f5962cc5896efe1d0537b792fe6b7e9b08a",
+  "sig": "IdDLW/myDlWyFXydpmd7+Op4pUkv6UjpxSpgGjovB1F7cp2sCZzOMwaLHttFiHWSaG1Shjusr7saidThHurkFxfeEUX+U8aMeESJuZdooVV6ABDc+f2X372F5Ckwu5aMAplEC1QviivKZKj5O7xL4mObsQo1uQstBS3zLJ+LcZSfHN8yJ6krxl04VNmEpUSV22MqkmOVK2d+Sv8uqpXd0ROqW2J4EZ/95Ewukc+nRDZmUczke48oVwAvIZUelQ5HP1edKaypShCSq2mvik+z3teLEd5/9Vjz+0tCH4Z/JoUf1mSomHnKB9Rx+3E5nNywcEB3OMQEqAwqVqiTv9p8ow==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212g.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212g.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212g.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212g.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212h.html"
   ],
-  "notes": "1 级「床位与密码」只显示已设置 / 未设置，不给任何明文密码"
+  "notes": "床位密码名单不再显示管理号与测试号，按床位排序"
 }
