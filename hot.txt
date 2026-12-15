@@ -1,13 +1,13 @@
 {
-  "hot": "20261215d",
-  "sha": "6becfc6fcfa4b199b54324bd84bb4a51d1383294e8709e25f5624964f1516b0b",
-  "sig": "gT+ocfa4LReRHb34M68EoAJoMHqF6YOg73RXQR8WVAIgiGZILFkJoM8546fD2qUvWm10bEEQuYJeUrGko6jZL7QxsdURYuaGL1MGCQ3akNxOtD+YYQoCu5vPUfNpDulo4HFuCq6eTNLu/X3hS9nYiRX1uvcQBTjUyeqC4ex3dbm11/ibR+7S+RNl7uQsV6ABQHqs069S2eLwXh+BeR+YYlS3gF6bWoBe1Hj39y7BIWHTJi1g0T9RxNQ8QbFN06Yap39N0Y5Rk6Qj25UdaCYl/cW9CjI6mljKubqRsuLQfy6sMtBN57qMc8jrThHbUva6/ncFgvTayFGa7peLUIahXw==",
+  "hot": "20261215e",
+  "sha": "6acc58b876ac65f037c4dc1af6856e63871a146a6a41aca917cc54909be911b6",
+  "sig": "GZ5DvM3X4jGnq+Zes/u4utg2TVzBE3fVu2IcBV+vuZyWHHEb0TiVddhdyDOs3ybHfAJCTgWCijr5efQd/LyiSBgRKRQcwSQTkszm3yGUWf0+3CEPixr1/heSPkWXxzToqbE6TWlJM94gkA4Bdsv8+8Y6v/5oaQPIgcCxHNJvVQ+KBHdVBB/WpPBXlQxwt2vJVm6TRMArOP1Yq37PXROtNBO+lL2WS+HN+oyjQZdRDgY1eHPjhUZdQLTNv8QpPLLOaF5QhYKV82T8feEgLaiRhmzDOfeKyvmri0HbkRCeQWXFqooJ737jAEc9cbvBk5DT0i0RMlY7nURbl6cfIhtzdw==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html"
   ],
-  "notes": "6.01.002：修复检查更新误报失败（清单版本比本机旧就判错），断网时回退到上次核对结果"
+  "notes": "6.01.003：新增「极光雪夜」限定动态背景（极光/雪山/冰湖三景 + 飘雪）与限定奖池（10 件不重复、雪花币折算星币、1 月 30 日绝版、冰面破冰动画、奖励条自动轮播）"
 }
