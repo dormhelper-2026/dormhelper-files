@@ -1,13 +1,13 @@
 {
-  "hot": "20261215f",
-  "sha": "ed3a5aa2af358d977a7764d42773ec0c6adb95dea3c964153fdf75d04294e04f",
-  "sig": "lbh7Fwvi/7+prOiUnI8+5VffM5u++aAnKUfgW4/vFsDCmllKTKDhlVwdgn7fOUi437Md+ijyaiPo36IxJu3266bMLk3KJYynFfhf8veyMGughvIzg0KKddFaM/TA5O4ct0n40jA7piJ4BE1TgpKfEu/AeJOiU0buTZ8UoSh9pFWuXawiQU4+Dn2CEx1V+wEaAjo3ccK96ETkKVg77beLtZANAWf7wFHuqp6m2DhzszyS/IGownEvCNf50ARgydCtsoqaKtRoBkuAdWR2cnF+oCuNyYYN9F8nkZX+GYJ0q04YZr220jxlC7LDX7TbOa4u2YwyVoZs3N58nze0oQP/jA==",
+  "hot": "20261215g",
+  "sha": "e3f0341c7bb258b332cb33c6b460a8f6163ecf55c44eec4c8db7763e9be73fbf",
+  "sig": "WKB7CNScV2Tg6+6x/MZ5IllVNbUDYLMCOCNz9hrY5fj5FwxAuO0BDwjSfViQ6q8DJ/khdrjM7WWRMXGprmJn8vxo4V84rzho1+G2wBEuFexcXOCc8nJrxZGKGXDIurAnAas/94fQizJNstJDvr7yIkf2onDbIn9GQgFMyQULKOPqyK3Nmbz1h7zL6tZOR2XpkZxbUWMynCFqwUbRh/Jf2pDuxZVoB4B9MVwpD0WhZTsHGSq2BCDSZ60vs9sZbsMlB7SiQCr3wjigWSGerOlCT8kGbJf1bltaKti/SmNRqkIk5KmZFI7InqxY/BmLwTxVdDikpZ/f3iOc9rstRqzf7Q==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html"
   ],
-  "notes": "6.01.004：极光雪夜补齐专属 UI（冰蓝边框/灵动岛/悬浮球/冰裂加载条）+ 深度特效调节面板（15 项参数实时生效）"
+  "notes": "6.01.005：修复冷启动加载页仍是默认皮肤的问题——极光雪夜专属冰裂加载页现在开机即生效（记住上次使用的主题）"
 }
