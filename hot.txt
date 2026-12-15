@@ -1,13 +1,13 @@
 {
-  "hot": "20261215a",
-  "sha": "e9426eff1667536433bc525ac514266bcb44f65669a8361593507d2bc50212a8",
-  "sig": "cxBOHLTNQbTKoTMlqgl6VnFsL7iiquPRWMg4+clxHxFsdCDk5rIDlzUV9DtmkLooFbqqotKVLbTf7gn1g/+vR1U5a3GVlOQzeLstfvxYH7swpo+SuIMT8VXb1blXRpOHW2wjEWcj0Z9xO69QQDw9cV+fS4DXnOskJg/8juRXwjIdYUuX7SG5o4pkLhyht+QpYDhLbHh5OiG2H3di3gux/7Gz6o+sVEp2JDU8Rb0/nArkIP9HGCf/SAs3SILkToKJbWhNqZ1aeVv5RmykUAnfHVE3tRF4lZyeSy1qN9eEA5x6Nb7Y3yEs0RvwjI3Y/modrJmuj2lBgnXJZnwTIzBP9w==",
+  "hot": "20261215b",
+  "sha": "336445328d5db925c1f37cfcf9bad564ea1b4e9756f35e881f8771b05db2f8fc",
+  "sig": "H+cLYeb6wfZGRBYmhts+CFX1iT0nkTS+h1KF+o8flHocal6Y/U9y4I6bV77w7Ic8zkqeDWX9dLyQL3cx5oiQ3L3wIytVrzDTAzIfIxhRInJvPNRYtdHHgdcr5su8IIZQS9KvTs3NuO39N1e5esyvq6ub0VoPoy84QvcB6aYxY/4YpwOy9nulGyz/z6MLOvZZ9r2lfNEiGyYE27BCcfpm33wzg8bynKrUTd6ftklRvLm/ymvnj2NdYrVqUL8KsUBOAt0sWG+vXo0PRxddGJLMnllWx+JRUJ+xMReXOkdnOb29STf6MqSFoSlqxpJSsnM8JfWIQGAhri8VECEjwlE+XA==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html"
   ],
-  "notes": "版本号重构为 1.12.001：界面统一显示新版本号；更新检查改为按 build 判定，纯热更不再弹安装包提示"
+  "notes": "版本号更正为 1.01.001；更新检查按 build 判定，纯热更不弹安装包提示"
 }
