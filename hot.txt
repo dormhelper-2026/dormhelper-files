@@ -1,13 +1,13 @@
 {
-  "hot": "20261215g",
-  "sha": "e3f0341c7bb258b332cb33c6b460a8f6163ecf55c44eec4c8db7763e9be73fbf",
-  "sig": "WKB7CNScV2Tg6+6x/MZ5IllVNbUDYLMCOCNz9hrY5fj5FwxAuO0BDwjSfViQ6q8DJ/khdrjM7WWRMXGprmJn8vxo4V84rzho1+G2wBEuFexcXOCc8nJrxZGKGXDIurAnAas/94fQizJNstJDvr7yIkf2onDbIn9GQgFMyQULKOPqyK3Nmbz1h7zL6tZOR2XpkZxbUWMynCFqwUbRh/Jf2pDuxZVoB4B9MVwpD0WhZTsHGSq2BCDSZ60vs9sZbsMlB7SiQCr3wjigWSGerOlCT8kGbJf1bltaKti/SmNRqkIk5KmZFI7InqxY/BmLwTxVdDikpZ/f3iOc9rstRqzf7Q==",
+  "hot": "20261215h",
+  "sha": "3d7a4cfb3a3c16ee467c578bae563cfbd8ac53926d731d78f1c0bf90ea8dbcb3",
+  "sig": "Yp2vnIrZptqZvTVEjbQgyEc/l0tpv1BGjPfA7JW/Ih9+/5GlWNYF/9+R49/ABcvZzBFjpfIDjlyn9ZFS9lMMAZZweClintTDStLiZQDnKh591toCPAaDdF+uWWJHEczIYfYXKm6QJ0IbtG54nbCWF6U1Hm/BGaWfsp65Wv/PzBYjEb4vmhxVfxmbzLMMM8gfD/ECadiVdmo4RZFYx3dXDnIB4IUN8y8dqhnb5LmeZHG/oqvCWHQlm7g90/LsgBWLW2xTi6UZQoUQUp35kCtI+LytaCZyd+kWMOqvyv7oiIrhqqbQrbgQ5pzjdzQpQQzRafmOyrWDcVTD8No8xYaCSg==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.005_20261215g.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html"
   ],
-  "notes": "6.01.005：修复冷启动加载页仍是默认皮肤的问题——极光雪夜专属冰裂加载页现在开机即生效（记住上次使用的主题）"
+  "notes": "6.01.006：极光雪夜专属面板皮肤——冰蓝玻璃面板、冰晶描边、冰蓝按钮/开关/输入框/聊天气泡/邮件弹窗，整体色调与默认主题明显区分"
 }
