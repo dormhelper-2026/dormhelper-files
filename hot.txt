@@ -1,13 +1,13 @@
 {
-  "hot": "20261215i",
-  "sha": "03725f93b4e1c761ce5b26130ecbf200cae04ac01c4bcf260350548190ffdd2c",
-  "sig": "GKZ61iGgfgrJi6ATc/lMCus6+mjoarN0uLAGh2xUU6u/0HMrgQCqeNHj6nvwUdt4TW8lQPKS0MwursliB1TrjcpuvWMbYlO5Nt7R3KZN3EJSRTpCxA6Jtk955jnVewTLQZ6qZ0XbNBcfTY6M70y0S5k0HGHjQl6Wnj9TTY/vjfWFZz6aeeogN1crQYZS0oGykN2q7RBZaiL+xM2ezGRnQjnEBKSDoR/xF2OcNziO//+QwvzTimkkChfT/JAPSNFXwQw6g0TdrZieXA0b5d92l93JurwjpMAz/8uC8b8cit/gfc1S69RwTiS+yK7N4iLTtaphyfCnckvfYW5xO56hNg==",
+  "hot": "20261215j",
+  "sha": "b1e74f7279fd6cbbb1a17097bd7e926900a65c930f8906bb49253e6ca4a2692f",
+  "sig": "f/uHzQRSRG4uNW5PX4aRkR1x2A2ZHRt2wlnSEM6JONfem4I0Yah3+oPB2ak8t7YKPrJxm1JAeyBuHWS1oswnQzjx8kwBStkh7+tn0EfXFOifKG9WXAPMF0VmPLfYPrn9/mIUWoDLxYdaUzPab0dgBAzNGmhE36AYYAeEnWSflLbioWApYWyBLNsiNGybXh50YvGbWh2V86MVFKY1IZk3ABZkc9sofQlEXFqgCTP+lYqEYSZ7ReFUcESzxNNSKd8HuLUXwpBJ69rBweQUHxZFQOnwQd2uEaCK3Di9VyDQoE81Y/HmLw+Ckmoyz2SqRDffHeX4IGoSOJg2xIl+8X7vmQ==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html"
   ],
-  "notes": "6.01.007：加载页不再自绘背景，直接透出极光雪夜真实动态背景（极光+雪山+飘雪），只保留冰晶与冰裂进度条"
+  "notes": "6.01.008：加载页冰裂进度条改回预览版样式——细长柔波裂纹+沿线碎冰、文案与百分比左右分列同排，破冰碎冰收小并向冰面外爆散"
 }
