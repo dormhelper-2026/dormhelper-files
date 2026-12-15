@@ -1,13 +1,13 @@
 {
-  "hot": "20261215e",
-  "sha": "6acc58b876ac65f037c4dc1af6856e63871a146a6a41aca917cc54909be911b6",
-  "sig": "GZ5DvM3X4jGnq+Zes/u4utg2TVzBE3fVu2IcBV+vuZyWHHEb0TiVddhdyDOs3ybHfAJCTgWCijr5efQd/LyiSBgRKRQcwSQTkszm3yGUWf0+3CEPixr1/heSPkWXxzToqbE6TWlJM94gkA4Bdsv8+8Y6v/5oaQPIgcCxHNJvVQ+KBHdVBB/WpPBXlQxwt2vJVm6TRMArOP1Yq37PXROtNBO+lL2WS+HN+oyjQZdRDgY1eHPjhUZdQLTNv8QpPLLOaF5QhYKV82T8feEgLaiRhmzDOfeKyvmri0HbkRCeQWXFqooJ737jAEc9cbvBk5DT0i0RMlY7nURbl6cfIhtzdw==",
+  "hot": "20261215f",
+  "sha": "ed3a5aa2af358d977a7764d42773ec0c6adb95dea3c964153fdf75d04294e04f",
+  "sig": "lbh7Fwvi/7+prOiUnI8+5VffM5u++aAnKUfgW4/vFsDCmllKTKDhlVwdgn7fOUi437Md+ijyaiPo36IxJu3266bMLk3KJYynFfhf8veyMGughvIzg0KKddFaM/TA5O4ct0n40jA7piJ4BE1TgpKfEu/AeJOiU0buTZ8UoSh9pFWuXawiQU4+Dn2CEx1V+wEaAjo3ccK96ETkKVg77beLtZANAWf7wFHuqp6m2DhzszyS/IGownEvCNf50ARgydCtsoqaKtRoBkuAdWR2cnF+oCuNyYYN9F8nkZX+GYJ0q04YZr220jxlC7LDX7TbOa4u2YwyVoZs3N58nze0oQP/jA==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.003_20261215e.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.004_20261215f.html"
   ],
-  "notes": "6.01.003：新增「极光雪夜」限定动态背景（极光/雪山/冰湖三景 + 飘雪）与限定奖池（10 件不重复、雪花币折算星币、1 月 30 日绝版、冰面破冰动画、奖励条自动轮播）"
+  "notes": "6.01.004：极光雪夜补齐专属 UI（冰蓝边框/灵动岛/悬浮球/冰裂加载条）+ 深度特效调节面板（15 项参数实时生效）"
 }
