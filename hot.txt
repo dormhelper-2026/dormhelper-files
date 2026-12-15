@@ -1,13 +1,13 @@
 {
-  "hot": "20261212i",
-  "sha": "48328cb8b635240e71354b34ce649c66d5bf1170c61874bb1666ef5fd935f16f",
-  "sig": "nPrMdCisuExSaAPKr6maArQ7gY++8yP2R2yzxafRvVGpNCDv9EhkzDckevvNSVn+LGCLFy4N1ePNJUMECh9GwnSkXVSki8yCwtgi9ZCHHctuZ5qtG+IohSAiLTvhnGRg9SN6d+idVKwuVH9cNeTGFeElQ292U5aqrP+v7iqM9IjShvbhKc52n9bs6qipdM2YFUDyY1rhQiXWgjiRNHitjQkkpYq02kpdI24jQxlp0GjIs1Nb6S1J5luskRbaj36opeQQWm3zoqJVlXLx1yP5Y15mi7kO5sq8G2XU12s3HZ7FbMeNWS1fa6/4o1bE96XPjba5nAfn2EGKQugSpBHEnQ==",
+  "hot": "20261215a",
+  "sha": "e9426eff1667536433bc525ac514266bcb44f65669a8361593507d2bc50212a8",
+  "sig": "cxBOHLTNQbTKoTMlqgl6VnFsL7iiquPRWMg4+clxHxFsdCDk5rIDlzUV9DtmkLooFbqqotKVLbTf7gn1g/+vR1U5a3GVlOQzeLstfvxYH7swpo+SuIMT8VXb1blXRpOHW2wjEWcj0Z9xO69QQDw9cV+fS4DXnOskJg/8juRXwjIdYUuX7SG5o4pkLhyht+QpYDhLbHh5OiG2H3di3gux/7Gz6o+sVEp2JDU8Rb0/nArkIP9HGCf/SAs3SILkToKJbWhNqZ1aeVv5RmykUAnfHVE3tRF4lZyeSy1qN9eEA5x6Nb7Y3yEs0RvwjI3Y/modrJmuj2lBgnXJZnwTIzBP9w==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.0.0_20261212i.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.12.001_20261215a.html"
   ],
-  "notes": "游戏数据查看改为按人两级页：名单→详细战绩（含各游戏分项）"
+  "notes": "版本号重构为 1.12.001：界面统一显示新版本号；更新检查改为按 build 判定，纯热更不再弹安装包提示"
 }

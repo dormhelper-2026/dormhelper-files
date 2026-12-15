@@ -3432,7 +3432,7 @@ const BGM_BUILTINS = [
     } catch (e) { }
   })();
   const FORCE_OWN_LOGIN = false;
-  const APP_VERSION = "6.0.0";
+  const APP_VERSION = "1.12.001";
   const APP_BUILD = 471;
   const VERSION_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/version.txt";
   const VERSION_CHECK_FALLBACKS = [
@@ -3443,7 +3443,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261212i";
+  const HOT_PKG_ID = "20261215a";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -4140,7 +4140,10 @@ const pa = String(a).split('.').map(n => parseInt(n, 10) || 0);
   }
 
   function applyUpdateInfo(parsed) {
-    if (!parsed || compareVersion(parsed.version, APP_VERSION) <= 0) return false;
+    if (!parsed) return false;
+    // build 不大于本机时一律不提示更新：纯热更的版本号调整不再触发装包弹窗
+    if (parsed.build && Number(parsed.build) <= APP_BUILD) return false;
+    if (compareVersion(parsed.version, APP_VERSION) <= 0) return false;
     const force = (typeof parsed.force === 'boolean') ? parsed.force : (compareVersion(parsed.version, '3.3.0') >= 0);
     const urls = Array.isArray(parsed.urls) ? parsed.urls.filter(function (u) { return typeof u === 'string' && u; }) : [];
     if (parsed.url && urls.indexOf(parsed.url) < 0) urls.unshift(parsed.url);
