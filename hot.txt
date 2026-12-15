@@ -1,13 +1,13 @@
 {
-  "hot": "20261215h",
-  "sha": "3d7a4cfb3a3c16ee467c578bae563cfbd8ac53926d731d78f1c0bf90ea8dbcb3",
-  "sig": "Yp2vnIrZptqZvTVEjbQgyEc/l0tpv1BGjPfA7JW/Ih9+/5GlWNYF/9+R49/ABcvZzBFjpfIDjlyn9ZFS9lMMAZZweClintTDStLiZQDnKh591toCPAaDdF+uWWJHEczIYfYXKm6QJ0IbtG54nbCWF6U1Hm/BGaWfsp65Wv/PzBYjEb4vmhxVfxmbzLMMM8gfD/ECadiVdmo4RZFYx3dXDnIB4IUN8y8dqhnb5LmeZHG/oqvCWHQlm7g90/LsgBWLW2xTi6UZQoUQUp35kCtI+LytaCZyd+kWMOqvyv7oiIrhqqbQrbgQ5pzjdzQpQQzRafmOyrWDcVTD8No8xYaCSg==",
+  "hot": "20261215i",
+  "sha": "03725f93b4e1c761ce5b26130ecbf200cae04ac01c4bcf260350548190ffdd2c",
+  "sig": "GKZ61iGgfgrJi6ATc/lMCus6+mjoarN0uLAGh2xUU6u/0HMrgQCqeNHj6nvwUdt4TW8lQPKS0MwursliB1TrjcpuvWMbYlO5Nt7R3KZN3EJSRTpCxA6Jtk955jnVewTLQZ6qZ0XbNBcfTY6M70y0S5k0HGHjQl6Wnj9TTY/vjfWFZz6aeeogN1crQYZS0oGykN2q7RBZaiL+xM2ezGRnQjnEBKSDoR/xF2OcNziO//+QwvzTimkkChfT/JAPSNFXwQw6g0TdrZieXA0b5d92l93JurwjpMAz/8uC8b8cit/gfc1S69RwTiS+yK7N4iLTtaphyfCnckvfYW5xO56hNg==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.006_20261215h.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.007_20261215i.html"
   ],
-  "notes": "6.01.006：极光雪夜专属面板皮肤——冰蓝玻璃面板、冰晶描边、冰蓝按钮/开关/输入框/聊天气泡/邮件弹窗，整体色调与默认主题明显区分"
+  "notes": "6.01.007：加载页不再自绘背景，直接透出极光雪夜真实动态背景（极光+雪山+飘雪），只保留冰晶与冰裂进度条"
 }
