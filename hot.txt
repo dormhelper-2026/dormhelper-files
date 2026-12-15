@@ -1,13 +1,13 @@
 {
-  "hot": "20261215j",
-  "sha": "b1e74f7279fd6cbbb1a17097bd7e926900a65c930f8906bb49253e6ca4a2692f",
-  "sig": "f/uHzQRSRG4uNW5PX4aRkR1x2A2ZHRt2wlnSEM6JONfem4I0Yah3+oPB2ak8t7YKPrJxm1JAeyBuHWS1oswnQzjx8kwBStkh7+tn0EfXFOifKG9WXAPMF0VmPLfYPrn9/mIUWoDLxYdaUzPab0dgBAzNGmhE36AYYAeEnWSflLbioWApYWyBLNsiNGybXh50YvGbWh2V86MVFKY1IZk3ABZkc9sofQlEXFqgCTP+lYqEYSZ7ReFUcESzxNNSKd8HuLUXwpBJ69rBweQUHxZFQOnwQd2uEaCK3Di9VyDQoE81Y/HmLw+Ckmoyz2SqRDffHeX4IGoSOJg2xIl+8X7vmQ==",
+  "hot": "20261215k",
+  "sha": "8f66183334afb17fba4de5a9e64d06ff7e7fe188cd46799a67ba1e2f787f4b8b",
+  "sig": "LmU3JdHRh6yUcs0isDWiQCZbg27LQJ1pmouAKX2g8bMIoLq4Q4QKu5O68rc5VFoI214yRfVd1hwXB2T1cqj0Mv+RUoGdR3MAOZhWYDvRk0CZ3rNUzVSy66SPxDjnm4PhN0NZKUEKhkmNCzLVNtxKQYxKwofpTWjOrjik6NWZOd7WclgycP+cIP8SLYLYD4wMepWQ+1i6U04/wfcABFh5Z1elX7FQd2KVNtH/RJjcrCmYkvpWbet2Y4iCS96Ulg6n/Wog7XyKTA/eMwQ+xsFrCgpVaeNQ34+MpbRgW9sqiqGfvCZCjKtS4ftkqgOV+EhEZZrk5ij/ZOGZDXH0rHxfng==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.008_20261215j.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html"
   ],
-  "notes": "6.01.008：加载页冰裂进度条改回预览版样式——细长柔波裂纹+沿线碎冰、文案与百分比左右分列同排，破冰碎冰收小并向冰面外爆散"
+  "notes": "6.01.009：修正极光奖池卡券时长——普通月卡/至尊月卡由 30 天改为一周 7 天，与其余卡券天数统一"
 }
