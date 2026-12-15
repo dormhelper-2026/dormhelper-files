@@ -1,13 +1,13 @@
 {
-  "hot": "20261215k",
-  "sha": "8f66183334afb17fba4de5a9e64d06ff7e7fe188cd46799a67ba1e2f787f4b8b",
-  "sig": "LmU3JdHRh6yUcs0isDWiQCZbg27LQJ1pmouAKX2g8bMIoLq4Q4QKu5O68rc5VFoI214yRfVd1hwXB2T1cqj0Mv+RUoGdR3MAOZhWYDvRk0CZ3rNUzVSy66SPxDjnm4PhN0NZKUEKhkmNCzLVNtxKQYxKwofpTWjOrjik6NWZOd7WclgycP+cIP8SLYLYD4wMepWQ+1i6U04/wfcABFh5Z1elX7FQd2KVNtH/RJjcrCmYkvpWbet2Y4iCS96Ulg6n/Wog7XyKTA/eMwQ+xsFrCgpVaeNQ34+MpbRgW9sqiqGfvCZCjKtS4ftkqgOV+EhEZZrk5ij/ZOGZDXH0rHxfng==",
+  "hot": "20261215l",
+  "sha": "9840dc1cc32c64b1517821cd0e7721f8be0f35ce76899e4c5c94be513c77163c",
+  "sig": "RCLgG+UjkBVee8sgPozhFP2VZuRUSxkrBaMBTJW4xxoVQM5nxVYsRmblAHYof5YNqmUuYL2lVpz+ptLZtYT/2SoRVo1f7WrO2FV6bJ0cEwXXDtCJNOYal2HLD3GhuIBjjt7OP67qTcusJsILQInEXQE4xcff2tsQG72vj5ZdOF4NY1EzutmsbcOa0qRlHuQ8bqyrRs2OWRTzGCz7gY212yfTph1xnNPqDJLw1E+ckY0pYYyURvQYrJu35DJsbFcbK+HE8ICs9U4epurTkTmspXnnHuz19ibaSZv68fEzcAy/L0sg/FG7P2MQeEFblMNDZpb7q6gPvZO6ey/X+7NtJQ==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.009_20261215k.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html"
   ],
-  "notes": "6.01.009：修正极光奖池卡券时长——普通月卡/至尊月卡由 30 天改为一周 7 天，与其余卡券天数统一"
+  "notes": "6.01.010：修复八卦阵与极光雪夜的加载页皮肤会叠加的问题——现在只按当前主题显示一套"
 }
