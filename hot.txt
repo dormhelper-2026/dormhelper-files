@@ -1,13 +1,13 @@
 {
-  "hot": "20261215b",
-  "sha": "336445328d5db925c1f37cfcf9bad564ea1b4e9756f35e881f8771b05db2f8fc",
-  "sig": "H+cLYeb6wfZGRBYmhts+CFX1iT0nkTS+h1KF+o8flHocal6Y/U9y4I6bV77w7Ic8zkqeDWX9dLyQL3cx5oiQ3L3wIytVrzDTAzIfIxhRInJvPNRYtdHHgdcr5su8IIZQS9KvTs3NuO39N1e5esyvq6ub0VoPoy84QvcB6aYxY/4YpwOy9nulGyz/z6MLOvZZ9r2lfNEiGyYE27BCcfpm33wzg8bynKrUTd6ftklRvLm/ymvnj2NdYrVqUL8KsUBOAt0sWG+vXo0PRxddGJLMnllWx+JRUJ+xMReXOkdnOb29STf6MqSFoSlqxpJSsnM8JfWIQGAhri8VECEjwlE+XA==",
+  "hot": "20261215c",
+  "sha": "90164a25bc4cc7672f018b5d5cda883fa5dcc4df19d123065ceeb6071e257c19",
+  "sig": "mbC0zjRYUNS+CF/b3IuIQhzD+7xrIwUJiiT7DrvA8qCqRBgo0qiX4knNirWAkO2WRTWaYp45HqJ+Xj/Y9uYkxBWBLbX+Lm6DUYpfEGhgiwbVGij+iDxgiaFi6jPGVFV1UfqqfSLGU4wq1ZQ2B4fdyyr2VABWYMaWZqhcqKhHXmnExdpbDnj9szkuWxRte3pGJtioMIac71tM8WaBxgE42S1CKekmkCX5f7+127r6ZZvv4FL/CsxO5AUkjklfMCqsVNOHUZzgXqBtyehwB53xHyS/gGewaywim+XMBqrRPaKXcSAsacrIYqqNyvQniHKLEKH6fbkPgv+t6G9uQxx3mw==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_1.01.001_20261215b.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html"
   ],
-  "notes": "版本号更正为 1.01.001；更新检查按 build 判定，纯热更不弹安装包提示"
+  "notes": "版本号 6.01.001：尾数 +001 热更、中间 +01 装包、首位特大更新；装包后右侧归位"
 }

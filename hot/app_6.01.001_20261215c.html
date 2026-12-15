@@ -3432,7 +3432,12 @@ const BGM_BUILTINS = [
     } catch (e) { }
   })();
   const FORCE_OWN_LOGIN = false;
-  const APP_VERSION = "1.01.001";
+  /* 版本号规则：A.BBB.CCC
+     A   = 特大更新（框架级重做）时 +1
+     BBB = 安装包更新（改原生层/需要重新装 APK）时 +1，为两位序号 01、02…
+     CCC = 热更新（只改页面）时 +1，为三位序号 001、002…
+     装包或特大更新后，右边的序号归位到 01 / 001。 */
+  const APP_VERSION = "6.01.001";
   const APP_BUILD = 471;
   const VERSION_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/version.txt";
   const VERSION_CHECK_FALLBACKS = [
@@ -3443,7 +3448,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261215b";
+  const HOT_PKG_ID = "20261215c";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
