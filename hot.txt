@@ -1,13 +1,13 @@
 {
-  "hot": "20261215c",
-  "sha": "90164a25bc4cc7672f018b5d5cda883fa5dcc4df19d123065ceeb6071e257c19",
-  "sig": "mbC0zjRYUNS+CF/b3IuIQhzD+7xrIwUJiiT7DrvA8qCqRBgo0qiX4knNirWAkO2WRTWaYp45HqJ+Xj/Y9uYkxBWBLbX+Lm6DUYpfEGhgiwbVGij+iDxgiaFi6jPGVFV1UfqqfSLGU4wq1ZQ2B4fdyyr2VABWYMaWZqhcqKhHXmnExdpbDnj9szkuWxRte3pGJtioMIac71tM8WaBxgE42S1CKekmkCX5f7+127r6ZZvv4FL/CsxO5AUkjklfMCqsVNOHUZzgXqBtyehwB53xHyS/gGewaywim+XMBqrRPaKXcSAsacrIYqqNyvQniHKLEKH6fbkPgv+t6G9uQxx3mw==",
+  "hot": "20261215d",
+  "sha": "6becfc6fcfa4b199b54324bd84bb4a51d1383294e8709e25f5624964f1516b0b",
+  "sig": "gT+ocfa4LReRHb34M68EoAJoMHqF6YOg73RXQR8WVAIgiGZILFkJoM8546fD2qUvWm10bEEQuYJeUrGko6jZL7QxsdURYuaGL1MGCQ3akNxOtD+YYQoCu5vPUfNpDulo4HFuCq6eTNLu/X3hS9nYiRX1uvcQBTjUyeqC4ex3dbm11/ibR+7S+RNl7uQsV6ABQHqs069S2eLwXh+BeR+YYlS3gF6bWoBe1Hj39y7BIWHTJi1g0T9RxNQ8QbFN06Yap39N0Y5Rk6Qj25UdaCYl/cW9CjI6mljKubqRsuLQfy6sMtBN57qMc8jrThHbUva6/ncFgvTayFGa7peLUIahXw==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.001_20261215c.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.002_20261215d.html"
   ],
-  "notes": "版本号 6.01.001：尾数 +001 热更、中间 +01 装包、首位特大更新；装包后右侧归位"
+  "notes": "6.01.002：修复检查更新误报失败（清单版本比本机旧就判错），断网时回退到上次核对结果"
 }

@@ -3437,7 +3437,7 @@ const BGM_BUILTINS = [
      BBB = 安装包更新（改原生层/需要重新装 APK）时 +1，为两位序号 01、02…
      CCC = 热更新（只改页面）时 +1，为三位序号 001、002…
      装包或特大更新后，右边的序号归位到 01 / 001。 */
-  const APP_VERSION = "6.01.001";
+  const APP_VERSION = "6.01.002";
   const APP_BUILD = 471;
   const VERSION_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/version.txt";
   const VERSION_CHECK_FALLBACKS = [
@@ -3448,7 +3448,7 @@ const BGM_BUILTINS = [
   const ADMIN_CODE = "qY@Sx520@Yd@MlSj";
   /* ================= 5.4.0 热更新（HTML 级，免安装） ================= */
   // 热更包只替换界面资源，不改变版本号；原生层校验 SHA-256 + RSA 签名后才生效
-  const HOT_PKG_ID = "20261215c";
+  const HOT_PKG_ID = "20261215d";
   const HOT_CHECK_URL = "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt";
   const HOT_CHECK_FALLBACKS = [
     "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot.txt",
@@ -4039,8 +4039,10 @@ const pa = String(a).split('.').map(n => parseInt(n, 10) || 0);
         const d = JSON.parse(raw);
         const v = d.latest || d.versionName || d.version;
         if (v && /\d+/.test(String(v))) {
+          const bl = Number(d.build || d.versionCode || 0);
           return {
             version: String(v).replace(/[^0-9.]/g, ''),
+            build: bl > 0 ? bl : 0,
             url: d.downloadUrl || d.url || VERSION_DOWNLOAD_URL,
             mode: d.mode || '',
             notes: d.notes || d.note || '',
@@ -4116,7 +4118,9 @@ const pa = String(a).split('.').map(n => parseInt(n, 10) || 0);
         if (done) return;
         done = true;
         clearTimeout(settleTimer); clearTimeout(hardTimer); clearTimeout(lateTimer);
-        if (ok && best && compareVersion(best.version, APP_VERSION) >= 0) resolve(best);
+        // 拿到任何有效清单就算成功：是否更新交给 applyUpdateInfo 按 build 判定，
+        // 否则清单版本号比本机旧时会被误报成“检查失败”。
+        if (ok && best) resolve(best);
         else reject(lastErr || new Error('version unavailable'));
       };
       settleTimer = setTimeout(function () {
@@ -4161,13 +4165,24 @@ const pa = String(a).split('.').map(n => parseInt(n, 10) || 0);
     if (!silent) showUpdateCheckLoading();
     try {
       const parsed = await fetchLatestUpdate(9000);
+      try {
+        if (parsed && parsed.version) localStorage.setItem('::verManifest', JSON.stringify({ version: parsed.version, build: parsed.build || 0, at: Date.now() }));
+      } catch (e) { }
       if (!applyUpdateInfo(parsed) && !silent) {
         alert('当前已是最新版本 v' + APP_VERSION);
       } else if (updateInfo) {
         showUpdateModal();
       }
     } catch (e) {
-      if (!silent) alert('检查更新失败，请稍后再试');
+      if (!silent) {
+        let cached = null;
+        try { cached = JSON.parse(localStorage.getItem('::verManifest') || 'null'); } catch (err) { cached = null; }
+        if (cached && cached.version && (!cached.build || Number(cached.build) <= APP_BUILD)) {
+          alert('当前已是最新版本 v' + APP_VERSION + '\n（这次没连上更新服务器，用的是上次核对的结果）');
+        } else {
+          alert('检查更新失败：连不上更新服务器，检查网络后再试');
+        }
+      }
     } finally {
       if (!silent) hideUpdateCheckLoading();
     }
