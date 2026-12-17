@@ -1,13 +1,13 @@
 {
-  "hot": "20261217j",
-  "sha": "0c3c2048bab8a1f1c12038f890e2151ebbad6cb3d4e46e97b33c61c0b6ea1233",
-  "sig": "qlZTPu5g2xUc77zGkMrt3Jr0UmK6Hpa9qiZTlt8XBvR/jNMUdR4EXOG4ikmVbJvpgRoKEihdH6APA6GROWF3S6rnFKEOsh/yGUuzu9Xi90bq/JsALQhv7F48dMP9LRXTqAMXDZXKoVnGrzqh42cWab/czPkgD/512AE2A+TU9/UHiXLaYa/JhqGCulr8YcsZsmM2h7KH9H14uVVH8T6u2DjtkcDY8Ujx8T+oH1MhGQNSA+hOYcKYlGgCpbA2qHNzmGcmnSi7dPd8cM61mvr8T8kGLNQS6aIpC+aFjxQh1dSdNhMb4LND1W53f0qUarwUSsaorB/W/qFdQ72stXYwfQ==",
+  "hot": "20261217k",
+  "sha": "4c610d75313adf43658e0b68883aefd7a76e4450059d8b6c7eabd26de0e365b2",
+  "sig": "mPM2fnqvJ4aab4i+d8lRT8nN9Y7H9hJzJbfsuHumHc8tbpO+nlVpGtYuoJ7xlIGlSvAV5FmjGD6PMFwFOtHOOXHnyB9ZETwj2vtKon20kw6xiKl5dlketCOuSpI8l2L8rzP56utDhTZbZ2zy0gVXAc+u+jnwOgFc/WxNzDlZQ7fv8zJ1Vocz4j14Q9UdiUFqAUzAAqYUY08HY8DOFuR38Gz+ligEd2mVtP/NpdQ2JH0rm1cr7g5j6QrBIS1o7UHivSvEqrGQ0hmLnz6YZG91d7/tr8n/DK0fvaNfWBcbfkhOJCyzTwJG1fkqNHrNQvH1x5ipAUGcHXVAaWQJxK2QwQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html"
   ],
-  "notes": "6.01.020：修好「热更资源」一直卡在检测中；进设置页自动比对热更清单，有新包就在右侧亮一个 ↑，点它直接回加载页下载，下完自动重载进应用不用再输密码；失败或超时会自己退回应用"
+  "notes": "v6.01.021 作息课表融合：时间表+课程表并为一页，今日时间轴(当前时段高亮/剩余倒计时/自动对应今日课程)+一周课表(今天列高亮/竖屏整宽显示)；侧栏与灵动岛合并为「作息课表」"
 }
