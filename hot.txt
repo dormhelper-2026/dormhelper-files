@@ -1,13 +1,13 @@
 {
-  "hot": "20261217m",
-  "sha": "2146de6059122241e0277062433e641a61d20becdeecf3003989cec481e542aa",
-  "sig": "kwVWbVT7nnfP5L2QeR9vHNF+Hm4xDJL1BxfWSv/uJ3JX523oy7d7aMTNorFuQ/Tw/Hb8TLrdYQJ3QV7FfrN00gMXNAv2yhipq/kArxW3GvCKncPK1swShHCfssk7BvWNP7FAbq0Z8sIjugTtK0wXSURf6lZjXexe36tvyRc2kRhVseMoi8Q83i4YaPXs0QBSAeT/JWfP84KWi+B+yWgmORpkM6VqxjQxmjN1C1gF8oM/btG1ourSQ5T633l+hEb+WZF9a/UDvEA93MhWMC9UlgNO4qMcxVYRcyMk6nLsqLXvRCzCOKRMBV4LjBugocGfUqwd43AtnMX+ym1cG86rOw==",
+  "hot": "20261217n",
+  "sha": "5c64d4c49882fe7f4d5db8bcf791b553a3d22607f13e0f47887091a0704c83fd",
+  "sig": "kiuc7MqSbr7qvOGkh2ITmEWg1Sz+0ff5HTvKNCXAmsVwgIOVgoYBmNQ2pqDg5HfemVzeS0+/4WKaCgK9AE3Pq39hqb20iTQ3b7iybmN44WHv2w6G70FoJvClNf4qJzAeUnxEdOFiJ+LG/NE1kS5LKeP4Mix6esVN9Jqi54pmK/UWoH9XUV5O8Ytep5KMbbzwz8miwVd1ViaUUAu7sOozkkb78fEwOhuYXe0ipzZyFSIGlNTn4OR5Fo5PbtQ5JhWt7CFnhFsg+cMDci8sCxFpJBQSWXgfFribkTe4R5+lGA16fJ+khoZBEqFeJ7ICqY2wLGi2dC9bC0+UDFxyGM1qfQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.023_20261217m.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.023_20261217m.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.023_20261217m.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.023_20261217m.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html"
   ],
-  "notes": "v6.01.023 点餐金额改为完全自定义：去掉参考价，只给建议价（早餐8元/中餐13元/晚餐10元），默认填入建议价但可随意改；饭价页按钮与说明同步"
+  "notes": "v6.01.024 点餐单笔限额：最少0.5元、最多20元；金额仍完全自定义，超出提示分两单或扫码"
 }
