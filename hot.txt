@@ -1,13 +1,13 @@
 {
-  "hot": "20261217e",
-  "sha": "ffe01d1b754cd01e7ad5018e9f55ecc8f7cd460605c76b8aae45eb88a2522c2e",
-  "sig": "otVCb9InXpSoM/iMBOAoYFQ6e+1dI2o3mqfdIFTs9Cu+EQS7cbC9zQeCPHYBhxJ0VkiIlH7rJUXLKOf6tShiv/HAaGSbuQnKZM0G/Yr6/a0SfeDg2aPXwUSaQTlLhcrKylanjy7BGsm1VOCXnz4Xfc3PtJGUfA+02gIceaueqKzFYy+PL0hTRBcZm/Nt3Jhiw34AdEGDsVpokeFMuBWOckIDdaMpx4lIVw0VzBnsazbfwpm250c9HAS74ER+VBws+D9MYLLP4hTHvyOwCwut5pbY9O3+hkNMWCmqsIdZI8IeP+gqISxvy1A+ia/bDX5ZAP8TMg/5nbGASHaFQJk7Xw==",
+  "hot": "20261217f",
+  "sha": "6c37b48e21514cfad00933f020dd28cc3a43d2b7345a846fec2396cfd3a02fe8",
+  "sig": "iO1pIHXOAajFwMWudNNlE78X/wozBIwt6biJW8hfr1Pki/kMoYocOpss0ZZaOWB5tMsIvIJObdzW5o55sFsK2chLvdJ2QDOagAZ8ftt9glAQ5SlfjuP9bCUNsOOCFzldre56S03g56qdkD1aCFtzLTiNYdbxP21b6Q5L3MREzPSGco3LG15WO9AlnCR4DqY5h5ndro9Vx129acDysZnVRjTAxBNWiE7Xqxu4w4fLDs+dU8VHMxOfHzWPgfBlZVGValQ5YDsNUeHKa6y5FUvJxEO55H0DN8oewTKr/ZD/LOYMIEgyS16E4lxJpYWHN+w3QyH7lC4aiKYyG4i8wKvYDg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html"
   ],
-  "notes": "6.01.015：封禁兜底加固——无论从侧栏、灵动岛、公告还是游戏内链接点进来，封禁账号都会被拦住并提示剩余时间；个人设置页顶部封禁横幅排版修正（不再折字），每次进设置页自动刷新剩余时间与到期状态"
+  "notes": "6.01.016：游戏封禁改为从管理员点下确认的时刻起算——发布时把绝对到期时间写进邮件，对方签收后直接采用；签收时若已过期则自动不封并提示；管理面板封禁文案同步说明"
 }
