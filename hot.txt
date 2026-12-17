@@ -1,13 +1,13 @@
 {
-  "hot": "20261218i",
-  "sha": "26c82bd3dd93a0b2ac25b3b88774f57beb129ed759a36c548fad3057f0ab67de",
-  "sig": "k2xPW8T2UE/ViciWCNk/408dGme6qTUCwQh7hVEF+G64cIoJXgtbFn8tc4pvMBEA1nSxZE9J00P0MhvQR3mCY3b+5ne5USx3SDB48bwsRcH0jmbF6cwsuSRqYig9uC/XTew62IoiuGuc1wp7ANRFFVxEw3Qq6vfWIKNKpPaDf8WH0AUtV13d1trBp4gVfc8s82xLjiM4VIFuNPrGZ+xbNvJag3EMXkB0EjsoCJNwcY0NSpXuN1vGwTqjKZWvKuqfkH0Jvl5WYqa5MDX7JWYwYHEzqyC3RH3+D/i1yWLCR92cBSzkD0WR6fakXGycyKXU7YVoOvzNNZSwL1OfkAftJw==",
+  "hot": "20261218j",
+  "sha": "11edb6e9053b1bbe873ef7609773048c67f48a9761c963522f180c48272410fc",
+  "sig": "dsFJ/MhdujNIqfPiBuKvt1CH1EG6JG/Rk9sR5y644/gDch42CF3WfDxGoKIafJ2g9866aOVFz8i/bUuriI1B/isZuFeBewOa1JBiuVn2J9y++LB5VvUk15BBpNYViIqC2Jg0EO/Rnj5dZAArVZAB3JMdRsvuSf9TPul1DV4VlV9DFCRFK0dtF2srW/9QBr7ZahUSSPg3mWWAqAOVx2zGjFNWYinIOnJZH9x6GuKbxo5gRDjn9AiiEu3Iblo1GQVCAkWySu3GKcn1UHuRLyllvZVFHcuR5YA86RXWudav83RkGp9iWoNQOabSn04dqTH8GtNGmeFSuGbtAcnH7kQV8Q==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html"
   ],
-  "notes": "v6.01.040 我的世界视野再放大（14×20 格、画布压到 44vh），升/降只在创造模式出现"
+  "notes": "v6.01.041 我的世界横屏改版：摇杆与动作键嵌进画面、顶栏浮层不占位，视野 24×11 格"
 }
