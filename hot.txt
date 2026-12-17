@@ -1,13 +1,13 @@
 {
-  "hot": "20261217k",
-  "sha": "4c610d75313adf43658e0b68883aefd7a76e4450059d8b6c7eabd26de0e365b2",
-  "sig": "mPM2fnqvJ4aab4i+d8lRT8nN9Y7H9hJzJbfsuHumHc8tbpO+nlVpGtYuoJ7xlIGlSvAV5FmjGD6PMFwFOtHOOXHnyB9ZETwj2vtKon20kw6xiKl5dlketCOuSpI8l2L8rzP56utDhTZbZ2zy0gVXAc+u+jnwOgFc/WxNzDlZQ7fv8zJ1Vocz4j14Q9UdiUFqAUzAAqYUY08HY8DOFuR38Gz+ligEd2mVtP/NpdQ2JH0rm1cr7g5j6QrBIS1o7UHivSvEqrGQ0hmLnz6YZG91d7/tr8n/DK0fvaNfWBcbfkhOJCyzTwJG1fkqNHrNQvH1x5ipAUGcHXVAaWQJxK2QwQ==",
+  "hot": "20261217l",
+  "sha": "64914b900c80ca5586e37a4ac9f31277d43ba839224be0f76cbae4aff445a5a9",
+  "sig": "CQJ3Z5h905+6hSdt73NNplTu8d43/sHdfejzrd1S7aFPje5nJyf4xSXwEPmOAP2BEuwZpoDU9c+J/4UHZzn/zhTdphyPwkAwTI2KQxouPb6Z/kB/+Qka1I4+nbLb0XfNj8OKxpRsuZYnAAEqZ3sTgt/J4YiV+lkKyRlN9f9RajSaK291VwQfvMgrQQPedGDYFvQxU57PAuayl4wjWG6u2wAB1KYVEOdZS1Y2ERUVvM7cblYfx73zLius6u14NMNRql5hWu8HKbxSUsa3c1J6cs1GEqfC4PEE/WDANSDfy0wRStnokh07qbpZ/Tvmsg8PT+HsMVi8i/qa6kt4jeHx0g==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.022_20261217l.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.021_20261217k.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.022_20261217l.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.022_20261217l.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.022_20261217l.html"
   ],
-  "notes": "v6.01.021 作息课表融合：时间表+课程表并为一页，今日时间轴(当前时段高亮/剩余倒计时/自动对应今日课程)+一周课表(今天列高亮/竖屏整宽显示)；侧栏与灵动岛合并为「作息课表」"
+  "notes": "v6.01.022 余额点餐：作息表午休改为午休·中餐；点早餐/中餐/晚餐可微信扫码或余额支付(填金额+账号密码扣余额)；饭价页新增我的点餐(待交付/已交付/已退回)；管理员饭价页新增余额收款邮件，已交付=正式入账、未交付=原路退回余额"
 }
