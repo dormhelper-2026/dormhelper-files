@@ -1,13 +1,13 @@
 {
-  "hot": "20261218b",
-  "sha": "a8a08f0e8a3f9744ee88ab5a1765b3fda464ec9322ea549084bfd9bf2f9f3dc6",
-  "sig": "giKlwvzhlZiBvQT0EDSxfkb6e3WJjjbsNGpKeOJqNINXjZoihvUVgbnLh/DoqfbNCgrlLO2o9a+sUpgBk2vbZszss9CH4QPsX42fP+QiN9mulU+g2QRTfOJ/kSpbfDcEBTjdP1TV6+QbIYq//krHlu+bnmmrJ8btz6lUWeKC8hWu4hEk6JxlvHxir7IIoKKHinxU83xDDKBs/+xgd9QDuMXcxWmx9Ll4w2e+pjPlBxqVF8j6wKJBvvX33IW1QO0TGlIhhIOCHYV9VOf+rv4lcYlyCCXZLfAeW3m64Rw3He9JcCENhh1vgCbRKPjWYW53OCIxqqtF77r3oy8wCfp7mA==",
+  "hot": "20261218c",
+  "sha": "78fe6a068e001b3b8f2486f38e1f9474b1c129818398af06b475f4752ec6cbbd",
+  "sig": "Irq57fvqdGWhpmnzMGp4jOKV84cMpG9sOyIukT6AxPeS1eGbpEZDwxw5fD+ZTDujbZENm5QWlCHPzoCvb1IR+qwxbtnd309K+8DU1To8bAHziXC9lNtTXG0cJfAG9jiL81CRUI08kd2nfkI9IwuEnSKoG5UokGK3G+uE3cmKdwHxlSA2entVuAqKHe/lMS8QHtXXmor9P3AFC39eGarFxIcxqv88fg2UPVSHJ9TO8btiGVjjD4CGbU8gwhq5jElWyrhS0/FIRcJZWOaVuSMCt4RZe6MCFiT/7VCuhQjzyqstZJkpC7UJIUsFLZYek1sIo/CvfRx/pbMQP5MXEYd5ag==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html"
   ],
-  "notes": "v6.01.033 音效调节/助手权限合并为折叠卡；游戏统计+回放合并为「游戏记录」弹窗"
+  "notes": "v6.01.034 修改密码收进用户卡；呼出方式+清理缓存合并一行；版本三项收进「版本与更新」折叠"
 }
