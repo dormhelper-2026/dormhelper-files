@@ -1,13 +1,13 @@
 {
-  "hot": "20261217t",
-  "sha": "1388460215dd121a977edb9504e03843a2ea9cd45bbda6970222c3bb3ab87f8d",
-  "sig": "rCVmM382Ou+VywMPQ9T7lu0YtJhudP/bgI6eVs2+JfaUylKNHvkecnPN/GGKQxtDxCQklQf1XpcK5IRnA1GwRdpS3gtxZI3XW07JLGGg6fe482w3fAm9rcNOxd6d0PKoJd9z7gpl4rc7czWMtQI4lIWOXDEjw7dMsUDUJgh/icvmDQmvuJPyX3ODulWs8iWMoiVmUDi7YgdDUJCWc6NAgM1iBLXcXe17AwAIZmBXUhECR9EInQnXcaXF6zV+TEkwThjRWnTpCbuLbSyN7vnPJfhPRSgt68LIaJBl57Up08yvKU7lbJ5Po3zB/soMWnZtcDpJki21RrVAIOMuxMfYyA==",
+  "hot": "20261217u",
+  "sha": "2b28a9ed9402ca159dfb0c264ae53c7b29797aa9110b7912cbb6ff3571c318a6",
+  "sig": "EqIZiib/LcbEVZ2wGcwhaiM0Aa6eHR/8EG25/gv8F5L0vSZGDjR4aahAA+p77NDjyhJnmzr3b2i3OwqyKoMMXSAZ/2Tltj0ASo1Rlo+1qdP8K2oIC9rbV5yLI9K5L3QVwKSKlEYHeozcgfj9dSnXeb9uSs1iRroPIagv/uezw4UR4sNNRSGOZ9YnqXaauytWjySd86QbMJH19KCyrClDBkNndzYA2KVQWfsUhN1NK83WLRmT2TaAowRBkPes35TA9gGlg169NqtrKpAHUAIxovqAwP855n7bldNiKejtNL0l405zHouqXS8Gjh4k6cILdhy5hChrb5NNs2XnC9HRaw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html"
   ],
-  "notes": "v6.01.029 删除「动态特效」开关：特效永久开启，设置页不再提供关闭入口（旧存档里关闭过的也强制恢复开启）"
+  "notes": "v6.01.030 用户卡三行排布（名字+寝室内身份 / 床位+助手等级 / 切换账号+登录码）；光影码从设置列表移入光影调节弹窗左上角"
 }
