@@ -1,13 +1,13 @@
 {
-  "hot": "20261218h",
-  "sha": "b7fde98107bcadfb42be6faa3ea5a2e99b4bfe88e062216bfc71211743afee2a",
-  "sig": "q5UaaiKBLOuyaR5K1tcYaAsQnHVby0fx8F35FgtKkvuzMBnGuGlJhX8ZLpfOQv1dANDwkrihQht6WAl7r7wgXI6JyIXXASVtvCQGnZVRz2xvcQ5WpvghDJcYtW1/9Ctg7V3/zdFR0r+nddkcWBwdON80xS5w6pqR1qLC3Eqkp3K+pVsQDdJR4JImP8mhss549i9Wpa7sZF2Q/njNK/u+nhhzjw0RvzRvj6oeghptNjSor72EzxvdKKbubzPITcqPo8WgC+T5kF/MCiDNJdoCt8tWoUeTNcuT/DBahJse/hTCufkn96EwYuojuLrGZxZmo3yzFN5saL80zdAOKAnD0w==",
+  "hot": "20261218i",
+  "sha": "26c82bd3dd93a0b2ac25b3b88774f57beb129ed759a36c548fad3057f0ab67de",
+  "sig": "k2xPW8T2UE/ViciWCNk/408dGme6qTUCwQh7hVEF+G64cIoJXgtbFn8tc4pvMBEA1nSxZE9J00P0MhvQR3mCY3b+5ne5USx3SDB48bwsRcH0jmbF6cwsuSRqYig9uC/XTew62IoiuGuc1wp7ANRFFVxEw3Qq6vfWIKNKpPaDf8WH0AUtV13d1trBp4gVfc8s82xLjiM4VIFuNPrGZ+xbNvJag3EMXkB0EjsoCJNwcY0NSpXuN1vGwTqjKZWvKuqfkH0Jvl5WYqa5MDX7JWYwYHEzqyC3RH3+D/i1yWLCR92cBSzkD0WR6fakXGycyKXU7YVoOvzNNZSwL1OfkAftJw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.040_20261218i.html"
   ],
-  "notes": "v6.01.039 我的世界纯正生存：村民/铁傀儡/牛/羊/鸡/狼（骨头驯服）、村民交易、经验与附魔台、护甲分四件、工作台限定合成、村庄与甘蔗、19 种方块外观、挖脚下方块不再抽跳、视野放大"
+  "notes": "v6.01.040 我的世界视野再放大（14×20 格、画布压到 44vh），升/降只在创造模式出现"
 }
