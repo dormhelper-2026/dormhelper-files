@@ -1,13 +1,13 @@
 {
-  "hot": "20261217b",
-  "sha": "dcf93ed4bfb423bb60535b898038733e273f1bca68686f2dc3183d0e979d7a7b",
-  "sig": "HuGqZaN5KlXGwaosu+FVTwvcgTzzK6bJGGou2Vj9k3iqwyFV40xBG4JgZxW3BRALdDvjvrutPgLYIQJsAFDi2wBcq3MFNi9abU6ZwPvTo0mm5A+t4o+zK+e8DjK66N1XfRvsRkvtcES0wB+ZAFOlAu6liJ51p7tRzt3qBLDCJKwwkyUOTH3d42h3aVtkXGIaa/rzCWEq7BeQ6mTdnbnozTzoCtI1md1K6tC50v+vpfza8jeuv52SFd2cAx1kXdA5qFO3BbcUBBmi73EPn+IuH4psGiAqdhJfqiWz8heaTMFS7V+rnc1cJ/U/axzIU2+uJ7zg5j6u4VAkWPOqxTzfAg==",
+  "hot": "20261217c",
+  "sha": "0459b39158570131e612a3fc609421b4b8f774456973026182b1e8079e8f87d4",
+  "sig": "mhDIcCafu+BXcCJIWkcv345jpc1z1AE1v8yEYLDaMzeyxKI/TO0g5Osiug1WDYuc7q6B5GazB64TpZF8TgqMkaG6cygmOLYARRozU+lukAzZA+GgzWi+9xkXCzW6qKYwDWZAiwY4SEa2ZMeGfBtc0A72el9jhkDgWnUfpCz/hhMh3/kWunu7J4LhbYMbOE9+BmoY15Goc915SXCyEgsTNo2mNjAdkTjoitcgzODD2SZoKGxrg8rxRfP/5kIIBL3vyX/VGqvW/yXx5aG30HhyLEqiJB+r2K9TI+m+/jlXe8ke31I3VIyZQDQzbkGCfBd2rV6AZxVeUSkwZrwIUDsa1Q==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html"
   ],
-  "notes": "6.01.012：修复网络检测误报——主源(mantledb)超时/被限流时自动用备用源(百度/仓库)复核，只有设备真的没网才判离线；连续失败阈值 2→3 次、探测超时加长、offline 事件延迟 2.6 秒避开 Wi-Fi/蜂窝切换瞬间；门禁弹窗现在会真的停住后台（游戏循环/乐器合成器/音乐全部暂停，底层不可点击）"
+  "notes": "6.01.013：修热更下载进度——服务器不给包体大小时不再死卡 0%，改为显示真实已接收体积并平滑推进；能探到包体大小时显示精确百分比；静默超过 2.6 秒提示「正在连接资源节点·已等待 N 秒」；下载源改为加速代理优先，不再先等墙外的 raw 超时"
 }
