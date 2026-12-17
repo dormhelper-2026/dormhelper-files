@@ -1,13 +1,13 @@
 {
-  "hot": "20261218d",
-  "sha": "fa57c636db86f040ce580e3482e5a2929b724895bf63881457d0c384115cf4b0",
-  "sig": "L+vpeKTSChAab3ximi7BhKL9I1U23ECjvVrDqA9z+WcnSkGVkOxmWZ9ESSQBSjBzosNuDeFxYIube04JuZEwyucO0O02/NGuOIxUSqp1ofNh7Egj8JvXWil7EmNU+Tr/4OvH35gaExnUOV+w3VMyDRKtH/rdhXlP8L8E3a54vZVBRAa84YNplq35/QAT3+ifyx/V6BLSKBuuuR9dtKjGjqT97K9Ceo27ezIMH9jkS/6pkWUV6LGV00LvjtjB417b0fjXtgQyL5S8/KzwPgSfiNEOoLl2b25n79ccsOnXiaJbCONj8M8Ojc2X2/wJjnt8Rw1+ODaiI8XKpKtG99HB/g==",
+  "hot": "20261218e",
+  "sha": "c5c2d3733dfba03b3b3eee6d75ca318b0e2f8df1d0e4df0d972410252c047fc0",
+  "sig": "MgzFf9UAqDeCKVOiUJdP8DMPwThQFY5aUaQgvLv9FCz9R+BBwlC/F7/C6+Al+33JHGhqsJFuk/nolUBppbeeYAFncWILaPv/dF4Be3/n/z7mlXTPVUB3aG62/x6DbXsd4uzLx7L+tb8hgJprrIY9D4oZ9B+Z1oEz7U7FIMfC6c+e07Qi31eR3gpGvkiv6mqh2eo0Vr2r7wYCtmDF7WNDs5FX6RxOBsNx/Bw6tzLh8QDfL5We/nGvPV+M64UKuHINtj8Zjr+TD6jGgRQNl5JNyQe3po9mMWLrIezqRsRMBA/eFmeKmWoIvqKlrByy+GST6yo00RV7FGdYDmiDN+SmLg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html"
   ],
-  "notes": "v6.01.035 呼出方式与清理缓存改为胶囊小按钮，贴合用户卡风格"
+  "notes": "v6.01.036 修复悬浮球/音乐页开关音乐无效：支持暂停续播并提示状态"
 }
