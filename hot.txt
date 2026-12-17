@@ -1,13 +1,13 @@
 {
-  "hot": "20261217d",
-  "sha": "a006284271c56ac69f0467a59e7b85dc1847a825d60a31b5431f7830142eae7a",
-  "sig": "MfX7EiggNfiDcfcWUiN0LV5ObuwM/g8kfNIVti7sBFP4FNlbwnlr1zBVbJ4EY1sw4270MdjAdfe1Fm+70FrAxpIjdTiTll/uQaZ9s6x/GoCvswT6GvNjcjpJofHvadQKV3apfaZY+qYhOi62h7Hfvn6DjyPBjZx/KVdUwpjQu5E1XK/I0vM23iQ6+bj2KHVlzDub6QmwSeqGuMdAvM+nRWHRp3Jc1KUhTdD8aG3GMunB8e/VKWtnNQzWdYkkvkXqO5Hetozu0YRGfXKqx1eSSXSojqAhpg0ALCaV2CKNfzi9t4vmiULtg0B1r038N6cWtvujEz2W6NGKp/vqbOtK/w==",
+  "hot": "20261217e",
+  "sha": "ffe01d1b754cd01e7ad5018e9f55ecc8f7cd460605c76b8aae45eb88a2522c2e",
+  "sig": "otVCb9InXpSoM/iMBOAoYFQ6e+1dI2o3mqfdIFTs9Cu+EQS7cbC9zQeCPHYBhxJ0VkiIlH7rJUXLKOf6tShiv/HAaGSbuQnKZM0G/Yr6/a0SfeDg2aPXwUSaQTlLhcrKylanjy7BGsm1VOCXnz4Xfc3PtJGUfA+02gIceaueqKzFYy+PL0hTRBcZm/Nt3Jhiw34AdEGDsVpokeFMuBWOckIDdaMpx4lIVw0VzBnsazbfwpm250c9HAS74ER+VBws+D9MYLLP4hTHvyOwCwut5pbY9O3+hkNMWCmqsIdZI8IeP+gqISxvy1A+ia/bDX5ZAP8TMg/5nbGASHaFQJk7Xw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.015_20261217e.html"
   ],
-  "notes": "6.01.014：登录成功后默认停在「个人设置」页（不再落到寝室分工），侧栏与灵动岛同步高亮；游客模式仍默认进小游戏"
+  "notes": "6.01.015：封禁兜底加固——无论从侧栏、灵动岛、公告还是游戏内链接点进来，封禁账号都会被拦住并提示剩余时间；个人设置页顶部封禁横幅排版修正（不再折字），每次进设置页自动刷新剩余时间与到期状态"
 }
