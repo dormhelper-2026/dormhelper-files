@@ -1,13 +1,13 @@
 {
-  "hot": "20261215l",
-  "sha": "9840dc1cc32c64b1517821cd0e7721f8be0f35ce76899e4c5c94be513c77163c",
-  "sig": "RCLgG+UjkBVee8sgPozhFP2VZuRUSxkrBaMBTJW4xxoVQM5nxVYsRmblAHYof5YNqmUuYL2lVpz+ptLZtYT/2SoRVo1f7WrO2FV6bJ0cEwXXDtCJNOYal2HLD3GhuIBjjt7OP67qTcusJsILQInEXQE4xcff2tsQG72vj5ZdOF4NY1EzutmsbcOa0qRlHuQ8bqyrRs2OWRTzGCz7gY212yfTph1xnNPqDJLw1E+ckY0pYYyURvQYrJu35DJsbFcbK+HE8ICs9U4epurTkTmspXnnHuz19ibaSZv68fEzcAy/L0sg/FG7P2MQeEFblMNDZpb7q6gPvZO6ey/X+7NtJQ==",
+  "hot": "20261217a",
+  "sha": "01d4f8b9f14f868acff47b9c12de7804e1104ec70289b40dd43d91a8ab57adbe",
+  "sig": "fECFchCb+/Ta21crtM9AdkFp+IVFCLKYG1xTafsF2UvGbZBRg1qiSVtG+lXA6ZBRLA2TztEruSYfTi6rfpsYZ6QOgovtcEFD0ekBHJwaT+9auvDzZzrufsT6YwuHIvw5ay65Hj/PPSAcCVP43mzlkSI85zIWJYdSZvDsQvByXm51ILxeLbwXuARssDUN0WuPHG9f6QmTOAUxl4Tc2taMTz9/H2YauXYWt6XEJbMr6/JKmiqrYX9OzJC1ykEGjSlUfBDKLyVVu5jXBTnxDtf+W3bklkqrrv/qWbEVbX7LUti1YRqX/wUMVfcIufSVN/hDuLgU5bk3uYMThaY8iYHFYA==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.010_20261215l.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html"
   ],
-  "notes": "6.01.010：修复八卦阵与极光雪夜的加载页皮肤会叠加的问题——现在只按当前主题显示一套"
+  "notes": "6.01.011：小游戏新增「乐器演奏」——钢琴真黑白键 / 竹笛六孔 / 号角自然泛音 / 古筝五声按音，支持滑奏、录制回放、示范曲；首次进入提示一次建议横屏"
 }
