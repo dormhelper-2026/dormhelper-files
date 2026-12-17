@@ -1,13 +1,13 @@
 {
-  "hot": "20261218a",
-  "sha": "b54bb0c770b48e3070191ad61f25947e9a8547168cc59b3fcdb721cf471eb602",
-  "sig": "shK/U/KVS1Fsb05/57t4F6LPNdBoqrk7ozbCOtz460GCrLXp0feOufPwPGvJXwK1d2GJsbZuYGpV7NGWM/YkL5sANdMQ/HUJ8m4FyibMpoTOO4EnOTqnDYb+NDozJoiZkrfJAFj239VS2eZIw7MFwrZvT4/pRDqnBM+ygMaqVzBG8JywB4nK+b/nDybKR+HiBLMHHZtjUcWYzqHmQXZfBikdYqswMgyzogZi+r8DHmgzsD8Nnv7ze73X4SHDCi3mIMgYcVMWAkBp8GpUbrdHnVUAIyQDq75TJBPgQZFVqem7nmYxAu2csLijoYeUlH7GhnTTXq2OyeGmgHEVyGkiFA==",
+  "hot": "20261218b",
+  "sha": "a8a08f0e8a3f9744ee88ab5a1765b3fda464ec9322ea549084bfd9bf2f9f3dc6",
+  "sig": "giKlwvzhlZiBvQT0EDSxfkb6e3WJjjbsNGpKeOJqNINXjZoihvUVgbnLh/DoqfbNCgrlLO2o9a+sUpgBk2vbZszss9CH4QPsX42fP+QiN9mulU+g2QRTfOJ/kSpbfDcEBTjdP1TV6+QbIYq//krHlu+bnmmrJ8btz6lUWeKC8hWu4hEk6JxlvHxir7IIoKKHinxU83xDDKBs/+xgd9QDuMXcxWmx9Ll4w2e+pjPlBxqVF8j6wKJBvvX33IW1QO0TGlIhhIOCHYV9VOf+rv4lcYlyCCXZLfAeW3m64Rw3He9JcCENhh1vgCbRKPjWYW53OCIxqqtF77r3oy8wCfp7mA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.033_20261218b.html"
   ],
-  "notes": "v6.01.032 新增星展厅大厅：头像姓名+星币余额，内置星币充值/每日签到/星宝阁/兑换码/仓库/；设置页五处入口归并为「星展厅」一行"
+  "notes": "v6.01.033 音效调节/助手权限合并为折叠卡；游戏统计+回放合并为「游戏记录」弹窗"
 }
