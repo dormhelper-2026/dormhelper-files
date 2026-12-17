@@ -1,13 +1,13 @@
 {
-  "hot": "20261217h",
-  "sha": "85f03e73f816af3f09972a78eadf1236864412c9e5b95f2d40dfb07cc02cc935",
-  "sig": "kmxnvTuc2n3h5l76T2bYqKMm1Gwj4zgarhyvZxRLMMl3bd/o/gwnmEsHBzErl7oGtjEnsV8FLSRA42UlEKVS4LkhRA+hFDQeXYYPC10zTjOr+w/VBG6q55cwXEyuqBwauwCqrR56zqhpdBcSjLMb9LTSV7dQ66zZbcbxqg8gwqsD6DylfCYe/GhoH6B42TW6YOs9OeWDaydJ9C2+m1gYK0eBpOW8RH0O/f8JcGbFCEvZ74DvGj2RFqmhp0Ls/HMilERZMpcNjfDCbPBjxmg50PaG6MYIcw5UUcV6p7T3uKaeXdg11R+y3ND2+NyQLrwjUV47HkXc1NLcHP/1RkNIRg==",
+  "hot": "20261217i",
+  "sha": "b52cdedbec9d0c0b2495a1c71b4d0ca4d6751512920a3c190e108465d9345570",
+  "sig": "gNlO1QJ98KWcPo0FnCoZ6g5wvn/oBqz6lXV7QHOu0QRFzSZ9IZjkbKWboE3OpRP+OT0q+yI37haI1MQK1LUbz/vXc8phGqg/nM2FcOX9DwaXe+oyOY3tTAGrYEjq5uyMWFktBGNddeOeZiN+blKJez1y2MKMNee5Jhbli50jbag0iZFYDvCtCo5oh+aCCA/izXQgMCrg3I3AxYRTVYnnvb4UwQi4JxDsPCd7cM5CjdYu84rGso7Ef8FY/rZMmHHgBmMj6uQE+aLKe6H0bagMOKAUMFmyXoI6OoKIrusoWhZ778X1XOUxcHBD0NlfsQ0A7MCpKY9PLb6luM6ESh95yg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html"
   ],
-  "notes": "6.01.018：主题面板收紧——八卦阵不再独占整行，与极光雪夜并排；极光雪夜的深度调节改成紧跟网格的紧凑小条，只在该背景已解锁时出现，未解锁完全不占位；墨竹水墨补上水墨底色、梦之海补上青蓝底色"
+  "notes": "6.01.019：深度调节改成长在主题按钮里的齿轮角标——不再单独占一行，点齿轮直接开面板且不会误切主题；未解锁时齿轮不存在；改为配置表驱动，以后任何背景只要支持深度调节就自动出现自己的齿轮"
 }
