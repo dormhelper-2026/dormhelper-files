@@ -1,13 +1,13 @@
 {
-  "hot": "20261217v",
-  "sha": "eb083ee844a75d2e104022297206c04bca2a92d4ac0dc6b5ba0d7ec315762856",
-  "sig": "MZkQD/bsv0KgsuPKbevrJaPLce2l9KzR3sPxiHdCwmqSDqw8kRYaWLcypbCcUrjAI9bl81zzHfhAWvrhl95s4K25Cin+eqNWdTsmSO7CiyQmOCO8ricgs0F/MP2T7Vsf1ZujHGBkdUOJtgosNqzUmXTSrre3fhzkd6v7G+TheWnG37oqTgAjlRy4hA6GvHTZTNFaJbht+cyJIL9w8YUXRu5UtXohd+5vmlrdVnXx3d5DH7BdVnsnBHWB5/KXCwTU3Vtmz10G05ForokvDF2sFlD8+rOaAQvRJoi6svMLY4TmzelPJzgARvz67CXWL6c55ostnzhCQwlpkWr0kBlP7w==",
+  "hot": "20261218a",
+  "sha": "b54bb0c770b48e3070191ad61f25947e9a8547168cc59b3fcdb721cf471eb602",
+  "sig": "shK/U/KVS1Fsb05/57t4F6LPNdBoqrk7ozbCOtz460GCrLXp0feOufPwPGvJXwK1d2GJsbZuYGpV7NGWM/YkL5sANdMQ/HUJ8m4FyibMpoTOO4EnOTqnDYb+NDozJoiZkrfJAFj239VS2eZIw7MFwrZvT4/pRDqnBM+ygMaqVzBG8JywB4nK+b/nDybKR+HiBLMHHZtjUcWYzqHmQXZfBikdYqswMgyzogZi+r8DHmgzsD8Nnv7ze73X4SHDCi3mIMgYcVMWAkBp8GpUbrdHnVUAIyQDq75TJBPgQZFVqem7nmYxAu2csLijoYeUlH7GhnTTXq2OyeGmgHEVyGkiFA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.032_20261218a.html"
   ],
-  "notes": "v6.01.031 用户卡身份徽章靠右对齐、床位号加「床位」标签；性能调节移入游戏设置弹窗底部"
+  "notes": "v6.01.032 新增星展厅大厅：头像姓名+星币余额，内置星币充值/每日签到/星宝阁/兑换码/仓库/；设置页五处入口归并为「星展厅」一行"
 }
