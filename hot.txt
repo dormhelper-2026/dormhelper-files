@@ -1,13 +1,13 @@
 {
-  "hot": "20261217f",
-  "sha": "6c37b48e21514cfad00933f020dd28cc3a43d2b7345a846fec2396cfd3a02fe8",
-  "sig": "iO1pIHXOAajFwMWudNNlE78X/wozBIwt6biJW8hfr1Pki/kMoYocOpss0ZZaOWB5tMsIvIJObdzW5o55sFsK2chLvdJ2QDOagAZ8ftt9glAQ5SlfjuP9bCUNsOOCFzldre56S03g56qdkD1aCFtzLTiNYdbxP21b6Q5L3MREzPSGco3LG15WO9AlnCR4DqY5h5ndro9Vx129acDysZnVRjTAxBNWiE7Xqxu4w4fLDs+dU8VHMxOfHzWPgfBlZVGValQ5YDsNUeHKa6y5FUvJxEO55H0DN8oewTKr/ZD/LOYMIEgyS16E4lxJpYWHN+w3QyH7lC4aiKYyG4i8wKvYDg==",
+  "hot": "20261217g",
+  "sha": "28d70228e6caddc96702310ccb50c98bf325386b1ae15c96afb4216544e1576a",
+  "sig": "iea/kWSYnRCyhsAk5xRhbKvlk91GyeBg1Veu8pTNO7hmDM7CqztxWuhW3B1NSgvSklaz4HcFN3DdSHakV8/c0C73hxW9XDY1yfSHbZwIlzkuHoXlQaA63AzHzFYHa9sy2Pfx9KjKk0PKIh4ItXQirsHVB1/0lfV5941Ge9YkXNxD35kuooXT7ASwPmPjfHI7hFdVX4rnem23GVMXCGSkMJpFbTgPtmvVoeJ34VPi56JM38LsyT+qXVCdKbhyUXTyYPVqNBKhaiaH0qaL4l6p0PlNYTfRcqLVYJJZH9UwmZpTAgvn17rMS4hdosvNkdLijPX3iEw3VWt6ScusjcsmiQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.016_20261217f.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html"
   ],
-  "notes": "6.01.016：游戏封禁改为从管理员点下确认的时刻起算——发布时把绝对到期时间写进邮件，对方签收后直接采用；签收时若已过期则自动不封并提示；管理面板封禁文案同步说明"
+  "notes": "6.01.017：登录界面不再被背景光影冲掉——登录时给背景压上遮光层并把登录卡片做实（不透明度92%）、极光背景自动降到55%亮度；你自己的光影参数照旧保留，只是不在登录页抢戏，进应用后一切照常"
 }
