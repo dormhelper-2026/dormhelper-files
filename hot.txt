@@ -1,13 +1,13 @@
 {
-  "hot": "20261217n",
-  "sha": "5c64d4c49882fe7f4d5db8bcf791b553a3d22607f13e0f47887091a0704c83fd",
-  "sig": "kiuc7MqSbr7qvOGkh2ITmEWg1Sz+0ff5HTvKNCXAmsVwgIOVgoYBmNQ2pqDg5HfemVzeS0+/4WKaCgK9AE3Pq39hqb20iTQ3b7iybmN44WHv2w6G70FoJvClNf4qJzAeUnxEdOFiJ+LG/NE1kS5LKeP4Mix6esVN9Jqi54pmK/UWoH9XUV5O8Ytep5KMbbzwz8miwVd1ViaUUAu7sOozkkb78fEwOhuYXe0ipzZyFSIGlNTn4OR5Fo5PbtQ5JhWt7CFnhFsg+cMDci8sCxFpJBQSWXgfFribkTe4R5+lGA16fJ+khoZBEqFeJ7ICqY2wLGi2dC9bC0+UDFxyGM1qfQ==",
+  "hot": "20261217p",
+  "sha": "cfe46fa961e788660bfb8f0ccbcfb664147546fa6c2c27d949a98f157008b44d",
+  "sig": "rNIT3phBHoAndr9K1hbTyPCpHycc0whpmZwUxU8hkzwTeAHms/9B+b/YNpxZFjTqaJaVjZaL9oSn4NFmqsIessLPIjdRTQE1KxiaYviooHTyjDursFYmYB8pQRpEFdvk1vliecUXFiijvTY+dxKbZ9MtnWZEHowgtrqGzv5vBKURx/DpRnoNYCWO4xMN4SIiqvRRgBnPicbKU/IekQF6tnwtoFy0HpZ9vR42djpfykrKJrDKQkDtFQk7rk2D7oH79Aa/8ki3SR3lMYX1REE5zdrgSIXVFfozdWEKirE/smSouKEHx8abUcDpDf6ASSDEG5qaoh6n5Hl0nESPBuTajA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.024_20261217n.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html"
   ],
-  "notes": "v6.01.024 点餐单笔限额：最少0.5元、最多20元；金额仍完全自定义，超出提示分两单或扫码"
+  "notes": "v6.01.025 清理旧神遗迹：游戏音效设置里去掉已取消的「诸神黄昏」；管理员「床位与密码」改为本机+云端合并显示，新增一键同步云端密码状态（已设置/本机/云端/未设置）"
 }
