@@ -1,13 +1,13 @@
 {
-  "hot": "20261217u",
-  "sha": "2b28a9ed9402ca159dfb0c264ae53c7b29797aa9110b7912cbb6ff3571c318a6",
-  "sig": "EqIZiib/LcbEVZ2wGcwhaiM0Aa6eHR/8EG25/gv8F5L0vSZGDjR4aahAA+p77NDjyhJnmzr3b2i3OwqyKoMMXSAZ/2Tltj0ASo1Rlo+1qdP8K2oIC9rbV5yLI9K5L3QVwKSKlEYHeozcgfj9dSnXeb9uSs1iRroPIagv/uezw4UR4sNNRSGOZ9YnqXaauytWjySd86QbMJH19KCyrClDBkNndzYA2KVQWfsUhN1NK83WLRmT2TaAowRBkPes35TA9gGlg169NqtrKpAHUAIxovqAwP855n7bldNiKejtNL0l405zHouqXS8Gjh4k6cILdhy5hChrb5NNs2XnC9HRaw==",
+  "hot": "20261217v",
+  "sha": "eb083ee844a75d2e104022297206c04bca2a92d4ac0dc6b5ba0d7ec315762856",
+  "sig": "MZkQD/bsv0KgsuPKbevrJaPLce2l9KzR3sPxiHdCwmqSDqw8kRYaWLcypbCcUrjAI9bl81zzHfhAWvrhl95s4K25Cin+eqNWdTsmSO7CiyQmOCO8ricgs0F/MP2T7Vsf1ZujHGBkdUOJtgosNqzUmXTSrre3fhzkd6v7G+TheWnG37oqTgAjlRy4hA6GvHTZTNFaJbht+cyJIL9w8YUXRu5UtXohd+5vmlrdVnXx3d5DH7BdVnsnBHWB5/KXCwTU3Vtmz10G05ForokvDF2sFlD8+rOaAQvRJoi6svMLY4TmzelPJzgARvz67CXWL6c55ostnzhCQwlpkWr0kBlP7w==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.030_20261217u.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.031_20261217v.html"
   ],
-  "notes": "v6.01.030 用户卡三行排布（名字+寝室内身份 / 床位+助手等级 / 切换账号+登录码）；光影码从设置列表移入光影调节弹窗左上角"
+  "notes": "v6.01.031 用户卡身份徽章靠右对齐、床位号加「床位」标签；性能调节移入游戏设置弹窗底部"
 }
