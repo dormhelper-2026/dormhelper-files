@@ -1,13 +1,13 @@
 {
-  "hot": "20261218g",
-  "sha": "a2478c7bbebaf2b10b81bf9f31ffbcd1aa9b5a5880b2bcd5394d74ad8fa0f5c5",
-  "sig": "QXd4Nzl0P3448u2Q8Gty7mgxPpaVPFmkHw3l7KfjEnQ4pNRtA43KSW3Ar/0Rpo3QhamKiLZu2SP5XnXCyzGDFHXye0l04ZL5wd0teR9/g75U7Zby2dkUFutwP2u592EpKuAQgIaM62o3OzV+AKL/BWyMsZA9VIbPSQwGjGZv5yxgB3VJGdTPMfMhi3pntzSXvq41BiXZ1ckpgUA43izJ5Kqg/95Yv7yvJ1cSKyQRES+l6eOrTwto6gNpSFeo/GAbIhkzBNveOYbpqH9q7qez1FdGGHFviAjQOhV6n5kXLDLGL1hX//jD4mwegRtlG+xQlYmRhyPN68y5LchzYOceRg==",
+  "hot": "20261218h",
+  "sha": "b7fde98107bcadfb42be6faa3ea5a2e99b4bfe88e062216bfc71211743afee2a",
+  "sig": "q5UaaiKBLOuyaR5K1tcYaAsQnHVby0fx8F35FgtKkvuzMBnGuGlJhX8ZLpfOQv1dANDwkrihQht6WAl7r7wgXI6JyIXXASVtvCQGnZVRz2xvcQ5WpvghDJcYtW1/9Ctg7V3/zdFR0r+nddkcWBwdON80xS5w6pqR1qLC3Eqkp3K+pVsQDdJR4JImP8mhss549i9Wpa7sZF2Q/njNK/u+nhhzjw0RvzRvj6oeghptNjSor72EzxvdKKbubzPITcqPo8WgC+T5kF/MCiDNJdoCt8tWoUeTNcuT/DBahJse/hTCufkn96EwYuojuLrGZxZmo3yzFN5saL80zdAOKAnD0w==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.038_20261218g.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.038_20261218g.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.038_20261218g.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.038_20261218g.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.039_20261218h.html"
   ],
-  "notes": "v6.01.038 我的世界全面升级：24 种方块、11 种生物（含末影龙）、下界/末地地图与传送门、材料合成与装备（剑/甲/镐）"
+  "notes": "v6.01.039 我的世界纯正生存：村民/铁傀儡/牛/羊/鸡/狼（骨头驯服）、村民交易、经验与附魔台、护甲分四件、工作台限定合成、村庄与甘蔗、19 种方块外观、挖脚下方块不再抽跳、视野放大"
 }
