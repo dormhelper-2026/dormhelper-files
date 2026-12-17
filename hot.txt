@@ -1,13 +1,13 @@
 {
-  "hot": "20261217c",
-  "sha": "0459b39158570131e612a3fc609421b4b8f774456973026182b1e8079e8f87d4",
-  "sig": "mhDIcCafu+BXcCJIWkcv345jpc1z1AE1v8yEYLDaMzeyxKI/TO0g5Osiug1WDYuc7q6B5GazB64TpZF8TgqMkaG6cygmOLYARRozU+lukAzZA+GgzWi+9xkXCzW6qKYwDWZAiwY4SEa2ZMeGfBtc0A72el9jhkDgWnUfpCz/hhMh3/kWunu7J4LhbYMbOE9+BmoY15Goc915SXCyEgsTNo2mNjAdkTjoitcgzODD2SZoKGxrg8rxRfP/5kIIBL3vyX/VGqvW/yXx5aG30HhyLEqiJB+r2K9TI+m+/jlXe8ke31I3VIyZQDQzbkGCfBd2rV6AZxVeUSkwZrwIUDsa1Q==",
+  "hot": "20261217d",
+  "sha": "a006284271c56ac69f0467a59e7b85dc1847a825d60a31b5431f7830142eae7a",
+  "sig": "MfX7EiggNfiDcfcWUiN0LV5ObuwM/g8kfNIVti7sBFP4FNlbwnlr1zBVbJ4EY1sw4270MdjAdfe1Fm+70FrAxpIjdTiTll/uQaZ9s6x/GoCvswT6GvNjcjpJofHvadQKV3apfaZY+qYhOi62h7Hfvn6DjyPBjZx/KVdUwpjQu5E1XK/I0vM23iQ6+bj2KHVlzDub6QmwSeqGuMdAvM+nRWHRp3Jc1KUhTdD8aG3GMunB8e/VKWtnNQzWdYkkvkXqO5Hetozu0YRGfXKqx1eSSXSojqAhpg0ALCaV2CKNfzi9t4vmiULtg0B1r038N6cWtvujEz2W6NGKp/vqbOtK/w==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.013_20261217c.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.014_20261217d.html"
   ],
-  "notes": "6.01.013：修热更下载进度——服务器不给包体大小时不再死卡 0%，改为显示真实已接收体积并平滑推进；能探到包体大小时显示精确百分比；静默超过 2.6 秒提示「正在连接资源节点·已等待 N 秒」；下载源改为加速代理优先，不再先等墙外的 raw 超时"
+  "notes": "6.01.014：登录成功后默认停在「个人设置」页（不再落到寝室分工），侧栏与灵动岛同步高亮；游客模式仍默认进小游戏"
 }
