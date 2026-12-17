@@ -1,13 +1,13 @@
 {
-  "hot": "20261217a",
-  "sha": "01d4f8b9f14f868acff47b9c12de7804e1104ec70289b40dd43d91a8ab57adbe",
-  "sig": "fECFchCb+/Ta21crtM9AdkFp+IVFCLKYG1xTafsF2UvGbZBRg1qiSVtG+lXA6ZBRLA2TztEruSYfTi6rfpsYZ6QOgovtcEFD0ekBHJwaT+9auvDzZzrufsT6YwuHIvw5ay65Hj/PPSAcCVP43mzlkSI85zIWJYdSZvDsQvByXm51ILxeLbwXuARssDUN0WuPHG9f6QmTOAUxl4Tc2taMTz9/H2YauXYWt6XEJbMr6/JKmiqrYX9OzJC1ykEGjSlUfBDKLyVVu5jXBTnxDtf+W3bklkqrrv/qWbEVbX7LUti1YRqX/wUMVfcIufSVN/hDuLgU5bk3uYMThaY8iYHFYA==",
+  "hot": "20261217b",
+  "sha": "dcf93ed4bfb423bb60535b898038733e273f1bca68686f2dc3183d0e979d7a7b",
+  "sig": "HuGqZaN5KlXGwaosu+FVTwvcgTzzK6bJGGou2Vj9k3iqwyFV40xBG4JgZxW3BRALdDvjvrutPgLYIQJsAFDi2wBcq3MFNi9abU6ZwPvTo0mm5A+t4o+zK+e8DjK66N1XfRvsRkvtcES0wB+ZAFOlAu6liJ51p7tRzt3qBLDCJKwwkyUOTH3d42h3aVtkXGIaa/rzCWEq7BeQ6mTdnbnozTzoCtI1md1K6tC50v+vpfza8jeuv52SFd2cAx1kXdA5qFO3BbcUBBmi73EPn+IuH4psGiAqdhJfqiWz8heaTMFS7V+rnc1cJ/U/axzIU2+uJ7zg5j6u4VAkWPOqxTzfAg==",
   "minBuild": 471,
-  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.011_20261217a.html"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.012_20261217b.html"
   ],
-  "notes": "6.01.011：小游戏新增「乐器演奏」——钢琴真黑白键 / 竹笛六孔 / 号角自然泛音 / 古筝五声按音，支持滑奏、录制回放、示范曲；首次进入提示一次建议横屏"
+  "notes": "6.01.012：修复网络检测误报——主源(mantledb)超时/被限流时自动用备用源(百度/仓库)复核，只有设备真的没网才判离线；连续失败阈值 2→3 次、探测超时加长、offline 事件延迟 2.6 秒避开 Wi-Fi/蜂窝切换瞬间；门禁弹窗现在会真的停住后台（游戏循环/乐器合成器/音乐全部暂停，底层不可点击）"
 }
