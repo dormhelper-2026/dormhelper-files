@@ -1,13 +1,13 @@
 {
-  "hot": "20261217p",
-  "sha": "cfe46fa961e788660bfb8f0ccbcfb664147546fa6c2c27d949a98f157008b44d",
-  "sig": "rNIT3phBHoAndr9K1hbTyPCpHycc0whpmZwUxU8hkzwTeAHms/9B+b/YNpxZFjTqaJaVjZaL9oSn4NFmqsIessLPIjdRTQE1KxiaYviooHTyjDursFYmYB8pQRpEFdvk1vliecUXFiijvTY+dxKbZ9MtnWZEHowgtrqGzv5vBKURx/DpRnoNYCWO4xMN4SIiqvRRgBnPicbKU/IekQF6tnwtoFy0HpZ9vR42djpfykrKJrDKQkDtFQk7rk2D7oH79Aa/8ki3SR3lMYX1REE5zdrgSIXVFfozdWEKirE/smSouKEHx8abUcDpDf6ASSDEG5qaoh6n5Hl0nESPBuTajA==",
+  "hot": "20261217q",
+  "sha": "00222c1c60fa03997e59d9f8844feb1d8088017368ec4ff27348261013a39908",
+  "sig": "hEgRuoObdR4uzIKSO8UFjAJSgoGjIE6ecGvmkmcUKjLQrmRhuhjmMIWqkVIlO4J3D+UJJVy40+LPmueIz5oqDiYTp+XhMY+rNhNmcX84qUDIFAkTJ49yFTbfu/dRzieIZie/tkAekefXcs9TZsW0TkRNN2c4vjI/4PVZHKZkJlqR0T4VryMiF4WacY5FyMIReeeK4+Zz09Lr6HgIJPOOte+28lXUnV3OelGER0XKPxfHXm2fD/AAJ+uakjedlREn3vw/9TrcfZH4w78vNPuwcDYG1czvEzWtd1jENtps8kpB6M8OW4zf0b3BsxU2B6uy46SilDq1aQEfvxps5MDo+w==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.025_20261217p.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html"
   ],
-  "notes": "v6.01.025 清理旧神遗迹：游戏音效设置里去掉已取消的「诸神黄昏」；管理员「床位与密码」改为本机+云端合并显示，新增一键同步云端密码状态（已设置/本机/云端/未设置）"
+  "notes": "v6.01.026 彻底移除已取消的「诸神黄昏」：删掉游戏页、战斗/存档逻辑、样式与所有引用；预留提示防旧入口报错"
 }
