@@ -1,13 +1,13 @@
 {
-  "hot": "20261217g",
-  "sha": "28d70228e6caddc96702310ccb50c98bf325386b1ae15c96afb4216544e1576a",
-  "sig": "iea/kWSYnRCyhsAk5xRhbKvlk91GyeBg1Veu8pTNO7hmDM7CqztxWuhW3B1NSgvSklaz4HcFN3DdSHakV8/c0C73hxW9XDY1yfSHbZwIlzkuHoXlQaA63AzHzFYHa9sy2Pfx9KjKk0PKIh4ItXQirsHVB1/0lfV5941Ge9YkXNxD35kuooXT7ASwPmPjfHI7hFdVX4rnem23GVMXCGSkMJpFbTgPtmvVoeJ34VPi56JM38LsyT+qXVCdKbhyUXTyYPVqNBKhaiaH0qaL4l6p0PlNYTfRcqLVYJJZH9UwmZpTAgvn17rMS4hdosvNkdLijPX3iEw3VWt6ScusjcsmiQ==",
+  "hot": "20261217h",
+  "sha": "85f03e73f816af3f09972a78eadf1236864412c9e5b95f2d40dfb07cc02cc935",
+  "sig": "kmxnvTuc2n3h5l76T2bYqKMm1Gwj4zgarhyvZxRLMMl3bd/o/gwnmEsHBzErl7oGtjEnsV8FLSRA42UlEKVS4LkhRA+hFDQeXYYPC10zTjOr+w/VBG6q55cwXEyuqBwauwCqrR56zqhpdBcSjLMb9LTSV7dQ66zZbcbxqg8gwqsD6DylfCYe/GhoH6B42TW6YOs9OeWDaydJ9C2+m1gYK0eBpOW8RH0O/f8JcGbFCEvZ74DvGj2RFqmhp0Ls/HMilERZMpcNjfDCbPBjxmg50PaG6MYIcw5UUcV6p7T3uKaeXdg11R+y3ND2+NyQLrwjUV47HkXc1NLcHP/1RkNIRg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.017_20261217g.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.018_20261217h.html"
   ],
-  "notes": "6.01.017：登录界面不再被背景光影冲掉——登录时给背景压上遮光层并把登录卡片做实（不透明度92%）、极光背景自动降到55%亮度；你自己的光影参数照旧保留，只是不在登录页抢戏，进应用后一切照常"
+  "notes": "6.01.018：主题面板收紧——八卦阵不再独占整行，与极光雪夜并排；极光雪夜的深度调节改成紧跟网格的紧凑小条，只在该背景已解锁时出现，未解锁完全不占位；墨竹水墨补上水墨底色、梦之海补上青蓝底色"
 }
