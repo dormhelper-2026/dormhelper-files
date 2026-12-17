@@ -1,13 +1,13 @@
 {
-  "hot": "20261218e",
-  "sha": "c5c2d3733dfba03b3b3eee6d75ca318b0e2f8df1d0e4df0d972410252c047fc0",
-  "sig": "MgzFf9UAqDeCKVOiUJdP8DMPwThQFY5aUaQgvLv9FCz9R+BBwlC/F7/C6+Al+33JHGhqsJFuk/nolUBppbeeYAFncWILaPv/dF4Be3/n/z7mlXTPVUB3aG62/x6DbXsd4uzLx7L+tb8hgJprrIY9D4oZ9B+Z1oEz7U7FIMfC6c+e07Qi31eR3gpGvkiv6mqh2eo0Vr2r7wYCtmDF7WNDs5FX6RxOBsNx/Bw6tzLh8QDfL5We/nGvPV+M64UKuHINtj8Zjr+TD6jGgRQNl5JNyQe3po9mMWLrIezqRsRMBA/eFmeKmWoIvqKlrByy+GST6yo00RV7FGdYDmiDN+SmLg==",
+  "hot": "20261218f",
+  "sha": "87afe50715c66b974ce99fd345906cb262777ec7f9be75f4fd91edf2e2fbc10d",
+  "sig": "sEKb5NG1UV1IDzE35gRkhvCoHYgJHl0JFA2IeLGja0pP4zFqTNHaEPon1LrBT5r3ONxJQ3CTYCLZf90pSBOgzMaUdnVNdTLGujjiSnZasEI7ayYDTynNBw3h0shT9BH2LsHmvnrTvBhv2ei+mxTeAHLZro2gm4/RwbWhk4EGsP4xrXBJ6gGL87JgOMcNo7IM/hokbZQJpDu/lYMAf7J78EENL2yek/UA9DKjv3sVITVCCk2qBZCfJSdTrUOyt3ntkXspgOjeafHyF6kg5f1dq99BW2VHQ4g65rmhMCqAFtBuB0DSwwUurqD0N8A77RL7QcLad/oLYerK/dkJ1C+mpQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.037_20261218f.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.036_20261218e.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.037_20261218f.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.037_20261218f.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.037_20261218f.html"
   ],
-  "notes": "v6.01.036 修复悬浮球/音乐页开关音乐无效：支持暂停续播并提示状态"
+  "notes": "v6.01.037 灵动岛长标题单行省略；灵动岛菜单补邮件入口（3×3）"
 }
