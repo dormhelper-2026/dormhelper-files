@@ -1,13 +1,13 @@
 {
-  "hot": "20261217s",
-  "sha": "65e22584395a9ad4dd65eba6e760efbcc8f5e4b1ff968cbea57e006f1294f0d3",
-  "sig": "X1VxySzu3JPx0SB3/KTs23cuikyBGXr1LisQU6HS+nrmaMMvt1TJLX5YNH3A+3SeXuFRIZ0vozqsO9ko2qt4MbWHW3+LG0kAHgDGlH1Lpk5f6oco5a8IgIpegVRGHdYUZ4h8oZqz1gwb5mgPdNmicdRThdrEKv58ggEOhiOVSskv17JeAMdNxsKcf1JG2K6FWV8yZ4eaoe6uBnLfeRw9NaLWHu4lYHNj4vIBlJbA5LWP3oD3MB/S+F+rog4D/g0UpYK2DOTldnacoRSWPu0UABZsbAw2HB7zQIOdzevHCOisjSJGKganU0ju4ZG7kZIhg0+ZV9k9ncEyl3Ko67bgrg==",
+  "hot": "20261217t",
+  "sha": "1388460215dd121a977edb9504e03843a2ea9cd45bbda6970222c3bb3ab87f8d",
+  "sig": "rCVmM382Ou+VywMPQ9T7lu0YtJhudP/bgI6eVs2+JfaUylKNHvkecnPN/GGKQxtDxCQklQf1XpcK5IRnA1GwRdpS3gtxZI3XW07JLGGg6fe482w3fAm9rcNOxd6d0PKoJd9z7gpl4rc7czWMtQI4lIWOXDEjw7dMsUDUJgh/icvmDQmvuJPyX3ODulWs8iWMoiVmUDi7YgdDUJCWc6NAgM1iBLXcXe17AwAIZmBXUhECR9EInQnXcaXF6zV+TEkwThjRWnTpCbuLbSyN7vnPJfhPRSgt68LIaJBl57Up08yvKU7lbJ5Po3zB/soMWnZtcDpJki21RrVAIOMuxMfYyA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.028_20261217s.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.028_20261217s.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.028_20261217s.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.028_20261217s.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.029_20261217t.html"
   ],
-  "notes": "v6.01.028 设置页整理第二步：身份徽章跟名字同一行、床位与「切换账号 / 登录码」并排一行；光影调节从设置列表移入「背景主题与特效」，按钮在「预览当前背景」下方，点开弹出光影调节弹窗"
+  "notes": "v6.01.029 删除「动态特效」开关：特效永久开启，设置页不再提供关闭入口（旧存档里关闭过的也强制恢复开启）"
 }
