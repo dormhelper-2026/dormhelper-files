@@ -1,13 +1,13 @@
 {
-  "hot": "20261218j",
-  "sha": "11edb6e9053b1bbe873ef7609773048c67f48a9761c963522f180c48272410fc",
-  "sig": "dsFJ/MhdujNIqfPiBuKvt1CH1EG6JG/Rk9sR5y644/gDch42CF3WfDxGoKIafJ2g9866aOVFz8i/bUuriI1B/isZuFeBewOa1JBiuVn2J9y++LB5VvUk15BBpNYViIqC2Jg0EO/Rnj5dZAArVZAB3JMdRsvuSf9TPul1DV4VlV9DFCRFK0dtF2srW/9QBr7ZahUSSPg3mWWAqAOVx2zGjFNWYinIOnJZH9x6GuKbxo5gRDjn9AiiEu3Iblo1GQVCAkWySu3GKcn1UHuRLyllvZVFHcuR5YA86RXWudav83RkGp9iWoNQOabSn04dqTH8GtNGmeFSuGbtAcnH7kQV8Q==",
+  "hot": "20261218k",
+  "sha": "c17347266a30289d822cd5c3c930b2185ec8c4d703e1676ef10e6a8d20bc3b8b",
+  "sig": "m8uFa2sj0do55OTxC7nxebi0P+8HVcQ8x+/NTEQSboThWWOxAasFM71ypnQ+zXICojE4qSffQ4sA5ytRhW0RFpGMaOMdw1qYf7MwmrF8U2ctDmZkgjiZ+EnfpI8IXt9xnek/RieN0Hoz0aBliCGTq1EeJilJPMMmrth6IEc8Pgcfuw+HiCc3DjBuVL5ldKKz2saXQYdeuB2aw/kPbY5hI2we+r5bGvMmRi4se1yff+8E69kJAwrobaieaZtEl9XAyYp8TUEr68vtWvnju/HUsFVev15H6p312d0I50M2Ot6uxF+1eMfajnY2SYkn3uvXNL/QN0BoCini5rDm95DqlA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.041_20261218j.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html"
   ],
-  "notes": "v6.01.041 我的世界横屏改版：摇杆与动作键嵌进画面、顶栏浮层不占位，视野 24×11 格"
+  "notes": "v6.01.042 寝室分工页新增「寝室卫生细则」，弹出量化管理细则全文（六章可滚动查看）"
 }
