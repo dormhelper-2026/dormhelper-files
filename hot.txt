@@ -1,13 +1,13 @@
 {
-  "hot": "20261217i",
-  "sha": "b52cdedbec9d0c0b2495a1c71b4d0ca4d6751512920a3c190e108465d9345570",
-  "sig": "gNlO1QJ98KWcPo0FnCoZ6g5wvn/oBqz6lXV7QHOu0QRFzSZ9IZjkbKWboE3OpRP+OT0q+yI37haI1MQK1LUbz/vXc8phGqg/nM2FcOX9DwaXe+oyOY3tTAGrYEjq5uyMWFktBGNddeOeZiN+blKJez1y2MKMNee5Jhbli50jbag0iZFYDvCtCo5oh+aCCA/izXQgMCrg3I3AxYRTVYnnvb4UwQi4JxDsPCd7cM5CjdYu84rGso7Ef8FY/rZMmHHgBmMj6uQE+aLKe6H0bagMOKAUMFmyXoI6OoKIrusoWhZ778X1XOUxcHBD0NlfsQ0A7MCpKY9PLb6luM6ESh95yg==",
+  "hot": "20261217j",
+  "sha": "0c3c2048bab8a1f1c12038f890e2151ebbad6cb3d4e46e97b33c61c0b6ea1233",
+  "sig": "qlZTPu5g2xUc77zGkMrt3Jr0UmK6Hpa9qiZTlt8XBvR/jNMUdR4EXOG4ikmVbJvpgRoKEihdH6APA6GROWF3S6rnFKEOsh/yGUuzu9Xi90bq/JsALQhv7F48dMP9LRXTqAMXDZXKoVnGrzqh42cWab/czPkgD/512AE2A+TU9/UHiXLaYa/JhqGCulr8YcsZsmM2h7KH9H14uVVH8T6u2DjtkcDY8Ujx8T+oH1MhGQNSA+hOYcKYlGgCpbA2qHNzmGcmnSi7dPd8cM61mvr8T8kGLNQS6aIpC+aFjxQh1dSdNhMb4LND1W53f0qUarwUSsaorB/W/qFdQ72stXYwfQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.019_20261217i.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.020_20261217j.html"
   ],
-  "notes": "6.01.019：深度调节改成长在主题按钮里的齿轮角标——不再单独占一行，点齿轮直接开面板且不会误切主题；未解锁时齿轮不存在；改为配置表驱动，以后任何背景只要支持深度调节就自动出现自己的齿轮"
+  "notes": "6.01.020：修好「热更资源」一直卡在检测中；进设置页自动比对热更清单，有新包就在右侧亮一个 ↑，点它直接回加载页下载，下完自动重载进应用不用再输密码；失败或超时会自己退回应用"
 }
