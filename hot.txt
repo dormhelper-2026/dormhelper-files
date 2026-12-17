@@ -1,13 +1,13 @@
 {
-  "hot": "20261217q",
-  "sha": "00222c1c60fa03997e59d9f8844feb1d8088017368ec4ff27348261013a39908",
-  "sig": "hEgRuoObdR4uzIKSO8UFjAJSgoGjIE6ecGvmkmcUKjLQrmRhuhjmMIWqkVIlO4J3D+UJJVy40+LPmueIz5oqDiYTp+XhMY+rNhNmcX84qUDIFAkTJ49yFTbfu/dRzieIZie/tkAekefXcs9TZsW0TkRNN2c4vjI/4PVZHKZkJlqR0T4VryMiF4WacY5FyMIReeeK4+Zz09Lr6HgIJPOOte+28lXUnV3OelGER0XKPxfHXm2fD/AAJ+uakjedlREn3vw/9TrcfZH4w78vNPuwcDYG1czvEzWtd1jENtps8kpB6M8OW4zf0b3BsxU2B6uy46SilDq1aQEfvxps5MDo+w==",
+  "hot": "20261217r",
+  "sha": "957d465ea6528566aa7bbc3deb3cdeb13cbeecc3d6a52eb84d1a05733e685615",
+  "sig": "ZK8DF7ipM4cTr5i9pF20Ww6LOt4ziL62R3pL2N3OaqFA810WL3zIAloH/N9o7+XGFOCexs9YNZTqyfsVD+B+iV0lLjYHFlnjMGPf6WZsfSyoE9wyHjtm8e0PnIT9ZBYuJdbO7+o3G9S6T+IW73xSPqshffozn3bQ1CjwXJ7BWdmP7pIEATiZo6hi83KJZvQaPX1l4Nwm/aNKSPugYzc8GsZUofltr1kheFKOczlFHsCnGgkWSIbVOGvY2l7DvnX3lShfroBihBmheMwaZWE8r/E1rUiqg2gut94Bc+mtL6TGWgFFgz5fRDEX6RdqhbG+2eiO6bGfNtFLmsPyt5xfGg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.027_20261217r.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.026_20261217q.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.027_20261217r.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.027_20261217r.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.027_20261217r.html"
   ],
-  "notes": "v6.01.026 彻底移除已取消的「诸神黄昏」：删掉游戏页、战斗/存档逻辑、样式与所有引用；预留提示防旧入口报错"
+  "notes": "v6.01.027 设置页整理第一步：顶部用户卡改为紧凑横排（头像 50px、名字/床位/徽章、右侧切换账号+登录码两个小按钮），砍掉独立切换账号大按钮与登录码说明块；登录码改为点击弹窗选择提取/导入"
 }
