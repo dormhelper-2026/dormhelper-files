@@ -1,13 +1,13 @@
 {
-  "hot": "20261218c",
-  "sha": "78fe6a068e001b3b8f2486f38e1f9474b1c129818398af06b475f4752ec6cbbd",
-  "sig": "Irq57fvqdGWhpmnzMGp4jOKV84cMpG9sOyIukT6AxPeS1eGbpEZDwxw5fD+ZTDujbZENm5QWlCHPzoCvb1IR+qwxbtnd309K+8DU1To8bAHziXC9lNtTXG0cJfAG9jiL81CRUI08kd2nfkI9IwuEnSKoG5UokGK3G+uE3cmKdwHxlSA2entVuAqKHe/lMS8QHtXXmor9P3AFC39eGarFxIcxqv88fg2UPVSHJ9TO8btiGVjjD4CGbU8gwhq5jElWyrhS0/FIRcJZWOaVuSMCt4RZe6MCFiT/7VCuhQjzyqstZJkpC7UJIUsFLZYek1sIo/CvfRx/pbMQP5MXEYd5ag==",
+  "hot": "20261218d",
+  "sha": "fa57c636db86f040ce580e3482e5a2929b724895bf63881457d0c384115cf4b0",
+  "sig": "L+vpeKTSChAab3ximi7BhKL9I1U23ECjvVrDqA9z+WcnSkGVkOxmWZ9ESSQBSjBzosNuDeFxYIube04JuZEwyucO0O02/NGuOIxUSqp1ofNh7Egj8JvXWil7EmNU+Tr/4OvH35gaExnUOV+w3VMyDRKtH/rdhXlP8L8E3a54vZVBRAa84YNplq35/QAT3+ifyx/V6BLSKBuuuR9dtKjGjqT97K9Ceo27ezIMH9jkS/6pkWUV6LGV00LvjtjB417b0fjXtgQyL5S8/KzwPgSfiNEOoLl2b25n79ccsOnXiaJbCONj8M8Ojc2X2/wJjnt8Rw1+ODaiI8XKpKtG99HB/g==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.034_20261218c.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.035_20261218d.html"
   ],
-  "notes": "v6.01.034 修改密码收进用户卡；呼出方式+清理缓存合并一行；版本三项收进「版本与更新」折叠"
+  "notes": "v6.01.035 呼出方式与清理缓存改为胶囊小按钮，贴合用户卡风格"
 }
