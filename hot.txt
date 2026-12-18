@@ -1,13 +1,13 @@
 {
-  "hot": "20261218o",
-  "sha": "656fc1fe30613d9ebc46d70884653e2659c98598a641aee17ccc2ffe158c15d5",
-  "sig": "RHthCOUVREfkXIo5KrgxXSjDze+f/D4CfOtqUAcpyPRyQY7tmhzXJZPyGWMuiCUkMQXenRq8w6j5bDR4mr/7KYElFewvafYW4rSgtFkok0b1XfRYPdQQ+unJ3CdwYFwj2ZgMs+f29pPHwKDdVDD24/vObHy86qPubMiA+z2eoI1hz+Zo7XMNbv0IXnsp65Iy0L0Im6rElVNMFS7VhOjINIFmChlsLgkojeLW/4sPbA0k52dBo3c4MlzUkLPkWQQEtwQqrOjtBhiUGYVqeiK5Z3dnJ2QCqHcKbAmFTOhlMG68s9jgWs7obfx3igUv6eFos6QAn+C2RHzM+J1k0I/FJQ==",
+  "hot": "20261218p",
+  "sha": "a2036ef87c539ad499bd9450b999eb037a49101b3db70c1ba5356fb8da1de6d6",
+  "sig": "NdgM8HJsCeruGOf5ia6rJoqhupp/IpFXaRI5TM9y5t4oWifmrD8salqNNw4hEFKsmRLrkfxKoBlLu0b1BsTT2LuJfR+RDGKm+m9Imi6KdOYBQPIj6mwY1DJLQHdDaxMlctDU+1PL78fBuJ20ac5rzVUlbfc4euw6fnVlg0+mMndTVU5YtfwAMyGYxNFA/onoPZ7jChmud6O82iQS+rnH//lwTDtTEbLOZwfbaFq3O5ysAeszAVQo4WovMU0cNt0gWAuFWgrLHWVFsUwZ/mKqgvEZLNkJcYfxa5HE5fzyo2LE+6PTWaKWfAnC3HyxOEfvJEKyOF8yJuVKgSyI9uSqJQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html"
   ],
-  "notes": "v6.01.046 修周五下午课表：午休到13:20、下午预备13:20-13:30、第五节13:30上课；课表按时间排序，同一时刻只高亮一条"
+  "notes": "v6.01.047 周五15:10放学后进入周末；周六全天休息；周日18:50晚自习预备、19:00起晚自习照常"
 }
