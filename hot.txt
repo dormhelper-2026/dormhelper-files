@@ -1,13 +1,13 @@
 {
-  "hot": "20261218p",
-  "sha": "a2036ef87c539ad499bd9450b999eb037a49101b3db70c1ba5356fb8da1de6d6",
-  "sig": "NdgM8HJsCeruGOf5ia6rJoqhupp/IpFXaRI5TM9y5t4oWifmrD8salqNNw4hEFKsmRLrkfxKoBlLu0b1BsTT2LuJfR+RDGKm+m9Imi6KdOYBQPIj6mwY1DJLQHdDaxMlctDU+1PL78fBuJ20ac5rzVUlbfc4euw6fnVlg0+mMndTVU5YtfwAMyGYxNFA/onoPZ7jChmud6O82iQS+rnH//lwTDtTEbLOZwfbaFq3O5ysAeszAVQo4WovMU0cNt0gWAuFWgrLHWVFsUwZ/mKqgvEZLNkJcYfxa5HE5fzyo2LE+6PTWaKWfAnC3HyxOEfvJEKyOF8yJuVKgSyI9uSqJQ==",
+  "hot": "20261218q",
+  "sha": "f3f19a6111428f03cc1d09f28a71fa0458c23d65ee372abc4b5dca46718c23eb",
+  "sig": "kETwaukZvvgkIgbMQj9Z8UyQpfZtUh1aUNV/mk7BZffCKThrfS1O1RFxegSizq0FOTBIEXgrflKqL8m+HQgHUDY0kja1C9Y9TVBhVEWEVTAyeoAXKcs7gnXk6fV7OtHsS3SQsz4nl3odcYk4QhMKQ65TfxIdf/sPb84RCSCWbj0oCpjUOi1PszZnK/sdaNoZUtNsXQP6TPx2L6/F7mg4+F8Db9Mf7+Ly+8C/LqD9ikC3/z8pogGJlY+rcvfrNyM9QO0OmxFpVpxdfT/oBqX7GPjmvL+v1o1HZXECa/o55en7OlnmxSIjRekYd3YTzMiBb25VirGVX9bIlI/m6v+a4A==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.047_20261218p.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html"
   ],
-  "notes": "v6.01.047 周五15:10放学后进入周末；周六全天休息；周日18:50晚自习预备、19:00起晚自习照常"
+  "notes": "v6.01.048 小游戏页禁用长按文本选择与复制/分享菜单，长按不再打断操作"
 }
