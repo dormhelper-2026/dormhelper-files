@@ -1,13 +1,13 @@
 {
-  "hot": "20261218n",
-  "sha": "34c1e50475175d474b33092fd6a664866f3fd1d9a9984b6cbfc83c48bac6b24b",
-  "sig": "Hew16iWmmpIgbvcP3MO0e/N0UsUUKosffF4SCXV1SJDZbCk87p5C9C8IzywHtNKigzTg9gwmHqZZzDIMJjtx5sWUlmUekQWR5vyKlQQGaTVREFFBgMb/cB4PvpVZ+22WPLjNdrKjJZzQM42Rd+lEfW+7quNwI950en2XROSjYGCztC5ZI0PPPvyewwsRkHwTWlqICIVW2MZsbYYuC4BU5FIVBzPRhl0TLcxTmYHYaN/pZs7klpmG37XH80yHaRZSmJSVt3l+DLTOF+iKnVacXCkm7ABA1pGXczHtmTFAznBsthPD5qiITW3h+1ZQ/8xx6EX/hW/tZKGDqcELFRpP3g==",
+  "hot": "20261218o",
+  "sha": "656fc1fe30613d9ebc46d70884653e2659c98598a641aee17ccc2ffe158c15d5",
+  "sig": "RHthCOUVREfkXIo5KrgxXSjDze+f/D4CfOtqUAcpyPRyQY7tmhzXJZPyGWMuiCUkMQXenRq8w6j5bDR4mr/7KYElFewvafYW4rSgtFkok0b1XfRYPdQQ+unJ3CdwYFwj2ZgMs+f29pPHwKDdVDD24/vObHy86qPubMiA+z2eoI1hz+Zo7XMNbv0IXnsp65Iy0L0Im6rElVNMFS7VhOjINIFmChlsLgkojeLW/4sPbA0k52dBo3c4MlzUkLPkWQQEtwQqrOjtBhiUGYVqeiK5Z3dnJ2QCqHcKbAmFTOhlMG68s9jgWs7obfx3igUv6eFos6QAn+C2RHzM+J1k0I/FJQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.046_20261218o.html"
   ],
-  "notes": "v6.01.045 卫生细则参考标准图改为内嵌（离线也能看），临时封禁水印记移到身份卡右上角"
+  "notes": "v6.01.046 修周五下午课表：午休到13:20、下午预备13:20-13:30、第五节13:30上课；课表按时间排序，同一时刻只高亮一条"
 }
