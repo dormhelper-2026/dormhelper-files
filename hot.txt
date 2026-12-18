@@ -1,13 +1,13 @@
 {
-  "hot": "20261218m",
-  "sha": "22b0d94c83a6b5ec3842b1f94d38c5065b04209ddfee93788f690e149457f8cd",
-  "sig": "psHylmYb/LMv6YDMDa048mySaLyiPv/lsH9i7MmPz7ZuZqM3x2rxLexDtkW/MKG1JBrLS71yCIiHCmIEK/IfEW3V3x9DUulOaQvj0dZj6zxcr+2k4syZMxR/2144q7QJDS2v1556Faq8hJjDuYxZZXPBzm+vgNGJd6YiXYdQge493aXfJTFj6Hf7ig2McFNO+MPlZSYs8uBeW1k65Vp0cAeMJIOUO2R8jsR7izCJs3//nbLZDklff2GKKqN2WRBV4nhZ0WkSTklNwbIK46KCr6jH6HsO6CzpolCqLf7IAosS7GvV4vkWOTlb3ixmSbT6RBWj5SA9le4Mb+hmzPOiNA==",
+  "hot": "20261218n",
+  "sha": "34c1e50475175d474b33092fd6a664866f3fd1d9a9984b6cbfc83c48bac6b24b",
+  "sig": "Hew16iWmmpIgbvcP3MO0e/N0UsUUKosffF4SCXV1SJDZbCk87p5C9C8IzywHtNKigzTg9gwmHqZZzDIMJjtx5sWUlmUekQWR5vyKlQQGaTVREFFBgMb/cB4PvpVZ+22WPLjNdrKjJZzQM42Rd+lEfW+7quNwI950en2XROSjYGCztC5ZI0PPPvyewwsRkHwTWlqICIVW2MZsbYYuC4BU5FIVBzPRhl0TLcxTmYHYaN/pZs7klpmG37XH80yHaRZSmJSVt3l+DLTOF+iKnVacXCkm7ABA1pGXczHtmTFAznBsthPD5qiITW3h+1ZQ/8xx6EX/hW/tZKGDqcELFRpP3g==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.045_20261218n.html"
   ],
-  "notes": "v6.01.044 封禁标识改为卡片内斜放半透明水印记（点穿不挡操作），个人设置标题旁实时显示封禁剩余时间"
+  "notes": "v6.01.045 卫生细则参考标准图改为内嵌（离线也能看），临时封禁水印记移到身份卡右上角"
 }
