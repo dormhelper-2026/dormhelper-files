@@ -1,13 +1,13 @@
 {
-  "hot": "20261218q",
-  "sha": "f3f19a6111428f03cc1d09f28a71fa0458c23d65ee372abc4b5dca46718c23eb",
-  "sig": "kETwaukZvvgkIgbMQj9Z8UyQpfZtUh1aUNV/mk7BZffCKThrfS1O1RFxegSizq0FOTBIEXgrflKqL8m+HQgHUDY0kja1C9Y9TVBhVEWEVTAyeoAXKcs7gnXk6fV7OtHsS3SQsz4nl3odcYk4QhMKQ65TfxIdf/sPb84RCSCWbj0oCpjUOi1PszZnK/sdaNoZUtNsXQP6TPx2L6/F7mg4+F8Db9Mf7+Ly+8C/LqD9ikC3/z8pogGJlY+rcvfrNyM9QO0OmxFpVpxdfT/oBqX7GPjmvL+v1o1HZXECa/o55en7OlnmxSIjRekYd3YTzMiBb25VirGVX9bIlI/m6v+a4A==",
+  "hot": "20261218r",
+  "sha": "db141f7e218c05af3331ce8a52000a69d3ee319de9fdb3df769a8e3a84fd351b",
+  "sig": "enBxawNZwpCgS0nPn+QtsQx8XiDrp16TZqIWiM9f9ACqqimvmV+v4hPSwkrokmzzL2YC/KvfkOnie2/TLogTxyvq64FjBIiw3x/P7ttCzlGvnG2/5VdstmQjRwKNG0Md8/1f8thTnx+Hg9DgSSnUgXOw6+MWLiEcvNRdQ59J4cez5z1BSZ4INhVjAkBs9N7PD8UInSjqI8BR34jtRHVNvtRvzL6hT8EDJkpUdx1Iv6+LkWMbynyXBeXQrp6znYoJMBoXqeoMoUTspo0lteEotBERjdq4Fwufq1632NIGRJG3PCxczKqMbR110fqCeietz5tA22gSZqThUG1O2D9Yxw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.048_20261218q.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html"
   ],
-  "notes": "v6.01.048 小游戏页禁用长按文本选择与复制/分享菜单，长按不再打断操作"
+  "notes": "v6.01.049 修切页丢局：进游戏后切到别的页面再切回来，棋盘/对局原样接着玩（防重置开启时生效）"
 }
