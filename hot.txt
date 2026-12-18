@@ -1,13 +1,13 @@
 {
-  "hot": "20261218k",
-  "sha": "c17347266a30289d822cd5c3c930b2185ec8c4d703e1676ef10e6a8d20bc3b8b",
-  "sig": "m8uFa2sj0do55OTxC7nxebi0P+8HVcQ8x+/NTEQSboThWWOxAasFM71ypnQ+zXICojE4qSffQ4sA5ytRhW0RFpGMaOMdw1qYf7MwmrF8U2ctDmZkgjiZ+EnfpI8IXt9xnek/RieN0Hoz0aBliCGTq1EeJilJPMMmrth6IEc8Pgcfuw+HiCc3DjBuVL5ldKKz2saXQYdeuB2aw/kPbY5hI2we+r5bGvMmRi4se1yff+8E69kJAwrobaieaZtEl9XAyYp8TUEr68vtWvnju/HUsFVev15H6p312d0I50M2Ot6uxF+1eMfajnY2SYkn3uvXNL/QN0BoCini5rDm95DqlA==",
+  "hot": "20261218l",
+  "sha": "25f3b94ba4fb2f5a44da84eb68f33afa639b5b401e06772d3a52e4362a2bcfed",
+  "sig": "i8vbZv7saCoVeEZtBW3CFshMNKXvZJhHEnR/d4wp2w2yn3A490qpWIz+ZxJvDiDVEjHwPJXUhZJDQJPkliI3sVQOFgb0KNVKeZ99DGnq5UhzVUH/Oba8LU4rHBzpVTH4dE2lq3XdomQfKiOjUYO0qVSmxKh6aPdUuCa4MfcPCDODOyBfMqA+f1BNa1ogAhF4Y8sBroUnSw4bE/zhg5gpNL+yXy4R/rVlVS0O9UntuS1m6qJYjVmzQsMkTJ95dNJVH72b9aCLdwupmtzP6Sq3RAOL1UmxVIWHQQxzBk42QGTWK04aN17X67cjz3XqrnMBDHOMw8KmEc64K1hIYPc9+A==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.042_20261218k.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html"
   ],
-  "notes": "v6.01.042 寝室分工页新增「寝室卫生细则」，弹出量化管理细则全文（六章可滚动查看）"
+  "notes": "v6.01.043 寝室卫生细则底部新增「参考标准」实拍示范（柜子/行李箱桶子），图片走远程按需加载，点击可看大图；App 图标去重瘦身 65KB"
 }
