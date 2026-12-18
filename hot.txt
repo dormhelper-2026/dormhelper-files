@@ -1,13 +1,13 @@
 {
-  "hot": "20261218l",
-  "sha": "25f3b94ba4fb2f5a44da84eb68f33afa639b5b401e06772d3a52e4362a2bcfed",
-  "sig": "i8vbZv7saCoVeEZtBW3CFshMNKXvZJhHEnR/d4wp2w2yn3A490qpWIz+ZxJvDiDVEjHwPJXUhZJDQJPkliI3sVQOFgb0KNVKeZ99DGnq5UhzVUH/Oba8LU4rHBzpVTH4dE2lq3XdomQfKiOjUYO0qVSmxKh6aPdUuCa4MfcPCDODOyBfMqA+f1BNa1ogAhF4Y8sBroUnSw4bE/zhg5gpNL+yXy4R/rVlVS0O9UntuS1m6qJYjVmzQsMkTJ95dNJVH72b9aCLdwupmtzP6Sq3RAOL1UmxVIWHQQxzBk42QGTWK04aN17X67cjz3XqrnMBDHOMw8KmEc64K1hIYPc9+A==",
+  "hot": "20261218m",
+  "sha": "22b0d94c83a6b5ec3842b1f94d38c5065b04209ddfee93788f690e149457f8cd",
+  "sig": "psHylmYb/LMv6YDMDa048mySaLyiPv/lsH9i7MmPz7ZuZqM3x2rxLexDtkW/MKG1JBrLS71yCIiHCmIEK/IfEW3V3x9DUulOaQvj0dZj6zxcr+2k4syZMxR/2144q7QJDS2v1556Faq8hJjDuYxZZXPBzm+vgNGJd6YiXYdQge493aXfJTFj6Hf7ig2McFNO+MPlZSYs8uBeW1k65Vp0cAeMJIOUO2R8jsR7izCJs3//nbLZDklff2GKKqN2WRBV4nhZ0WkSTklNwbIK46KCr6jH6HsO6CzpolCqLf7IAosS7GvV4vkWOTlb3ixmSbT6RBWj5SA9le4Mb+hmzPOiNA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.043_20261218l.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.044_20261218m.html"
   ],
-  "notes": "v6.01.043 寝室卫生细则底部新增「参考标准」实拍示范（柜子/行李箱桶子），图片走远程按需加载，点击可看大图；App 图标去重瘦身 65KB"
+  "notes": "v6.01.044 封禁标识改为卡片内斜放半透明水印记（点穿不挡操作），个人设置标题旁实时显示封禁剩余时间"
 }
