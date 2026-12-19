@@ -1,13 +1,13 @@
 {
-  "hot": "20261218r",
-  "sha": "db141f7e218c05af3331ce8a52000a69d3ee319de9fdb3df769a8e3a84fd351b",
-  "sig": "enBxawNZwpCgS0nPn+QtsQx8XiDrp16TZqIWiM9f9ACqqimvmV+v4hPSwkrokmzzL2YC/KvfkOnie2/TLogTxyvq64FjBIiw3x/P7ttCzlGvnG2/5VdstmQjRwKNG0Md8/1f8thTnx+Hg9DgSSnUgXOw6+MWLiEcvNRdQ59J4cez5z1BSZ4INhVjAkBs9N7PD8UInSjqI8BR34jtRHVNvtRvzL6hT8EDJkpUdx1Iv6+LkWMbynyXBeXQrp6znYoJMBoXqeoMoUTspo0lteEotBERjdq4Fwufq1632NIGRJG3PCxczKqMbR110fqCeietz5tA22gSZqThUG1O2D9Yxw==",
+  "hot": "20261219a",
+  "sha": "b759f2dadc6bee7508873ce2b635d9e46dd2bbb2b1c20691284c1a81948a7310",
+  "sig": "lSARwTuMSZZjL8wmW50mrdINTEKZ0I/4NLpUCsADf0tbJ05+omBF9+me5Eb+RxFITvvgq4Sty7eAfj2J1A4/cFtQ7pTz7y3BcDpXFduZlGmnQ7HxxOBvq0I77nlXVXS7rbDviqdVvE2KUjkYzrWeug0YuBQ//wN8jusa4tXvbaM/Kg+mlrHJ4K0TzUrxewPSJeskBL3pt1F06+GYHOkDdAfj9ZTmgJdrmGYa/UShDGNlJNBw6GbEfnNPvRfSMKBjMNYBznFo1VhduA5VgeXNNVIjdxHz95nOqUpluYq5pnQ/zlvke4KWXLXSXzuco4IjUYcEEuvHuAWboXX55l0ekw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.049_20261218r.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html"
   ],
-  "notes": "v6.01.049 修切页丢局：进游戏后切到别的页面再切回来，棋盘/对局原样接着玩（防重置开启时生效）"
+  "notes": "v6.01.050 星币充值档位改为五档：1元100、6元600、30元3200、68元7400、98元11000"
 }
