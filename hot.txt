@@ -1,13 +1,13 @@
 {
-  "hot": "20261219h",
-  "sha": "b5f02b5b846acd66d8c42f396c7e7ace5bce42503d9bc713ebe000ec0d09de47",
-  "sig": "UP1LNtjYp+adrfggOq7cyZ5yMrkZxtLZbugx8JhNPtLV8Zuf5YsZSVH+U4TG6lvh5VDZYzuj4DKVK+lwpI3yf7wxyKxBL++isKody4eEsnp3rU30XCs9+NV8dcPzO8XxIW6iA9eVAY9BXCUIBa34sbu7sVGrvkxHbw5sbkaw7fyJZDEeqtzN3rxe26lTC/J4EsKmjeFIAo+Qyvx/pa+tCjBnioqWEs9Jcr+VSVOo6CGvfTqGiA1lLe/FmPACz+c/3r6hgcfRo8gevxfp+aoBGGmoWWLbRP7qTSO5nAuY48L3BNsJdh6FrH+K5o7hQC48CZXCZVYxD/b6huPhU+QeEQ==",
+  "hot": "20261219i",
+  "sha": "2aafd81ad0ed7f3571b36aff1a44bd10cb703db52ed7fd4c92c18c7d79a8fc13",
+  "sig": "dyEpzbMy3TtHHC2wOaYgzYJl1yxaMKWG8hf1GD05P+vLla1rhcYb9pc0a74Sm5UeSmXHekIhJ74s8FulXv2AA3KoCZ0jdaDy8I1nr2c13PzQkCBQdWEAftEtD1M/o588SQeXf71mfO6LoPU/NYuJ4cug2mOu4CTOmc5lTUZXlo4hF+mi32gJ6bSxQKutTtS/uohBntwemCKHSRTWZQ6dZqccrgJHab2eV2E09c7Z5bhvc2FGqQ4mPNGocK9JzlxZHdIefrvHuHBbSi1t4cRbwooMT2gTAEEWudQZGklSNduSLuockCjYwe/gXa+t8ZySqh1sCM+AyMCU098EU838bw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html"
   ],
-  "notes": "v6.01.057 地狱模式起步提速到 34ms/格（快过极限 40ms），提速按小数毫秒精确生效：34→33.7→32.4→30.9→29.6→28.3"
+  "notes": "v6.01.058 地狱模式隐藏提速百分比：状态栏只显示🔥地狱，提速静默生效，规则不再列阈值"
 }
