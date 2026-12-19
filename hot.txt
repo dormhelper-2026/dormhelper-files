@@ -1,13 +1,13 @@
 {
-  "hot": "20261219d",
-  "sha": "03c603bce5130f225527662649b7d1b15dd7864c4b97571e1695a8353185f22e",
-  "sig": "cFBYXDwqF2gsSvXizeoGIWTLcMuVm56rZeQDISiEfNhH/MAYnfRLzZVAthq5k8sKHJ+i/8ia2Kl7FDqIDLRglcYT+sA5sSQaLifsAm8RgvpYIpYG9z3n/dB5JGhKil2rU45S7koeKLR6Lp/NKf3ovBkYLnUw4EgR2PcLwneapnzZimKXhOanSif8SK1ECLCP2NDNs50yRk2vgRFvlt5jI3UXT+EhtFk3YAhw2rKaILl1AEppYwq4g3zVVWcV+qNVEk65kmDTdIew5g/bKo5VW9OOLDS82iTiR4ZzQNnlozxWSfJEjO1K+Zs0EOAd32XfkOMtM8CqjTIbDrziyAbV+g==",
+  "hot": "20261219e",
+  "sha": "9ca437c5ed03c5e60f572a23435b1e3783b8c6414807807e6c270fa2dacb430d",
+  "sig": "XvmIma+WE0R4b/eqsa5v5HvK+9BEstJBNkjB+k3QrQdx8PJdgYGO2mRWFrWEe/perPCPhCT9cbBkgMcMPe66EJq0WDNtLO7mq8+x1E7C2PYpzqTvDe6CYHJuFmGeTsiBDWVHv+OUC/WySkegtQduwtv2Pko6QN3rEhC5j4S0If3aCfj3lAdfqhmWg6fLl3oD8getuHxwXF7lQYTyV96zTiY7GqNIOicsjN5Al7WASpgVVfnQKXNADUeNG3CfI3ZPIsz8CsKhbrp+0JlekGlLoYJxrNcHi+mF0+TQpBv8GMgW0Cu3LUReqLV5vC+KWzGxJYql1EKWGO/3bIiNjWUWBg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.053_20261219d.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.054_20261219e.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.053_20261219d.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.053_20261219d.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.053_20261219d.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.054_20261219e.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.054_20261219e.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.054_20261219e.html"
   ],
-  "notes": "v6.01.053 歌词支持直接粘贴：复制网上歌词粘进框里保存即可，纯歌词会按歌长自动分行；仍支持同名 .lrc 导入"
+  "notes": "v6.01.054 内置 15 首歌词（8 首带时间轴精确同步，其余按歌长自动分行），歌单带「词」标，仍可用粘贴/导入覆盖"
 }
