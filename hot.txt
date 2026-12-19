@@ -1,13 +1,13 @@
 {
-  "hot": "20261219f",
-  "sha": "5a35aca84c54b2165c3fad7e22cc896cf402941a59b282f702c6867fcbe93851",
-  "sig": "ccMFlaz6695+lfY1QyyvEyTfszRd8jIe1Wc0qjCoHhPboXyRdaARwMsy++9JDpPpEUazz8x4GUnyNmar3eByr22sdFOyvV5DwngU+r8jIEVMNCEpcktLH6mbJwNwlE2sQfg3smZC/uAbn5j0dpXxrNfkAR/vLuczKHPeu6sh2WbyFzjkl/FegwE4lMxUruSyIrMvNd+jATmKx6yAQTTQKU1UKcLVKqji7c4SlvYKxEjOnll94wGEGiDYN8KmwrBAnrmTkIfurUXWZ+I/boGs3kciaCoYzPorkZ6PLAcV6+MpZPSTWw2arO/0K8H1PuU43L6CJKx4n+Wp2F9hR380pA==",
+  "hot": "20261219g",
+  "sha": "cef4a1e5cb308c6c8d64899020501502e3ad6563357fbfbc330d69d45884287a",
+  "sig": "eFEG3S7YXA2zKiFXAvQJmcTboxHwtKnqBM25q6l7PpdJAjqsZa39T9n1uZjcTwo1DskfjYpN88FoKSkaKC+zrOooOC2suWx06wV8eLpUxAnszvkA5sLE+01aGkFJAdHqu8mzinXEpzw0fuzc34dbvQKbNejd/eCHRQQ/h0p9DCBvvbAZPq6ykBq4BHXbpss2mjGW4LS9fzC/7Ioqloo7wFN/kwGCyymB6MUgoQQb7SwzQNwgkKg7fIJTQvMmSY9YNZAi6jd3DAzxXRWfv4AZ4F9KGBWltvZre8G5jYRmucMQfAQXqjH7cUGwZQdcRhSn47bYaBtCqgACiPTv0pHgVg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.055_20261219f.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.055_20261219f.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.055_20261219f.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.055_20261219f.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html"
   ],
-  "notes": "v6.01.055 贪吃蛇地图扩到 96×64（原 10.24 倍），镜头跟随+右上小地图；摇杆移到画布下方不再挡画面"
+  "notes": "v6.01.056 贪吃蛇新增地狱模式：58ms 起步，100/300/500/800/1000 分分别提速 1%/5%/10%/15%/20%（封顶），暗红地牢配色，高分单独记录"
 }
