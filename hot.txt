@@ -1,13 +1,13 @@
 {
-  "hot": "20261219a",
-  "sha": "b759f2dadc6bee7508873ce2b635d9e46dd2bbb2b1c20691284c1a81948a7310",
-  "sig": "lSARwTuMSZZjL8wmW50mrdINTEKZ0I/4NLpUCsADf0tbJ05+omBF9+me5Eb+RxFITvvgq4Sty7eAfj2J1A4/cFtQ7pTz7y3BcDpXFduZlGmnQ7HxxOBvq0I77nlXVXS7rbDviqdVvE2KUjkYzrWeug0YuBQ//wN8jusa4tXvbaM/Kg+mlrHJ4K0TzUrxewPSJeskBL3pt1F06+GYHOkDdAfj9ZTmgJdrmGYa/UShDGNlJNBw6GbEfnNPvRfSMKBjMNYBznFo1VhduA5VgeXNNVIjdxHz95nOqUpluYq5pnQ/zlvke4KWXLXSXzuco4IjUYcEEuvHuAWboXX55l0ekw==",
+  "hot": "20261219b",
+  "sha": "00d943fd68e1c0be3d3a93e38c7db5a514b06a434f8eb28d8e146eb6fbd2f2b9",
+  "sig": "peji0HFjG49yki5U5iHq5Ge891NRZiBiQL5pa1GX9cRhdqPE+VjU/6LPM5U1wkcQYuY7lJ/hcM9/MOrqIvbPp1c6igWynaod+jdte4iNn12Txf7DnikU0MffeBCQWFx0+ozD/s30iRLJYOiDf5noHDDIiVKH5nGDYUJniq/mSXexVUTaz4RnkqUT4WnTudVFdLuE/L7SF7ERvY21e4tAPgttyMtn8fIv7tliv1JgUbTJv2U67jQpD8F5EYd0LBQSXAUPH4uwdIWF3EBdWN537icn7HLu3ZCxLPHrBmVh+0V9hnCsd33jQczYevaBEH9+GBcBEj+jZf6OhQzzLLUfWA==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.050_20261219a.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html"
   ],
-  "notes": "v6.01.050 星币充值档位改为五档：1元100、6元600、30元3200、68元7400、98元11000"
+  "notes": "v6.01.051 堵住换设备抢号：本机没有该账号时先核对云端，已注册过的账号不能再直接设新密码；管理员面板新增「清空该账号密码」放行入口"
 }
