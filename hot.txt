@@ -1,13 +1,13 @@
 {
-  "hot": "20261219g",
-  "sha": "cef4a1e5cb308c6c8d64899020501502e3ad6563357fbfbc330d69d45884287a",
-  "sig": "eFEG3S7YXA2zKiFXAvQJmcTboxHwtKnqBM25q6l7PpdJAjqsZa39T9n1uZjcTwo1DskfjYpN88FoKSkaKC+zrOooOC2suWx06wV8eLpUxAnszvkA5sLE+01aGkFJAdHqu8mzinXEpzw0fuzc34dbvQKbNejd/eCHRQQ/h0p9DCBvvbAZPq6ykBq4BHXbpss2mjGW4LS9fzC/7Ioqloo7wFN/kwGCyymB6MUgoQQb7SwzQNwgkKg7fIJTQvMmSY9YNZAi6jd3DAzxXRWfv4AZ4F9KGBWltvZre8G5jYRmucMQfAQXqjH7cUGwZQdcRhSn47bYaBtCqgACiPTv0pHgVg==",
+  "hot": "20261219h",
+  "sha": "b5f02b5b846acd66d8c42f396c7e7ace5bce42503d9bc713ebe000ec0d09de47",
+  "sig": "UP1LNtjYp+adrfggOq7cyZ5yMrkZxtLZbugx8JhNPtLV8Zuf5YsZSVH+U4TG6lvh5VDZYzuj4DKVK+lwpI3yf7wxyKxBL++isKody4eEsnp3rU30XCs9+NV8dcPzO8XxIW6iA9eVAY9BXCUIBa34sbu7sVGrvkxHbw5sbkaw7fyJZDEeqtzN3rxe26lTC/J4EsKmjeFIAo+Qyvx/pa+tCjBnioqWEs9Jcr+VSVOo6CGvfTqGiA1lLe/FmPACz+c/3r6hgcfRo8gevxfp+aoBGGmoWWLbRP7qTSO5nAuY48L3BNsJdh6FrH+K5o7hQC48CZXCZVYxD/b6huPhU+QeEQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.056_20261219g.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.057_20261219h.html"
   ],
-  "notes": "v6.01.056 贪吃蛇新增地狱模式：58ms 起步，100/300/500/800/1000 分分别提速 1%/5%/10%/15%/20%（封顶），暗红地牢配色，高分单独记录"
+  "notes": "v6.01.057 地狱模式起步提速到 34ms/格（快过极限 40ms），提速按小数毫秒精确生效：34→33.7→32.4→30.9→29.6→28.3"
 }
