@@ -1,13 +1,13 @@
 {
-  "hot": "20261219j",
-  "sha": "f32b7d3b5537402896fceef1e719d56b295dd6a451d4f30cf87c9dfa712fd075",
-  "sig": "fXkeMZIzUwx+Fejyt8/hURMn87inkWyAB1ZaJU3osfuOUEYPwmmijgr0vOhtZMhs9egUJ4XLId6MRtcSQtPg7v4K4YFBxYM0Nms85vxBtcc+jYoqZLgjPcKeRV8t8avJkc3zSHKAsJNzTkMF/bT8WUf8WzLyKlLzaz0oVcW2vB6deVxXGgGOQcUQAT1Su2nGxFQ9YALyyM47Nm4gUAX/1SkRQoRPytUmyRAeIG+rhgCtedqDDSbD3J6HCrtKFh+sSf+Yd9wmb7F+uhGySUQ4XRdFCWL32DjT3T+cMwcou5V00r1+SCA3RCRynNpOAAiNoQQufAFMYSc4IuiuesMijw==",
+  "hot": "20261219k",
+  "sha": "ba4e04f9f08ede817e7793764fe5db2284a166c79a18c770855734721fffe891",
+  "sig": "XwfLF6ecP6FiynCMBrvXBy8Oiuu0GzJa6eCipwObpUiE/vOBs4BcU/D0z33nOHJZuZsieDJCWvjU1/1rI+3wMyklC2G7BQ1GaSlR7b6YCyU3Udt/FhcukG/2eJPfvR01d5UfPX3lqqdEveH3kKzh4UX9PD4ARoz5nHORmRVj5KTvd5BCBlGZ02d1doFsueptX8fWtnGnMnOu1mgMT3iryDxmWiDuoDZ2+Sq1cFWh02xLulUvGnDIFm82+CGfIZG5SGnkz85pjmHASvrxsTGQTJIZPPNd5lD0gmrOcYuW4/E0H9robQdm0oJwRPTiPMGmKcSY9VweBx8av2ag5pjFCg==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html"
   ],
-  "notes": "v6.01.059 断网提示提速：断网 0.3s 弹窗，恢复 0.1s 消失；四源并行探测，巡检 9s"
+  "notes": "v6.01.060 关闭游客：登录页三个游客入口、管理员游客时长、助手游客时间权限全部下线（代码保留，总开关关闭）"
 }
