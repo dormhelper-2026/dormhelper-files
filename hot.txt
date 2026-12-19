@@ -1,13 +1,13 @@
 {
-  "hot": "20261219i",
-  "sha": "2aafd81ad0ed7f3571b36aff1a44bd10cb703db52ed7fd4c92c18c7d79a8fc13",
-  "sig": "dyEpzbMy3TtHHC2wOaYgzYJl1yxaMKWG8hf1GD05P+vLla1rhcYb9pc0a74Sm5UeSmXHekIhJ74s8FulXv2AA3KoCZ0jdaDy8I1nr2c13PzQkCBQdWEAftEtD1M/o588SQeXf71mfO6LoPU/NYuJ4cug2mOu4CTOmc5lTUZXlo4hF+mi32gJ6bSxQKutTtS/uohBntwemCKHSRTWZQ6dZqccrgJHab2eV2E09c7Z5bhvc2FGqQ4mPNGocK9JzlxZHdIefrvHuHBbSi1t4cRbwooMT2gTAEEWudQZGklSNduSLuockCjYwe/gXa+t8ZySqh1sCM+AyMCU098EU838bw==",
+  "hot": "20261219j",
+  "sha": "f32b7d3b5537402896fceef1e719d56b295dd6a451d4f30cf87c9dfa712fd075",
+  "sig": "fXkeMZIzUwx+Fejyt8/hURMn87inkWyAB1ZaJU3osfuOUEYPwmmijgr0vOhtZMhs9egUJ4XLId6MRtcSQtPg7v4K4YFBxYM0Nms85vxBtcc+jYoqZLgjPcKeRV8t8avJkc3zSHKAsJNzTkMF/bT8WUf8WzLyKlLzaz0oVcW2vB6deVxXGgGOQcUQAT1Su2nGxFQ9YALyyM47Nm4gUAX/1SkRQoRPytUmyRAeIG+rhgCtedqDDSbD3J6HCrtKFh+sSf+Yd9wmb7F+uhGySUQ4XRdFCWL32DjT3T+cMwcou5V00r1+SCA3RCRynNpOAAiNoQQufAFMYSc4IuiuesMijw==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.058_20261219i.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.059_20261219j.html"
   ],
-  "notes": "v6.01.058 地狱模式隐藏提速百分比：状态栏只显示🔥地狱，提速静默生效，规则不再列阈值"
+  "notes": "v6.01.059 断网提示提速：断网 0.3s 弹窗，恢复 0.1s 消失；四源并行探测，巡检 9s"
 }
