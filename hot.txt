@@ -1,13 +1,13 @@
 {
-  "hot": "20261219b",
-  "sha": "00d943fd68e1c0be3d3a93e38c7db5a514b06a434f8eb28d8e146eb6fbd2f2b9",
-  "sig": "peji0HFjG49yki5U5iHq5Ge891NRZiBiQL5pa1GX9cRhdqPE+VjU/6LPM5U1wkcQYuY7lJ/hcM9/MOrqIvbPp1c6igWynaod+jdte4iNn12Txf7DnikU0MffeBCQWFx0+ozD/s30iRLJYOiDf5noHDDIiVKH5nGDYUJniq/mSXexVUTaz4RnkqUT4WnTudVFdLuE/L7SF7ERvY21e4tAPgttyMtn8fIv7tliv1JgUbTJv2U67jQpD8F5EYd0LBQSXAUPH4uwdIWF3EBdWN537icn7HLu3ZCxLPHrBmVh+0V9hnCsd33jQczYevaBEH9+GBcBEj+jZf6OhQzzLLUfWA==",
+  "hot": "20261219c",
+  "sha": "b78ec4ac881d92e01ebf47673bdd0554f44142d9dfff25683a51295fcb2f8b60",
+  "sig": "fisuaVOTVf9F5RH8I6fLxsnYP020CgkAQ5g+OObtRDY2UAeLKD27rr858LXmUMWJHesjc4OfAJ1BsKy4lF2ftcsiLr7arPMj3DjIqkm/492AVAzK1j8sU6mt2Uf1c8PujRTI5AYDhN3OKKYsfsu0oqUyOcAcrMCTd1I6iNp6G5tuMzdQq2PAZ00RMgFz3zzlbPe6cObnar8BFEDWbGLqG4/KLbCnjJ2kTw6heaiHVlKPiOsUUFf7urBfkl8DWwVg2imBwC7jijdMh7BqOlRMHbXynOSXYzfoIp0eQs9VNCYX1+RiXPAwspZTDIlShKbeRYm+k7ihT4Z0qTtb4InPQQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.052_20261219c.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.051_20261219b.html"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.052_20261219c.html",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.052_20261219c.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.052_20261219c.html"
   ],
-  "notes": "v6.01.051 堵住换设备抢号：本机没有该账号时先核对云端，已注册过的账号不能再直接设新密码；管理员面板新增「清空该账号密码」放行入口"
+  "notes": "v6.01.052 音乐页新增歌词：可导入同名 .lrc（多首，GBK/UTF-8 都认），播放时逐行滚动高亮；歌单带「词」标，可一键清除本曲歌词"
 }
