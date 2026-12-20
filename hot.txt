@@ -1,13 +1,13 @@
 {
-  "hot": "20261219w",
-  "sha": "726cfb99f02600c1b671f176c5300302407f33e0f20430a1f2fb02e80451fe1b",
-  "sig": "RYbvP6uMvWmHRWR8fZsQ4q3xSiyvbIwX0T+ZDB8CzZ4AabTex+o7jbqsaKXcFlBRMNO5NFDVjT/8nfelB+Xg+zq7MvkUBUzZSdXl+g5pIJPW4nCgk+sRlpVWfNRsTS7s9Hq9u6M5wKuLtiSjVEQxvOf00SdT+e3I/rFH2dCVYSnKKJFwnaVNrFQ0nGUGc2LRJp3FAdtMcy/NRx8P+j/H3XE4s/XZsqGR/EfHZ0hxeV3zgp1A/mt/FwzqzggAizGWWlJcWGMZCbwaqLKYM3PUWlSYLtuWcrAfRf0glmlHXtfneMWjuqa39kvsk91QEKw23VqmKn7FOcTbz42Feeocxw==",
+  "hot": "20261219x",
+  "sha": "5f10e207f1d9a46c86c64c4c84760e18304a62e6bed9d2202da24cffc48a0316",
+  "sig": "HtKQd0FZ4vyz++TgiZyUsAHEQiuQF+axsd15buHDftOZ9kLGwbGSx/ztBv73MMA8KDAjVSHiJbubEVdwmJfidvWypn/gNM+tCJtqQVRsrr1LHx64Z1fT5dGmRDppxa9g/G47g7eFHixAG8Sx4Tj8v091AGU70o0gNzdII44SURz9o5CwbS4DKfmm0TC00K6t0VF8enplcz3A/lIGYO59meTGpf1mDl1Qm15N9h/Lrn/IpW9FIQKiSt72oB4WOXKdLzE4grQ7vVSr7sl3uxWUaIxz1ePD4mPo1xJGwsSVlivNz5ScAxt+7iizH3x2wA3RUnqdHYFgPvamUJcCuhhDVA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.074_20261219x.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.074_20261219x.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.074_20261219x.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.074_20261219x.html"
   ],
-  "notes": "· 公告页顶部新增「本次更新」卡片，写清这一版改了什么\n· 卡片下面才是寝室公告，再往下是历史公告\n· 每次发新版卡片自动换成本版说明，不用手动改\n· 公告弹窗 / 本次更新弹窗都受「今天不再弹出」控制"
+  "notes": "· 公告页顶部改为「更新记录」，每版都叠加保留，不清旧内容\n· 最新一版高亮在最上面，往下翻能看到以前每版改了什么\n· 更新记录保留最近 30 版，带日期\n· 下面依旧是寝室公告和历史公告"
 }
