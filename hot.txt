@@ -1,13 +1,13 @@
 {
-  "hot": "20261219s",
-  "sha": "196a2aa1b1d1388366beceec759b52f2ef2d5d2f51f37d82d254dafc01e5b2e6",
-  "sig": "IGkt+/au/p3HOnWSW4abGPTllS9N92WkDSVjWc+Bd+U9Q81zTARMor9l5xEJnDPG/GCDyNiqEunBMpvcHgalBrE0V3xal1MfvoZPtXb8wFfVeYmM4/zCXS8MPtEoKRh9Zpr/b21Bh7D8m20k/DHKjVZGI0+mK4gTnaS2/uXR8yPCUixCQdfd4AOotn6M+QHiJ1r8XQoeCBkkvdcebDFiiz+Drv6aqgXKFy5LhX+vaqzzAgCIlLdpvFcQQnZ/vI5re1sBcFZhnVUa/W32ImD1kRzCz9l92xsO/ZIFDOfzZDtYVc0wp1UVRRvta7azJUHNlyGZ+UnGTCeeEqMwonBPiQ==",
+  "hot": "20261219t",
+  "sha": "4b27aa6662ad2efbc91ba4210529ec30d7a99492111a68394d07e9786b16c4c2",
+  "sig": "BUngsuqp6GoNoiBDxOBsGT45z5jOvqBscJxF6zk7JZEjZfhOh9JpKN7sCXJ+a/HEffVOdVWucaqXQHVh0NjRqMBU3Inrv7PfCaUpJLIZZtHoG0RfR76lwhZ4uAPUJ5BDicN27j9lcrAaigjI+7DQmi8n5BwIB1WNI1lDSI+9PfAUbFiQcvrstbxVoX+mJl4lEqxmwh1yRWywVYovTVz3sKgu1SG3cMmmqHN5unMNZcsYswph50JRN15zg4/cNvVZBwFPncXVmiiXBvXvfAqodMjDIn1kCTnS6Mcv+ok5QD3PoXcqnOGIqmZXRMQg3LfshlbRLPHeeI6C2VdcYQee4Q==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html"
   ],
-  "notes": "v6.01.069 公告看板：管理员可改、未读自动弹窗、今天不再弹出"
+  "notes": "v6.01.070 公告历史列表：新公告在顶部、旧公告往下排；弹窗只显示本次"
 }
