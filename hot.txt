@@ -1,13 +1,13 @@
 {
-  "hot": "20261219k",
-  "sha": "ba4e04f9f08ede817e7793764fe5db2284a166c79a18c770855734721fffe891",
-  "sig": "XwfLF6ecP6FiynCMBrvXBy8Oiuu0GzJa6eCipwObpUiE/vOBs4BcU/D0z33nOHJZuZsieDJCWvjU1/1rI+3wMyklC2G7BQ1GaSlR7b6YCyU3Udt/FhcukG/2eJPfvR01d5UfPX3lqqdEveH3kKzh4UX9PD4ARoz5nHORmRVj5KTvd5BCBlGZ02d1doFsueptX8fWtnGnMnOu1mgMT3iryDxmWiDuoDZ2+Sq1cFWh02xLulUvGnDIFm82+CGfIZG5SGnkz85pjmHASvrxsTGQTJIZPPNd5lD0gmrOcYuW4/E0H9robQdm0oJwRPTiPMGmKcSY9VweBx8av2ag5pjFCg==",
+  "hot": "20261219l",
+  "sha": "c6a7214f28f2517a3d20648aaa9d16caad632f929149fd032fc04178adf697ff",
+  "sig": "Fmiw2LeamMfFX854C30fRr7mEA8RZ8Nnp874aCLSccWQN//46YARKkAYSn6vodvW2lu5luFQoO2D+jNlzW6RmhyGRIlhU1nR5LI6auYGs9b8xu0JTcln4rJ0LoaxitZRsRu6QE8H9phluklYwCVMtmixwO+pwY6LJLaxZ0S9xkAvDdR4/Hmg9/qu90/rSUKf9Vgu3UyNsIGaZbKJ6tPHeyzKFjTqNKXlTV+GAFQdvlxMQSwsMHOlH+4J5FCEwHLeY8MzEXs5jmIaAFpEQQaDj+3ww+GgoeIQRvazT37IIH8r6WgeeOFjyMlZ286MryYUZ7mzFaWIJS5sTbPrmHtyZQ==",
   "minBuild": 471,
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
   "urls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.060_20261219k.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html"
   ],
-  "notes": "v6.01.060 关闭游客：登录页三个游客入口、管理员游客时长、助手游客时间权限全部下线（代码保留，总开关关闭）"
+  "notes": "v6.01.061 订餐单自动补传：云端写满时自动清理旧记录并重发；登录后与进饭价页都会补传待交付订单；待交付窗口 3→7 天"
 }
