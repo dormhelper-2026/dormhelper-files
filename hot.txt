@@ -1,13 +1,13 @@
 {
-  "hot": "20261219u",
-  "sha": "80c80cba047b82cc064cc49d8c69fedd91f0f4f610eb05f8a8e011c5e3f602c0",
-  "sig": "DtJymLzvi/hZiv0bfqJub4TeDnvZHTx93/yBl+o9+/gP/R8hH+lcGk7s8CxYh2A3CQLyzKLySvLFBtBYnML9B7bKG+L062e7gI3hkS+WXfvtibobUBiGoMBkKrJjbuIaoijN7rJdbQY1WxTJW1wUAm7StedZ2L2gQ6rjPqKF0u3+nhtkskwAhrb2Er/cR+ICOjtjnczJcjzOgaa0I3UnHMevv2WWKzT+vRoGJtlOb9PuDmCh/kpj4ljFn6+LSKTyGIir3agpOEaZR1BhXP6Sf60tTtKM1TFEMMEg82fuiQL6VdBGtRiP7v14RP0aow2Mk1InfcIp710ajg1ovBmXmA==",
+  "hot": "20261219v",
+  "sha": "4adc68c0803481c5f384abd6efe61fc95946d497d5d8a9ec43493df13efaa64e",
+  "sig": "oxZyXpwHiUvZSXnaCrItLQcSny+JJ7+WPEARxqnFjOMbjxEEjHHplMESAZrq3QMF2hEm7S46yRofCF62YY7vLKCWpBUL3kIJpgv68ouT6E3UR9L+DjGoAMnBsbSGDXSy4ivREFmIkHyo+FWGjFuOmtsT8QfkD1aJ58KMdeWHtG7vSLvnTqI8Sh8suRqSWnm1oDjsYHfdNP2RB40X89bSQhDvjvpPpzuKpF8GoCguN3GsqJRRRRI+a2BD1s3bSQ+L6prRLx60/dh1HE5dKJ0rKv6DYwW2YsLo3/5t4YfyOdBMp5OFP7wxnYgIQEjEiMd6tZhl7reaIBERAYbwunYvMw==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html"
   ],
-  "notes": "v6.01.071 公告历史加体积上限，保证云端条目不被写爆"
+  "notes": "· 公告支持管理员直接修改，改完自动弹窗\n· 历史公告自动往下排，弹窗只显示本次\n· 每次更新后会弹一次本次更新说明\n· 点「今天不再弹出」当天不再打扰"
 }
