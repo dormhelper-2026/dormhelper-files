@@ -1,13 +1,13 @@
 {
-  "hot": "20261219t",
-  "sha": "4b27aa6662ad2efbc91ba4210529ec30d7a99492111a68394d07e9786b16c4c2",
-  "sig": "BUngsuqp6GoNoiBDxOBsGT45z5jOvqBscJxF6zk7JZEjZfhOh9JpKN7sCXJ+a/HEffVOdVWucaqXQHVh0NjRqMBU3Inrv7PfCaUpJLIZZtHoG0RfR76lwhZ4uAPUJ5BDicN27j9lcrAaigjI+7DQmi8n5BwIB1WNI1lDSI+9PfAUbFiQcvrstbxVoX+mJl4lEqxmwh1yRWywVYovTVz3sKgu1SG3cMmmqHN5unMNZcsYswph50JRN15zg4/cNvVZBwFPncXVmiiXBvXvfAqodMjDIn1kCTnS6Mcv+ok5QD3PoXcqnOGIqmZXRMQg3LfshlbRLPHeeI6C2VdcYQee4Q==",
+  "hot": "20261219u",
+  "sha": "80c80cba047b82cc064cc49d8c69fedd91f0f4f610eb05f8a8e011c5e3f602c0",
+  "sig": "DtJymLzvi/hZiv0bfqJub4TeDnvZHTx93/yBl+o9+/gP/R8hH+lcGk7s8CxYh2A3CQLyzKLySvLFBtBYnML9B7bKG+L062e7gI3hkS+WXfvtibobUBiGoMBkKrJjbuIaoijN7rJdbQY1WxTJW1wUAm7StedZ2L2gQ6rjPqKF0u3+nhtkskwAhrb2Er/cR+ICOjtjnczJcjzOgaa0I3UnHMevv2WWKzT+vRoGJtlOb9PuDmCh/kpj4ljFn6+LSKTyGIir3agpOEaZR1BhXP6Sf60tTtKM1TFEMMEg82fuiQL6VdBGtRiP7v14RP0aow2Mk1InfcIp710ajg1ovBmXmA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.070_20261219t.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.071_20261219u.html"
   ],
-  "notes": "v6.01.070 公告历史列表：新公告在顶部、旧公告往下排；弹窗只显示本次"
+  "notes": "v6.01.071 公告历史加体积上限，保证云端条目不被写爆"
 }
