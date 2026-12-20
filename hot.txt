@@ -1,13 +1,13 @@
 {
-  "hot": "20261219q",
-  "sha": "ba0a303c1df21b4ebe506f4618526c68533e8b43c34e4868571de4a3dd313523",
-  "sig": "Tt6O8v8djEHZ2frHOc4FvFZYLplCFSfdBCO5Ue3R1FPPNBcNL8/QL8Ff5FsDoQN/r2hpdVfKb2Ja2iLUO7e4QGMsWx/5PiBYnOc++HEZgBiSCRK2E4NoxBDgReCk0N21DboY20VfhJ67kvpI4Yn7qjsF8m9HSCrG/xZBwkczwM/1OG10CaTOffPZB6uUywDLmV77e8e6tICgYkxIMhfVXfZ1b1NKYf0YzRAKDo8TvBSvbBgd++tivJh3TC7iF7+wpZW1GCq7bz8nID5BGXB6jc8FuYtzP++LSUJwHsEJT5Ka4XmXIEZhmed2HJXZxNXbBhrrYg0bXIpu4+4PrOp3eA==",
+  "hot": "20261219r",
+  "sha": "1df4b7e0214dd8ebf82d3819c175f5a0306a9deb02cf0e2f98d169822c552fed",
+  "sig": "C1jhsBVdhJZXBSquiJwvKRWidnJk6BYgK9eYcPkDaeH9gDSgYLiD5zY9nwB/+NcHmxiWCIQdcoIOfxH5BtRwQEdxN7JOpidGTTpSEDi8g5a5M7Jo1Ci4tgOugOEEmxu2BcQ7EMZJ7ZgGH8hrwePa1ZgjMainX6iaAWNvWz3TZNmT0grVGF+feEn7d6T5whnoIS0aZkS2FKHpBkLiq8PsDTfyzmOEYWqGB4W/cEnqYhNVsdai1fs5LgdnMs94q6Ng4d7Vh5jthuzWuX3kwtENmx60SXg/S/UkCHwkxcm6egxDDZPUmo1QzNN6tQjOwEFD+E7afEL9hxIXoPhbv52DMA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html"
   ],
-  "notes": "v6.01.067 云端快照加三个空间筛选键：第一 / 第二 / 第三空间，各带条数，独立一行展示"
+  "notes": "v6.01.068 侧栏「其他公告」改名「公告」并置顶到首位"
 }
