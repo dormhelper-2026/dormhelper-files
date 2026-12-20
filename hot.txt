@@ -1,13 +1,13 @@
 {
-  "hot": "20261219p",
-  "sha": "007458c14f0a56ecf0b969873584160ab3d5aae5e7eba9462cf41e5c4c758cef",
-  "sig": "BedFkax6D6ADhtUBDS9SlG9a+aQVhppPzdubBX4nw8ZV2mQW1rA/s5Nd3NwiJ/DxZGa/Frek8q7pULl0TzouRSA0uiBKT9ei/+c8ZAONJfHO363G2WO5sBn2OPEjSVDD4ADet4OrN18ZOYOwUNFtHFRL1uGk1jV0NKGxOiGNqEZEgtzDjmad/XJ9NMoOYz6doIjXZXomZaZLuBre5KUwE9nhBbc9SCuGoTXMDLiYoHGiw0ic8pka31aG9Xuh/pdW2XyoCG8/szdEJ/4vp811mls3cGUN36Il9p2j1ZO4Z6CfIibn+br6pWCVKSBXxTJGM8rOJHU7gveqvuVUKwkx4w==",
+  "hot": "20261219q",
+  "sha": "ba0a303c1df21b4ebe506f4618526c68533e8b43c34e4868571de4a3dd313523",
+  "sig": "Tt6O8v8djEHZ2frHOc4FvFZYLplCFSfdBCO5Ue3R1FPPNBcNL8/QL8Ff5FsDoQN/r2hpdVfKb2Ja2iLUO7e4QGMsWx/5PiBYnOc++HEZgBiSCRK2E4NoxBDgReCk0N21DboY20VfhJ67kvpI4Yn7qjsF8m9HSCrG/xZBwkczwM/1OG10CaTOffPZB6uUywDLmV77e8e6tICgYkxIMhfVXfZ1b1NKYf0YzRAKDo8TvBSvbBgd++tivJh3TC7iF7+wpZW1GCq7bz8nID5BGXB6jc8FuYtzP++LSUJwHsEJT5Ka4XmXIEZhmed2HJXZxNXbBhrrYg0bXIpu4+4PrOp3eA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.067_20261219q.html"
   ],
-  "notes": "v6.01.065 云端快照面板显示真实容量 300，并分列主/交易/表单三个空间占用"
+  "notes": "v6.01.067 云端快照加三个空间筛选键：第一 / 第二 / 第三空间，各带条数，独立一行展示"
 }
