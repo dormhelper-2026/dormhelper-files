@@ -1,13 +1,13 @@
 {
-  "hot": "20261219v",
-  "sha": "4adc68c0803481c5f384abd6efe61fc95946d497d5d8a9ec43493df13efaa64e",
-  "sig": "oxZyXpwHiUvZSXnaCrItLQcSny+JJ7+WPEARxqnFjOMbjxEEjHHplMESAZrq3QMF2hEm7S46yRofCF62YY7vLKCWpBUL3kIJpgv68ouT6E3UR9L+DjGoAMnBsbSGDXSy4ivREFmIkHyo+FWGjFuOmtsT8QfkD1aJ58KMdeWHtG7vSLvnTqI8Sh8suRqSWnm1oDjsYHfdNP2RB40X89bSQhDvjvpPpzuKpF8GoCguN3GsqJRRRRI+a2BD1s3bSQ+L6prRLx60/dh1HE5dKJ0rKv6DYwW2YsLo3/5t4YfyOdBMp5OFP7wxnYgIQEjEiMd6tZhl7reaIBERAYbwunYvMw==",
+  "hot": "20261219w",
+  "sha": "726cfb99f02600c1b671f176c5300302407f33e0f20430a1f2fb02e80451fe1b",
+  "sig": "RYbvP6uMvWmHRWR8fZsQ4q3xSiyvbIwX0T+ZDB8CzZ4AabTex+o7jbqsaKXcFlBRMNO5NFDVjT/8nfelB+Xg+zq7MvkUBUzZSdXl+g5pIJPW4nCgk+sRlpVWfNRsTS7s9Hq9u6M5wKuLtiSjVEQxvOf00SdT+e3I/rFH2dCVYSnKKJFwnaVNrFQ0nGUGc2LRJp3FAdtMcy/NRx8P+j/H3XE4s/XZsqGR/EfHZ0hxeV3zgp1A/mt/FwzqzggAizGWWlJcWGMZCbwaqLKYM3PUWlSYLtuWcrAfRf0glmlHXtfneMWjuqa39kvsk91QEKw23VqmKn7FOcTbz42Feeocxw==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.072_20261219v.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.073_20261219w.html"
   ],
-  "notes": "· 公告支持管理员直接修改，改完自动弹窗\n· 历史公告自动往下排，弹窗只显示本次\n· 每次更新后会弹一次本次更新说明\n· 点「今天不再弹出」当天不再打扰"
+  "notes": "· 公告页顶部新增「本次更新」卡片，写清这一版改了什么\n· 卡片下面才是寝室公告，再往下是历史公告\n· 每次发新版卡片自动换成本版说明，不用手动改\n· 公告弹窗 / 本次更新弹窗都受「今天不再弹出」控制"
 }
