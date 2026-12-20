@@ -1,13 +1,13 @@
 {
-  "hot": "20261219m",
-  "sha": "72ae56f94e01f7058ca45fda47203204e18e4b61e94d303c6a3590fd844acea8",
-  "sig": "MGHlhrlyq3YB/gJJwrpxCboGhyo7pr5GPqv9lwg5ZFyFvSVtApWJa9uLtloBQjAN7KkNfNDdCdz5O0Wm9XAvPlzkGbhPqx+s39UNERUUBzB3KHneO8wIiXARTKsqljGewJRxj3jcjBPLR1CWleptFYBfw6Xf4RYAzcoY+FSWiYng97zpxgWaeahjEbo/gDYiEflxda1EBqbiuwjbxtlc+oX6alBfdKcfY/X5PoRbCzfDblDPAi8VLp4R6PkTzvvmQZGdy6toxvpLOyeTAD+B2YWTX7bxkU49+yyZrG/DDlbRKXmhd/xjIXvCJ5XPfMPUP7mHoXTR7yjwDhImk0FTag==",
+  "hot": "20261219n",
+  "sha": "8a4c1ca069a2264e51bb4c85fe55f6f4225f7f804ff44fa5034d274f720b6c6e",
+  "sig": "Gs9gIzPFl9lvJMX8tFTCDPsKr+uO0fssyL0f1UHHFlsqVTgTvmTnyLaM+wvSm/FHKq460IxsEGqw8z1lDce04OxS3W9q++A2S/PCk3HdxZHMVf5hfgY3EME3gxNh9WDc75cYU+yJx0IU1sQCPnVqcLxKYUc1ZKbefVcCpGQCHZ9qVr5+/s4M9BxV7XwWyoAvlRDSzXijN6liBVMvaC4tRSq+jTOxKT4LCj6hzuVDISkCcdMdj6z5oUR1i7B47Xy6YKUZVqb7P3VNH1nbo48Tzy0gjgTMxmoXpZkbmwgA0MHXYVcZ/kKRAnwoKf3KGGqZMKQmUp4x0GykYcajQomNOg==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html"
   ],
-  "notes": "v6.01.062 云端空间自维护：写入前预检，超 80 条自动整理密码账本/设备/快照/旧订单"
+  "notes": "v6.01.063 云端条目不再疯涨：密码账本改每人固定1条覆盖写，账号上报与设备注册加并发锁"
 }
