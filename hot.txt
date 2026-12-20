@@ -1,13 +1,13 @@
 {
-  "hot": "20261219n",
-  "sha": "8a4c1ca069a2264e51bb4c85fe55f6f4225f7f804ff44fa5034d274f720b6c6e",
-  "sig": "Gs9gIzPFl9lvJMX8tFTCDPsKr+uO0fssyL0f1UHHFlsqVTgTvmTnyLaM+wvSm/FHKq460IxsEGqw8z1lDce04OxS3W9q++A2S/PCk3HdxZHMVf5hfgY3EME3gxNh9WDc75cYU+yJx0IU1sQCPnVqcLxKYUc1ZKbefVcCpGQCHZ9qVr5+/s4M9BxV7XwWyoAvlRDSzXijN6liBVMvaC4tRSq+jTOxKT4LCj6hzuVDISkCcdMdj6z5oUR1i7B47Xy6YKUZVqb7P3VNH1nbo48Tzy0gjgTMxmoXpZkbmwgA0MHXYVcZ/kKRAnwoKf3KGGqZMKQmUp4x0GykYcajQomNOg==",
+  "hot": "20261219o",
+  "sha": "44a021bae9341c7bb052f2f3834334fe3e64d1bf63973fc105cba75da311fe3c",
+  "sig": "IapTybUMnyeJ9rRmP9svTGmc/9S0WWJFOH7X5kNUe+AWENk5DkE3D0PP0Os4e+JT6JP/HjTnbO4nrXxav1DT5qq7e5af9aw//s2jXf+ZQuGzlOx4vIZQ20LgICLK1nsVdcCTqSZOriO50RCKLKiGfL10u2LkKofqcaEGY+PBc/L4ocyBAhQ6QBwqkoxvwRqxEmY6ckyopguoqM2R8N7lG+E+lYYzGuNSA2lvb57l1s3KWgAI7mypAOGKb6O64jgI8TE/DreCzHocgF0gx5gsHEHRJPcAxaYNqiee+fTNnTZgKQE8RZ7D05TdJ9pqcsEYWoL8An0q247kRSJpN8oAdQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.063_20261219n.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html"
   ],
-  "notes": "v6.01.063 云端条目不再疯涨：密码账本改每人固定1条覆盖写，账号上报与设备注册加并发锁"
+  "notes": "v6.01.064 云端分三个空间：核心/交易/表单各100条，总容量300；读写自动路由，旧数据回退兼容"
 }
