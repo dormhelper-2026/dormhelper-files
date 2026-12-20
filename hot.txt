@@ -1,13 +1,13 @@
 {
-  "hot": "20261219r",
-  "sha": "1df4b7e0214dd8ebf82d3819c175f5a0306a9deb02cf0e2f98d169822c552fed",
-  "sig": "C1jhsBVdhJZXBSquiJwvKRWidnJk6BYgK9eYcPkDaeH9gDSgYLiD5zY9nwB/+NcHmxiWCIQdcoIOfxH5BtRwQEdxN7JOpidGTTpSEDi8g5a5M7Jo1Ci4tgOugOEEmxu2BcQ7EMZJ7ZgGH8hrwePa1ZgjMainX6iaAWNvWz3TZNmT0grVGF+feEn7d6T5whnoIS0aZkS2FKHpBkLiq8PsDTfyzmOEYWqGB4W/cEnqYhNVsdai1fs5LgdnMs94q6Ng4d7Vh5jthuzWuX3kwtENmx60SXg/S/UkCHwkxcm6egxDDZPUmo1QzNN6tQjOwEFD+E7afEL9hxIXoPhbv52DMA==",
+  "hot": "20261219s",
+  "sha": "196a2aa1b1d1388366beceec759b52f2ef2d5d2f51f37d82d254dafc01e5b2e6",
+  "sig": "IGkt+/au/p3HOnWSW4abGPTllS9N92WkDSVjWc+Bd+U9Q81zTARMor9l5xEJnDPG/GCDyNiqEunBMpvcHgalBrE0V3xal1MfvoZPtXb8wFfVeYmM4/zCXS8MPtEoKRh9Zpr/b21Bh7D8m20k/DHKjVZGI0+mK4gTnaS2/uXR8yPCUixCQdfd4AOotn6M+QHiJ1r8XQoeCBkkvdcebDFiiz+Drv6aqgXKFy5LhX+vaqzzAgCIlLdpvFcQQnZ/vI5re1sBcFZhnVUa/W32ImD1kRzCz9l92xsO/ZIFDOfzZDtYVc0wp1UVRRvta7azJUHNlyGZ+UnGTCeeEqMwonBPiQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.068_20261219r.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.069_20261219s.html"
   ],
-  "notes": "v6.01.068 侧栏「其他公告」改名「公告」并置顶到首位"
+  "notes": "v6.01.069 公告看板：管理员可改、未读自动弹窗、今天不再弹出"
 }
