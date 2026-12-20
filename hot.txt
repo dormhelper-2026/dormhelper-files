@@ -1,13 +1,13 @@
 {
-  "hot": "20261219l",
-  "sha": "c6a7214f28f2517a3d20648aaa9d16caad632f929149fd032fc04178adf697ff",
-  "sig": "Fmiw2LeamMfFX854C30fRr7mEA8RZ8Nnp874aCLSccWQN//46YARKkAYSn6vodvW2lu5luFQoO2D+jNlzW6RmhyGRIlhU1nR5LI6auYGs9b8xu0JTcln4rJ0LoaxitZRsRu6QE8H9phluklYwCVMtmixwO+pwY6LJLaxZ0S9xkAvDdR4/Hmg9/qu90/rSUKf9Vgu3UyNsIGaZbKJ6tPHeyzKFjTqNKXlTV+GAFQdvlxMQSwsMHOlH+4J5FCEwHLeY8MzEXs5jmIaAFpEQQaDj+3ww+GgoeIQRvazT37IIH8r6WgeeOFjyMlZ286MryYUZ7mzFaWIJS5sTbPrmHtyZQ==",
+  "hot": "20261219m",
+  "sha": "72ae56f94e01f7058ca45fda47203204e18e4b61e94d303c6a3590fd844acea8",
+  "sig": "MGHlhrlyq3YB/gJJwrpxCboGhyo7pr5GPqv9lwg5ZFyFvSVtApWJa9uLtloBQjAN7KkNfNDdCdz5O0Wm9XAvPlzkGbhPqx+s39UNERUUBzB3KHneO8wIiXARTKsqljGewJRxj3jcjBPLR1CWleptFYBfw6Xf4RYAzcoY+FSWiYng97zpxgWaeahjEbo/gDYiEflxda1EBqbiuwjbxtlc+oX6alBfdKcfY/X5PoRbCzfDblDPAi8VLp4R6PkTzvvmQZGdy6toxvpLOyeTAD+B2YWTX7bxkU49+yyZrG/DDlbRKXmhd/xjIXvCJ5XPfMPUP7mHoXTR7yjwDhImk0FTag==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.061_20261219l.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.062_20261219m.html"
   ],
-  "notes": "v6.01.061 订餐单自动补传：云端写满时自动清理旧记录并重发；登录后与进饭价页都会补传待交付订单；待交付窗口 3→7 天"
+  "notes": "v6.01.062 云端空间自维护：写入前预检，超 80 条自动整理密码账本/设备/快照/旧订单"
 }
