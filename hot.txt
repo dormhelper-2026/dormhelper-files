@@ -1,13 +1,13 @@
 {
-  "hot": "20261219o",
-  "sha": "44a021bae9341c7bb052f2f3834334fe3e64d1bf63973fc105cba75da311fe3c",
-  "sig": "IapTybUMnyeJ9rRmP9svTGmc/9S0WWJFOH7X5kNUe+AWENk5DkE3D0PP0Os4e+JT6JP/HjTnbO4nrXxav1DT5qq7e5af9aw//s2jXf+ZQuGzlOx4vIZQ20LgICLK1nsVdcCTqSZOriO50RCKLKiGfL10u2LkKofqcaEGY+PBc/L4ocyBAhQ6QBwqkoxvwRqxEmY6ckyopguoqM2R8N7lG+E+lYYzGuNSA2lvb57l1s3KWgAI7mypAOGKb6O64jgI8TE/DreCzHocgF0gx5gsHEHRJPcAxaYNqiee+fTNnTZgKQE8RZ7D05TdJ9pqcsEYWoL8An0q247kRSJpN8oAdQ==",
+  "hot": "20261219p",
+  "sha": "007458c14f0a56ecf0b969873584160ab3d5aae5e7eba9462cf41e5c4c758cef",
+  "sig": "BedFkax6D6ADhtUBDS9SlG9a+aQVhppPzdubBX4nw8ZV2mQW1rA/s5Nd3NwiJ/DxZGa/Frek8q7pULl0TzouRSA0uiBKT9ei/+c8ZAONJfHO363G2WO5sBn2OPEjSVDD4ADet4OrN18ZOYOwUNFtHFRL1uGk1jV0NKGxOiGNqEZEgtzDjmad/XJ9NMoOYz6doIjXZXomZaZLuBre5KUwE9nhBbc9SCuGoTXMDLiYoHGiw0ic8pka31aG9Xuh/pdW2XyoCG8/szdEJ/4vp811mls3cGUN36Il9p2j1ZO4Z6CfIibn+br6pWCVKSBXxTJGM8rOJHU7gveqvuVUKwkx4w==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.064_20261219o.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.065_20261219p.html"
   ],
-  "notes": "v6.01.064 云端分三个空间：核心/交易/表单各100条，总容量300；读写自动路由，旧数据回退兼容"
+  "notes": "v6.01.065 云端快照面板显示真实容量 300，并分列主/交易/表单三个空间占用"
 }
