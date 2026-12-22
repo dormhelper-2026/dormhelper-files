@@ -1,13 +1,13 @@
 {
-  "hot": "20261220h",
-  "sha": "5d64e12a8f68ce11f1f754348db00695f88ddf63c474e96f06e99dfb77b131d3",
-  "sig": "FbnVShvRotgKfgWzKXd3NblXy4YzJg0LxfwSdtIQgzYZxULjLSgsY85M0g1C+tg2gCmoBGDJ6ncxqyBkJFQJSyfTcxu3ikrbNInRD45IPzzAAc3SdfKYlgIuVmeD8xFqo1evFaTST6/lWkj4oyf/Ezye0oYI+m96vJhHc0OAZaD/881ZRqN0QS76O6Bvc1klSbXuktYOgO6aJImmCuZzlPYttwSRggbuXNdq2Mkre7fGUF8KaO60PWhm0hUPptXfPcYcg4CRFsyDB+HyQaTy+upnGRudHk+MztWWc7vkBi+EZ/rQssRHZR7zyBIf3JyYhm6sq65IwgPQO1shwepUGw==",
+  "hot": "20261220i",
+  "sha": "eaf1baffe7cfaca3e06c676c2c87374a532ddcbad88b6ffca12f1a103263a439",
+  "sig": "GKKkP5341XsFOacSukJ9h7tU/rQokvypHvAew6D7z055fLLu5hdbYh0Cr8Ss66J4PvODj1+RyvPefSsGkMegQwsBX1cgqGMih8/Lbqptbovhs4RTpKHPkIVEtwCoAfQLTLntIsznDV8jlxKWQVWmacBiM1aKGJBcI26n8Fni4/YoesRHI2P/mBfvVyCFZiBHSMcFUJzhe9jdYD6JDZME7H4UW4YheZHgA4kHv0JFJa8AbsJaatWADG0ztxLoniI62SgLE6EAc0nKYB0eD7+6EOFNAmMIPatH6djNdHz8S/6MYmH8Kac1o0SGUumMeCYQfiRS3Sdd3vCG0Q+iX+WYlA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html"
   ],
-  "notes": "· 贪吃蛇摇杆改成全屏：手指按在屏幕任何一个地方，摇杆就出现在那个手指下面，不用再摸到画布上\n· 标题栏、难度按钮、侧栏这些按钮照常能点，不会误触\n· 拖多远都能转向，松手摇杆消失，下次按哪出哪"
+  "notes": "· 修掉摇杆“一直闪、动不了”：以前手指在画布外一拖，系统当成页面滚动就把触摸取消了\n· 摇杆模式开局后页面不跟着滚，摇杆一按出来就稳住，能在屏幕任意位置用\n· 手指抬手/换位置重新按都能正常接上，不会卡住不响应"
 }
