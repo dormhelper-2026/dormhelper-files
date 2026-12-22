@@ -1,13 +1,13 @@
 {
-  "hot": "20261220b",
-  "sha": "ff70a72abeba0cae22d46792110488f16b12b19b04ad5a9141afd379a4c72358",
-  "sig": "pNHLfWTr/UTMNDNi+D9BYEEbzbxTaCASLHzTu7LBGvJIPccuYANSJL7ZxNghGQao/KROKZMznqKGx2dzqT01uwbsnDmZxCHgyTs/TN5HY+/SkejwWL9d6CN72LHtJCGeBEDFixq9qzyD2CqL/U9LIyhS+/QtyvJCOOYQYY4NnPEyk7oJ66EIVPgKwYaLfknalID3GU8gafIARcqrgPmg49Rt1BEM6eospalx7U8xBIMrC1RKx0ukeTaYBWeI9yKAygORGWsQS60VgmXmShPdPF4Nn2kM6sU8KxTkV+z85hoUj/4mXuI3wGqVQTgiz9rZ+IoJZ8VGYizRe7e/TZgIPg==",
+  "hot": "20261220c",
+  "sha": "0d68140f69d69a5034e89b2a5ebcf657fd530a92f5b30d3fd20a6ee61706dae1",
+  "sig": "bF02xO3ncM09itcaDce1XOCCz/LOeu0TL3jMLCAxzK3A7DAWJYbXmgwwzSGdg5XoRCNIKhfFSx4cAacl8wIkVaVgiY4gzwF0fhqvSV56IkNahOCgOPuyVZXdtRi6CdtazBoNP+xug4AY18iBaHTuQhsXtYudrCqyXZxut6e24/NIA+1yx5TAY37QYaS8X9RqJRKGLmZNgseg3K9nGwX2wEgUq/7oBYtV44qA7OgxyVKJWXa5XfLm8grrx3xJHKzxCLXDE4NrnLikgvNOvuY3qwO4rMYk4gxDTWmyqL/IR77xHX0QHk+uABrloKkpq2reWAhof+PAPVHuf2CjCP2uhQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.078_20261220b.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.078_20261220b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.078_20261220b.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.078_20261220b.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html"
   ],
-  "notes": "· 单机加 AI 蛇：初级 0 条、中级 1 条、高级 2 条、极限 3 条、地狱 4 条\n· AI 蛇会自己找豆吃、越吃越长，撞到它的身体会死，它撞墙也会死，死后 1.8 秒复活\n· 地图按「1 个你 + AI 数量」放大：2 条蛇 12 倍、3 条 15 倍、4 条 18 倍、5 条 20 倍\n· 联机不放 AI，地图只看真人数量；状态栏会显示 AI×数量 和 AI 最高分"
+  "notes": "· 贪吃蛇进「🌐 联机对战」区了，和小伙伴直接从大厅点进去开房\n· 手滑操作修好：手指不用抬起来，一直拖就能连续转向\n· 转向不再动不动失灵：135° 转向也认，只有正对面 180° 回头才被拒\n· 摇杆判定阈值降低，轻轻一拨就拐，斜着推才走斜线"
 }
