@@ -1,13 +1,13 @@
 {
-  "hot": "20261220f",
-  "sha": "8cccb60482d95a74be2122f97ee6041319b2bf8a241218413a61db8991e78166",
-  "sig": "g5Gj1iDbOx1BmUotSmYYu7ztSaloDOzj+sRmsheRM5Wfaz5lk8EgL5ttcSxks4jT7rR1wE1JdgxnhhE824gkgR/FBpimHF2jpHK2r+wQ68MErtfbHThCSMSzV9AZmuBAIGZPvRARCF9nnN11Us6knpYopnPNXrHZOzd8l1VU8nP/GaUlQn0VEtoha3FAC3fBm5uUFCInoZ3yMdbUAj0O4use8+1iv2PSYPd56Y4a+D/Sv8VyZenCUpL423RtdIuhkjn7CE/+stShb4Fd1hq2enQRk59W4HeDjVe93JwAFhrtMWkBYav5YN4o5EOzS3O5a+nZvytQQjD+o0Te5tGZxQ==",
+  "hot": "20261220g",
+  "sha": "d76c755c4a87b8410709811d45cf0e8f9956c78b613f73a188c7f6cf4ed2f8e5",
+  "sig": "i4qP2weDy8pXd+u8oszKNndgutZk0PILX5zE0z4wzdR/g7GhoSu/MRzh2ciHbJ/62/h5K+/ABkCIyWWJog391T+LVaRqz/uNrOhHiM61j+HnzKsgzLzNckvxagYei5X3HnM0vEzXemVv5spY4FJajnC8Bw5mk6kXX0bMfxNNRB3p50qWnJYbCXmUxDWAX1EFePqzCR3z4ycIYfYP7iTsxJoWCcgexYNBsGbO1hKCTlWOCaaoGLm+9twtMkugC1QlhHuaTmmiHnnxu0NoeKsemowgmaJCPT2kuGNH619Gc0BiMns5OqOHSLn+XFvZSOynWyREZ5NdNKNaCbl2ilbYpA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html"
   ],
-  "notes": "· 「检查更新」现在一次查两样：先看安装包，有新版直接弹装包更新；安装包已最新时会再查热更包\n· 查到热更包会弹「🆕 发现热更新」，直接点「⚡ 立即更新」就能下，不用再去设置里点那个小箭头\n· 安装包和热更都是最新时才提示「已是最新版本」"
+  "notes": "· 修掉「已交付的余额点餐单又变回待交付」：以前同学那边一开 App，本地旧记录会把云端已交付的状态覆盖回去\n· 现在补传前先查云端状态，已交付/已退回的订单不会再被顶回待交付\n· 之前被顶回去的那些，更新后再点一次「已交付」就稳定了"
 }
