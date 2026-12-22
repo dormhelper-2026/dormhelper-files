@@ -1,13 +1,13 @@
 {
-  "hot": "20261220c",
-  "sha": "0d68140f69d69a5034e89b2a5ebcf657fd530a92f5b30d3fd20a6ee61706dae1",
-  "sig": "bF02xO3ncM09itcaDce1XOCCz/LOeu0TL3jMLCAxzK3A7DAWJYbXmgwwzSGdg5XoRCNIKhfFSx4cAacl8wIkVaVgiY4gzwF0fhqvSV56IkNahOCgOPuyVZXdtRi6CdtazBoNP+xug4AY18iBaHTuQhsXtYudrCqyXZxut6e24/NIA+1yx5TAY37QYaS8X9RqJRKGLmZNgseg3K9nGwX2wEgUq/7oBYtV44qA7OgxyVKJWXa5XfLm8grrx3xJHKzxCLXDE4NrnLikgvNOvuY3qwO4rMYk4gxDTWmyqL/IR77xHX0QHk+uABrloKkpq2reWAhof+PAPVHuf2CjCP2uhQ==",
+  "hot": "20261220d",
+  "sha": "3098db65efd50a0b69e8bf3da3983a3de87feb2539563d022796c5c91afeb4de",
+  "sig": "CKkA3cJcwcAqRB4SecVysnanNp1FbbAlQ3EgKb+DbZ5MSnSzNnqm4ak1Anp3rKBLueIH3N1xFmZ0sCA+uPX0nhmJ55+D0A8878n27+33U5ula32WkQSs15BaxjVE1mxyZQ+GjQiAQ2Lq3Knes8ACDh1inJFQFZ81Q+9KNI5IYcdLRThbtMm9xO4pyrnLS3ha2igp0ckDFg1cqjWZqHDmRKRV94KM1ROynvBjXYE8Th7YnrAWHyMios04RH3ORLN5GJ/1O8H8GIbVVWmaTacxw/lKukvG+A4qJzofeOvQZJ6IPN8LfShXnVQRR3VmQjsoKKiU6oHSzZNVrPI2YeNx2A==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.079_20261220c.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html"
   ],
-  "notes": "· 贪吃蛇进「🌐 联机对战」区了，和小伙伴直接从大厅点进去开房\n· 手滑操作修好：手指不用抬起来，一直拖就能连续转向\n· 转向不再动不动失灵：135° 转向也认，只有正对面 180° 回头才被拒\n· 摇杆判定阈值降低，轻轻一拨就拐，斜着推才走斜线"
+  "notes": "· 贪吃蛇只留一张卡，从「🌐 联机对战」区进，单机小游戏里的重复卡片去掉了\n· 单机玩法和联机玩法都在那一个入口里（里面「🌐 联机」按钮开房）"
 }
