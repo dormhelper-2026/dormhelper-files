@@ -1,13 +1,13 @@
 {
-  "hot": "20261220d",
-  "sha": "3098db65efd50a0b69e8bf3da3983a3de87feb2539563d022796c5c91afeb4de",
-  "sig": "CKkA3cJcwcAqRB4SecVysnanNp1FbbAlQ3EgKb+DbZ5MSnSzNnqm4ak1Anp3rKBLueIH3N1xFmZ0sCA+uPX0nhmJ55+D0A8878n27+33U5ula32WkQSs15BaxjVE1mxyZQ+GjQiAQ2Lq3Knes8ACDh1inJFQFZ81Q+9KNI5IYcdLRThbtMm9xO4pyrnLS3ha2igp0ckDFg1cqjWZqHDmRKRV94KM1ROynvBjXYE8Th7YnrAWHyMios04RH3ORLN5GJ/1O8H8GIbVVWmaTacxw/lKukvG+A4qJzofeOvQZJ6IPN8LfShXnVQRR3VmQjsoKKiU6oHSzZNVrPI2YeNx2A==",
+  "hot": "20261220e",
+  "sha": "872e787d8dd3b3f40e96b39151491acd95821f1addc4efc8edb3a31b3f69d2f9",
+  "sig": "Ct8Y6iixi4GTVNsQk+PzfMzsdSM9y4Q70CNMHfNKnpb3eHLhXueaF8mZLym6hp7jGMgrgC/G7msc7ArwMuQvKwzBMIg/wZuS0RZKybYHEMlNvUBlT0XylnEJSh/SLpd5VL72eZ55sNeLwNvDQfY9DN9Vl8H6xuk3EvDD7axmXSdaqWoaVEmy8if8Yps04w/x/hWmDW2NS66tBtMyfzGsHZYehnidgKDaZX2otMRSRQSa3hfQ43X4p4u5OYUGoeQ+gpfMVWYPnkU5VG3T9+Ynk5gw5vknzNFtadhpwwQZbvTJ2VP9reTtEBZppkgkM8qv8+9uk8a/66zqaZA3Wm+f9g==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.080_20261220d.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html"
   ],
-  "notes": "· 贪吃蛇只留一张卡，从「🌐 联机对战」区进，单机小游戏里的重复卡片去掉了\n· 单机玩法和联机玩法都在那一个入口里（里面「🌐 联机」按钮开房）"
+  "notes": "· 贪吃蛇摇杆改成「点哪出哪」：手指按在画面任意位置，摇杆就在那儿冒出来\n· 按住后直接拖，松手摇杆消失，不用再去找画面下面那个固定摇杆\n· 摇杆判定更松，轻轻一拨就拐，斜着推才走斜线"
 }
