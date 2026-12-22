@@ -1,13 +1,13 @@
 {
-  "hot": "20261220g",
-  "sha": "d76c755c4a87b8410709811d45cf0e8f9956c78b613f73a188c7f6cf4ed2f8e5",
-  "sig": "i4qP2weDy8pXd+u8oszKNndgutZk0PILX5zE0z4wzdR/g7GhoSu/MRzh2ciHbJ/62/h5K+/ABkCIyWWJog391T+LVaRqz/uNrOhHiM61j+HnzKsgzLzNckvxagYei5X3HnM0vEzXemVv5spY4FJajnC8Bw5mk6kXX0bMfxNNRB3p50qWnJYbCXmUxDWAX1EFePqzCR3z4ycIYfYP7iTsxJoWCcgexYNBsGbO1hKCTlWOCaaoGLm+9twtMkugC1QlhHuaTmmiHnnxu0NoeKsemowgmaJCPT2kuGNH619Gc0BiMns5OqOHSLn+XFvZSOynWyREZ5NdNKNaCbl2ilbYpA==",
+  "hot": "20261220h",
+  "sha": "5d64e12a8f68ce11f1f754348db00695f88ddf63c474e96f06e99dfb77b131d3",
+  "sig": "FbnVShvRotgKfgWzKXd3NblXy4YzJg0LxfwSdtIQgzYZxULjLSgsY85M0g1C+tg2gCmoBGDJ6ncxqyBkJFQJSyfTcxu3ikrbNInRD45IPzzAAc3SdfKYlgIuVmeD8xFqo1evFaTST6/lWkj4oyf/Ezye0oYI+m96vJhHc0OAZaD/881ZRqN0QS76O6Bvc1klSbXuktYOgO6aJImmCuZzlPYttwSRggbuXNdq2Mkre7fGUF8KaO60PWhm0hUPptXfPcYcg4CRFsyDB+HyQaTy+upnGRudHk+MztWWc7vkBi+EZ/rQssRHZR7zyBIf3JyYhm6sq65IwgPQO1shwepUGw==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.083_20261220g.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.084_20261220h.html"
   ],
-  "notes": "· 修掉「已交付的余额点餐单又变回待交付」：以前同学那边一开 App，本地旧记录会把云端已交付的状态覆盖回去\n· 现在补传前先查云端状态，已交付/已退回的订单不会再被顶回待交付\n· 之前被顶回去的那些，更新后再点一次「已交付」就稳定了"
+  "notes": "· 贪吃蛇摇杆改成全屏：手指按在屏幕任何一个地方，摇杆就出现在那个手指下面，不用再摸到画布上\n· 标题栏、难度按钮、侧栏这些按钮照常能点，不会误触\n· 拖多远都能转向，松手摇杆消失，下次按哪出哪"
 }
