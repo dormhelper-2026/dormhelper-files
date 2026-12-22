@@ -1,13 +1,13 @@
 {
-  "hot": "20261219y",
-  "sha": "d59805aacc12b7339dfb6116894cc99a018910b91bf41eed1fa6af1a01126cb8",
-  "sig": "p+Qj4moNfemzYJk6gvLkMIcnDzJg0dy8ycDObmOmZBKlffLcCnoYmevcmbFu+fftCsWzUy1BzYTLvGaUgS2/8U2K/kzCF7zbW3kbqdfeEuzS3AlHFgTzKGXXoYr6BjJ8oRRtuPGUeHiTfgC48J7cFrZnnWI7lXY2a6+oVmgBbHsdb9eWfZMP6LXDVFr4DduB7V6eqMrlwwws0uC5tLeE5ewGGv77LtMHX/jVf5RF0eyV5u9hg+MQbY2Pu/JoT1OPkFecXmsg0mqisjNDmQsBb1yQX+KpQ3M0QD+9Se1DTvw1WHYnQQS0+f9QRDqvjqWLuACH72QEBX5s3KdXneps/Q==",
+  "hot": "20261219z",
+  "sha": "3407e660aa7e24f07973fdaf2d00991947f7823ee484c6dc2be9a783837a8e4e",
+  "sig": "Gk9X7zk4Le0DaXsxjJ63Mpf/M1nkJd5uAcI2h93pSRAnlh2r1rh2vU7yBMTk8WflheTJr49KgmnTOmWQ0uine3cfB1xAZBZMjODdA3TdxY0ZFBEvNxR0EuxuV4W+jCx9619K9/Xk2mlYVwxdLkV+mLJN90J9SEfGz5Eqsdu1oVvg+LiDjb3LxOm3fx8BRD060KhFwCw6y2iVr/Ew1sGjZWy/IS6X7VZAC0tchjKBQ7KSgGkH9bEawWANAJRKgkqJB/RQVLyi6Squ6q3J5Up9zxD+zw+AH5Lz3uJH4541kobW13PS3dRMk0X2ug9/V3u2iBKpb6hUhgULXgZHvh8tGA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.075_20261219y.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.075_20261219y.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.075_20261219y.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.075_20261219y.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html"
   ],
-  "notes": "· 贪吃蛇支持联机：点「🌐 联机」，同一 WiFi 下建房/加房\n· 联机为双蛇对撞：我绿你紫，撞墙撞到蛇身就输，吃豆加分\n· 豆豆从一次一颗改为同时 6 颗，吃完立刻补\n· 摇杆/手滑现在可以斜着走（45°），不再只能上下左右"
+  "notes": "· 贪吃蛇联机扩到最多 5 人，同一网络下加入，全场速度统一「高级」\n· 撞到自己不再死，只有撞墙、撞别人蛇身才会死\n· 两头正面撞一起时，谁的头离对方尾巴更近谁活下来\n· 出生和复活都有 3 秒无敌，闪烁表示无敌中\n· 联机时有积分排行榜，单机只显示自己的分数\n· 豆豆一次刷一大把，人多刷得更多，不再是可怜的一颗\n· 手滑/摇杆都能斜着走，不用再死磕上下左右"
 }
