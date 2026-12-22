@@ -1,13 +1,13 @@
 {
-  "hot": "20261219z",
-  "sha": "3407e660aa7e24f07973fdaf2d00991947f7823ee484c6dc2be9a783837a8e4e",
-  "sig": "Gk9X7zk4Le0DaXsxjJ63Mpf/M1nkJd5uAcI2h93pSRAnlh2r1rh2vU7yBMTk8WflheTJr49KgmnTOmWQ0uine3cfB1xAZBZMjODdA3TdxY0ZFBEvNxR0EuxuV4W+jCx9619K9/Xk2mlYVwxdLkV+mLJN90J9SEfGz5Eqsdu1oVvg+LiDjb3LxOm3fx8BRD060KhFwCw6y2iVr/Ew1sGjZWy/IS6X7VZAC0tchjKBQ7KSgGkH9bEawWANAJRKgkqJB/RQVLyi6Squ6q3J5Up9zxD+zw+AH5Lz3uJH4541kobW13PS3dRMk0X2ug9/V3u2iBKpb6hUhgULXgZHvh8tGA==",
+  "hot": "20261220a",
+  "sha": "1e975296d9c9a7fdd631f26cfc0a63d58019e7db094e6d674033aaa35e4df241",
+  "sig": "qo6Yq9iVD1zaE1+OGXDrZ/CKF4nS48oxH9gqYEmieixo/heOZUXstA7AME4NgprSibrrP3ERLpvBCZERbLrEX5Tz/kYtqy1xklNPpvxfWnb40agW7Bafur0OAKV+7sCtAPFlLL2oywxhE5tj+ZC0JBKPfWtiiMvp4Ja5yYeal1b8YnzqbiiGDXrvj7Z9EDd1OVxOMBCzB7JdX0s5h5bTyfE1PTyySLXDVUEs58746hzn04h6himtjXD1rWZlmPysWpv0Kum+My9I5fe8Z4j+Zkikyujemhznsb/mxGkh89L5pS2bA/eDjNEk/rDsuQpcjUhxwaQ3bzirCjKkFGRddg==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.077_20261220a.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.076_20261219z.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.077_20261220a.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.077_20261220a.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.077_20261220a.html"
   ],
-  "notes": "· 贪吃蛇联机扩到最多 5 人，同一网络下加入，全场速度统一「高级」\n· 撞到自己不再死，只有撞墙、撞别人蛇身才会死\n· 两头正面撞一起时，谁的头离对方尾巴更近谁活下来\n· 出生和复活都有 3 秒无敌，闪烁表示无敌中\n· 联机时有积分排行榜，单机只显示自己的分数\n· 豆豆一次刷一大把，人多刷得更多，不再是可怜的一颗\n· 手滑/摇杆都能斜着走，不用再死磕上下左右"
+  "notes": "· 贪吃蛇联机地图改成随人数自动缩放：2 人 12 倍、3 人 15 倍、4 人 18 倍、5 人 20 倍（以原来 30×20 为 1 倍）\n· 中途有人进来地图自动放大、有人退出自动缩小，蛇和豆豆会在新图上重新摆位\n· 单机还是原来那张 96×64 的大图，不受影响"
 }
