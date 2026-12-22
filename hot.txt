@@ -1,13 +1,13 @@
 {
-  "hot": "20261220e",
-  "sha": "872e787d8dd3b3f40e96b39151491acd95821f1addc4efc8edb3a31b3f69d2f9",
-  "sig": "Ct8Y6iixi4GTVNsQk+PzfMzsdSM9y4Q70CNMHfNKnpb3eHLhXueaF8mZLym6hp7jGMgrgC/G7msc7ArwMuQvKwzBMIg/wZuS0RZKybYHEMlNvUBlT0XylnEJSh/SLpd5VL72eZ55sNeLwNvDQfY9DN9Vl8H6xuk3EvDD7axmXSdaqWoaVEmy8if8Yps04w/x/hWmDW2NS66tBtMyfzGsHZYehnidgKDaZX2otMRSRQSa3hfQ43X4p4u5OYUGoeQ+gpfMVWYPnkU5VG3T9+Ynk5gw5vknzNFtadhpwwQZbvTJ2VP9reTtEBZppkgkM8qv8+9uk8a/66zqaZA3Wm+f9g==",
+  "hot": "20261220f",
+  "sha": "8cccb60482d95a74be2122f97ee6041319b2bf8a241218413a61db8991e78166",
+  "sig": "g5Gj1iDbOx1BmUotSmYYu7ztSaloDOzj+sRmsheRM5Wfaz5lk8EgL5ttcSxks4jT7rR1wE1JdgxnhhE824gkgR/FBpimHF2jpHK2r+wQ68MErtfbHThCSMSzV9AZmuBAIGZPvRARCF9nnN11Us6knpYopnPNXrHZOzd8l1VU8nP/GaUlQn0VEtoha3FAC3fBm5uUFCInoZ3yMdbUAj0O4use8+1iv2PSYPd56Y4a+D/Sv8VyZenCUpL423RtdIuhkjn7CE/+stShb4Fd1hq2enQRk59W4HeDjVe93JwAFhrtMWkBYav5YN4o5EOzS3O5a+nZvytQQjD+o0Te5tGZxQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.081_20261220e.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.082_20261220f.html"
   ],
-  "notes": "· 贪吃蛇摇杆改成「点哪出哪」：手指按在画面任意位置，摇杆就在那儿冒出来\n· 按住后直接拖，松手摇杆消失，不用再去找画面下面那个固定摇杆\n· 摇杆判定更松，轻轻一拨就拐，斜着推才走斜线"
+  "notes": "· 「检查更新」现在一次查两样：先看安装包，有新版直接弹装包更新；安装包已最新时会再查热更包\n· 查到热更包会弹「🆕 发现热更新」，直接点「⚡ 立即更新」就能下，不用再去设置里点那个小箭头\n· 安装包和热更都是最新时才提示「已是最新版本」"
 }
