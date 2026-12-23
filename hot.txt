@@ -1,13 +1,13 @@
 {
-  "hot": "20261220i",
-  "sha": "eaf1baffe7cfaca3e06c676c2c87374a532ddcbad88b6ffca12f1a103263a439",
-  "sig": "GKKkP5341XsFOacSukJ9h7tU/rQokvypHvAew6D7z055fLLu5hdbYh0Cr8Ss66J4PvODj1+RyvPefSsGkMegQwsBX1cgqGMih8/Lbqptbovhs4RTpKHPkIVEtwCoAfQLTLntIsznDV8jlxKWQVWmacBiM1aKGJBcI26n8Fni4/YoesRHI2P/mBfvVyCFZiBHSMcFUJzhe9jdYD6JDZME7H4UW4YheZHgA4kHv0JFJa8AbsJaatWADG0ztxLoniI62SgLE6EAc0nKYB0eD7+6EOFNAmMIPatH6djNdHz8S/6MYmH8Kac1o0SGUumMeCYQfiRS3Sdd3vCG0Q+iX+WYlA==",
+  "hot": "20261220j",
+  "sha": "21ba33a74223123dca10741e0b62a6dcfd4b0d708116e770e09f88dc2dfa2b6c",
+  "sig": "CjqyvMkYHDkqHDnRqhL7N7Nx91AU7drTUWIxx/m+ACpeGXaBVnYUkhEAPoKuyvLFlkOA3fav0ZW3BMLijxmKIlQYS+I+FM+ZXQGqHoC0TRbCCYQDBUqwmJKE1Zc8BlOEsi2rlzlpPhPA/21HvY1ZoKFvghHdbZfgSEWBaR9mDaTN5d4ULqd4UhpsBEpqagSFKG9k4oGUg7wgfr9P8Yu42Vj3f+rBk05I3RfpLRW5iZfh7KsNSHhv0Z7W87ixYu2lofu1ekxrhGrn/H32/Ki/sf420mY1+lmsSO1T1oIasTbVCb9urekx586RLKG8lsdJyevJm6tnFW347pOBe5lq3g==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.085_20261220i.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html"
   ],
-  "notes": "· 修掉摇杆“一直闪、动不了”：以前手指在画布外一拖，系统当成页面滚动就把触摸取消了\n· 摇杆模式开局后页面不跟着滚，摇杆一按出来就稳住，能在屏幕任意位置用\n· 手指抬手/换位置重新按都能正常接上，不会卡住不响应"
+  "notes": "· 可以直接原地掉头了：往哪边划就往哪边走，不用先滑一下再回头\n· 撞到自己本来就不判死，所以回头是安全的\n· 贪吃蛇画面改成竖屏铺满，不再是一条扁扁的小方块；格子、镜头、小地图都跟着新窗口走"
 }
