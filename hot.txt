@@ -1,13 +1,13 @@
 {
-  "hot": "20261220o",
-  "sha": "e252a199e37ac6794fe2bda2f55c28db2c181d9b9757cf547ccf75b1d6f7d7e7",
-  "sig": "qQBT6Lg4pndzgHQwi3Dihy49OpKl3zBJ+ce0aC2fYBCwsxtPXD6vcB8s9zGxG40QxwMg+d+bwratjPnRRan7Z0i+tlnQRzOsW7I11En6D+PveS43Nh8RedFZyPfLc6sunUfU1lHGaPeNCpBpoQ/IViVmxkwad8YGQDrA2PZZw4RXMCrsZizONwVRFGH1S0mVTp7ppGTUcBvMXbVqJjJSn3fXWxS5I3JC4PWAwPj9Q2vnRWLD4YhCIDYwGnXGJQl+q1ts53TMJXV2xZRfJinLfj7qBCtaZJ4WHVaicf5Kdc5dCb8Xlso4i5QnIfdAFkZqme7haEXpWYk82bv9BX98ag==",
+  "hot": "20261220p",
+  "sha": "366ff51105633bc501efa133b91ca229c618b4b410a7a6672a1454a09655ee83",
+  "sig": "kT6xq+XnG9JuUJq6oEJu1bOuIxra3PErB2efocSnYiG3H3UDDVlz9wAn0u1l+YbhrHiHwhtGdKDhK4jPaD9DbCJ5IX98mn0g3sC1MWGf920e4rfq9oxQgR0oMzV6bq2j8td6ky0/7ii3JsTocAYEBvKN5PH47bSuj6vzsqkZ5S/KqH/QT7QvJdINnr/oO90G7YIMZy15hRkXSp9WgN04kbSLWzvSHBv/VZGSHQvV5xf+asjUgf0wVXsZu6o7ShotsMF85NzxH/z+sJSyWYH9yMksmukkiyA+VKRqodP0oz0a/hxE2CPwa9A3qLFCLSlbsQB401utLZNQgY5MTjM/Fg==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.091_20261220o.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.091_20261220o.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.091_20261220o.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.091_20261220o.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html"
   ],
-  "notes": "· 贪吃蛇不再只能上下左右：摇杆/滑动给的是角度，蛇按这个角度走，20°、63°、160° 任意角度都能走\n· 走格子但画得顺：每拍按进度补间，看着是连续滑动，不再一格一格跳\n· 联机同步也换成角度（房主统一算步），五人联机同样能斜着走\n· 蛇头朝向改成跟着身体走，不是永远朝右"
+  "notes": "· 复活：单机每条命可复活 3 次，每次长度减半（最少 2 节）+1.5 秒无敌；联机无限复活、同样减半、3 秒无敌\n· AI 也最多复活 3 次，复活同样减半，用完就彻底没了\n· 每个难度都能手选人机 0~4 条，地图按 1+人机数 自动放大\n· 新增老版模式：只能上下左右、只能单机、老地图 30×20 一屏、没有别的蛇\n· 新版才有任意角度和联机；老版点联机会提示切新版"
 }
