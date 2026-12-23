@@ -1,13 +1,13 @@
 {
-  "hot": "20261220l",
-  "sha": "e14370973f30de5001636cf41eec458862efd65320f1e48c154090d88a550c8d",
-  "sig": "TFDfBL5SQMNfRn/BVgclXbqMFqt9BiRe/Grc++tX+XWvTDtOi/JVnKIr3AEYGoLLmhY2d1K7HrYkshWKA/nYBaWtKhtgCcqRimXWkI4xxA1yCoJvtA4cqjlJALtbZPhfHKmpiYoavSJB4bdJ0Vo1T6snyk0k2egIVS9PZHLlkkuL/zyPD+prM6CvfHXmpBQSN93vIHTzZWa+Yesee/f2QQKuzZJzPy17vuj8Z6+nPAqVUCjiUZzqeTo7yduiqDhsN2189ItOdwHqLsvP5Jsjn0hgLvwV3znKK5ZoCQl/5/KBPEdHl/cl6ZzZuuqi/2h5YIx1aRaDCwiNqKFVcH0HJw==",
+  "hot": "20261220m",
+  "sha": "28d7f24c1b23ccb02ae35a32cbc2506cc5d2800370236edbfca911be37b9feb9",
+  "sig": "J86VMrSLxz2EXjE582pIwD1GDxlIAj66GwLm0rzT2fHab5DAJglHYx1evsHZAGQjQry3lFegwvWC+lg9/WNPk58lixq/y7RptTmhRZpXpx1oikEQjBQ+xHBHbR/j6+Qqx1T4pYzKMpJd39FvsTSAu7fZzFCiwfP/mfHNir0hyHn4xvRZRVOEcYak7zxyI2aeRVdS/LwvIABOy1EwycKAHb6b+aeFsdlFyGurs7haJiuxLcRdbZ0V7U7ErbojIUbThgrF7wecwUdWMas253bFhV6bIOZGpRMJR/jdeJrq+Z0FEV3tR1iLCwLAOiVMatQTX17wOSFTuK5qyGtB5tlhHw==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.088_20261220l.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.088_20261220l.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.088_20261220l.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.088_20261220l.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html"
   ],
-  "notes": "· 个人设置新增「🔐 账号安全」：改登录密码搬到里面，页面更清爽\n· 新增「免密进入」开关：开启后下次打开 App 直接进，不再输密码\n· 开关本身要输一次自己的密码才能生效，关掉之后下次进入恢复输密码\n· 管理员账号没有这项（管理员密码在这里改不了，也不给免密）"
+  "notes": "· 名字旁那个 🔐 改密码小按钮去掉了，改密码统一走「账号安全」\n· 「账号安全」那一行不再挤成两行，右侧状态单行显示：免密已开启 / 改密码 · 免密"
 }
