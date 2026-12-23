@@ -1,13 +1,13 @@
 {
-  "hot": "20261220j",
-  "sha": "21ba33a74223123dca10741e0b62a6dcfd4b0d708116e770e09f88dc2dfa2b6c",
-  "sig": "CjqyvMkYHDkqHDnRqhL7N7Nx91AU7drTUWIxx/m+ACpeGXaBVnYUkhEAPoKuyvLFlkOA3fav0ZW3BMLijxmKIlQYS+I+FM+ZXQGqHoC0TRbCCYQDBUqwmJKE1Zc8BlOEsi2rlzlpPhPA/21HvY1ZoKFvghHdbZfgSEWBaR9mDaTN5d4ULqd4UhpsBEpqagSFKG9k4oGUg7wgfr9P8Yu42Vj3f+rBk05I3RfpLRW5iZfh7KsNSHhv0Z7W87ixYu2lofu1ekxrhGrn/H32/Ki/sf420mY1+lmsSO1T1oIasTbVCb9urekx586RLKG8lsdJyevJm6tnFW347pOBe5lq3g==",
+  "hot": "20261220k",
+  "sha": "6708d101a1784963a9550d8907889c18aa4eeefde8e34a8ab3e33b2f21b3965c",
+  "sig": "j2Y70wVg9jBTlrSFBj9zt5PgSvBo7KwGbFO17CmfhcixzEHpvLhpOGF/96zCb3BDiW5C87Emje8SUuHScnaYpn8sGDWgmKhmW54b8V8fJ1WEKxL9CMhSWgDGIrh20rpmEPR0aob2PmITYp5kVkCBOmdZkinNUeKOf3fy4S+IY9qS+xw7wNa86RsFyKU5uQnp0lLfqZ9upx+6R9LP8y1I/zuwsXfAvGM92sM+hhJOjfnjMlEpJDFMSY2UeiV18mSrZUYV6J2IEOTYbcPdyTFPIg/LzSHnKP8pmgnO9lgOf2csNFI4gbxCsfmtGjmlVopJ/nkvjytuJ+yRdW6RcZ+g+w==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.087_20261220k.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.086_20261220j.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.087_20261220k.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.087_20261220k.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.087_20261220k.html"
   ],
-  "notes": "· 可以直接原地掉头了：往哪边划就往哪边走，不用先滑一下再回头\n· 撞到自己本来就不判死，所以回头是安全的\n· 贪吃蛇画面改成竖屏铺满，不再是一条扁扁的小方块；格子、镜头、小地图都跟着新窗口走"
+  "notes": "· 蛇不再是几个方块拼一起：整条连成圆润的一根，拐弯圆滑、带高光，蛇头有眼睛\n· AI 削弱：中级/高级比人慢半拍，还会犯傻瞎走，能撞到你身上死\n· 你把它围死、或用身体卡死它都算击杀：+30 分，并沿它身体掉 2~3 颗豆"
 }
