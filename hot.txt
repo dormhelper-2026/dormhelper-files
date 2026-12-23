@@ -1,13 +1,13 @@
 {
-  "hot": "20261220m",
-  "sha": "28d7f24c1b23ccb02ae35a32cbc2506cc5d2800370236edbfca911be37b9feb9",
-  "sig": "J86VMrSLxz2EXjE582pIwD1GDxlIAj66GwLm0rzT2fHab5DAJglHYx1evsHZAGQjQry3lFegwvWC+lg9/WNPk58lixq/y7RptTmhRZpXpx1oikEQjBQ+xHBHbR/j6+Qqx1T4pYzKMpJd39FvsTSAu7fZzFCiwfP/mfHNir0hyHn4xvRZRVOEcYak7zxyI2aeRVdS/LwvIABOy1EwycKAHb6b+aeFsdlFyGurs7haJiuxLcRdbZ0V7U7ErbojIUbThgrF7wecwUdWMas253bFhV6bIOZGpRMJR/jdeJrq+Z0FEV3tR1iLCwLAOiVMatQTX17wOSFTuK5qyGtB5tlhHw==",
+  "hot": "20261220n",
+  "sha": "69f3dea61118108aa2daeb8eda4a53011b53834b297592fbce2ec686e2efdee0",
+  "sig": "L6HCx24aGONt7dLN2WQ8z19/hwUeOMdYjtGUGsSbA1Ah+mxKNoDk3UV4RFOnRlF75/xdx5PWM+68dvpJa8BwaX2DesDqzd9Tp091n3YbaH8P7FhSLLsZ9eHL1OmHcI/qCghVBNLYUcgjkASxXcOI/3jiMkIUTfWIN9J46fQDQ3kWqxrZJLIGhh7Vaz6LIaLV4qSUEFFCyrASUDKJo+in9qDGgKvY8cAFh//phlq9ZvfAeJZ2oI29TimCwhmkD5pjedsykbyfCPZjUN5I4hDE3HWQqYiWUYbXmS1MorXwPfqbn8gg2aX3NRHooLG0JChwd7imlZTBBGlFlPxBYbMvMg==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.090_20261220n.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.089_20261220m.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.090_20261220n.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.090_20261220n.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.090_20261220n.html"
   ],
-  "notes": "· 名字旁那个 🔐 改密码小按钮去掉了，改密码统一走「账号安全」\n· 「账号安全」那一行不再挤成两行，右侧状态单行显示：免密已开启 / 改密码 · 免密"
+  "notes": "· 加载页会把版本检测结果写清楚：当前版本 + 已是最新 / 发现新安装包 / 发现热更\n· 免密开启时也会照常检测，只是跳过登录页，看起来像“直接进去了”\n· 发现热更时加载页会显示“发现热更 vXXXX（当前 v…）”，不再一眼看不出在干嘛"
 }
