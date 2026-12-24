@@ -1,13 +1,13 @@
 {
-  "hot": "20261220s",
-  "sha": "fb1d26050e2f125571783fc4326292768c87671c180e9200e2900c3baf1cefec",
-  "sig": "R8e3+pETtFUFKNVJtwl+oCKEVR6n6acw3jXp3c2jZpmvTyDEo3dG0sSxgAc45n9oZ5SWAOTBAtQwx43QiCSZkg3Y9LuFrFzflCiJupshU7hZsP4QtMzZRpNlHgUigUwx/LvK6VmWw3etwl8JbFIP9c6BYGJUWuVycfPS46JWfQDuOdnkIeXZptUOSFcI9h2zdphgNuIcnwOMiwBUQjYbiO1rYYAREZSe/M9UbSxrTMIsJGgibsdjsw5dUEgQfd5ZZkARnT/y/rF4uur9UoIEMIGTbD9om/wfoiII5HeQPzJODp00fmepapIUUwPJ/Sfk45JKPDJIpLtXKSeis7xyWQ==",
+  "hot": "20261220t",
+  "sha": "189add3fd69fd2d448aa771ca9c6df04f23d09ed17d3f51a7e680b36ec14e689",
+  "sig": "G7EhHBxezSDC906qURKjiQWMtEtuYYIvY3iQvuVrFZIwbWy+zXA8HlSRNs4Mn1Tl1lKcNE4ux1JyCWGox+k5a98PkumlQ8Sl437jfTgmY1yaTuOxT38KdLbkJJNYtoXak1vdgqsRZHi679p8aufadiGKXsl9Rdvw9iIgvD+7Bi1IfUyTqryHbZglvE4bTiPEOe3FpgQM80wLjYOWwaMsispYwu+zQH5vIblqmBRrx341B6wTyb7xw/YB9CQ3dTIO5vddlxZePggqcTSTzNWOEWls5h9a107fKiU6pts9tc2hfvq+3K7kGB+ENA2f4jwCRq/0lSk0adhCTO7tGGt96A==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html"
   ],
-  "notes": "· 吃豆改成接触判定：蛇头碰到豆就算吃掉，不用再反复对格子\n· 新增防御盾：开局 30 秒后地图刷一个，全图同时最多一个；只有被吃掉后，过 30 秒才会再刷\n· 吃到盾先存着（头顶一圈光），撞到别的蛇自动触发：2 秒无敌 + 被弹回\n· 触发后的 2 秒内撞到地图边缘也是回弹，不会死；2 秒一到盾消失\n· 联机同步防御盾位置与持有/生效状态"
+  "notes": "· 贪吃蛇显示区域改小：格子上限 20px→14px，画布高度从约 472 缩到约 364\n· 一屏能看到的格子从 17×23 变成 24×26，观察地图更轻松\n· 老版模式整图一屏、不再画小地图，画面更干净"
 }
