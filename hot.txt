@@ -1,5 +1,6 @@
 {
   "hot": "20261220u",
+  "ver": "6.01.097",
   "sha": "5ba53bbe5bc621eff87722c35bf312711a7dacee345d280c5a7ff7f8fa908cf6",
   "sig": "NQTWThiulZ12AwoFFhH2AKSCjesrGiTL5BoIpOvCnSix+hOlH56oxbSNkBvSXlMKyd+kI2iYlSjecLBarv4Rp66YDuqGqmT5sJUGRJq4bQO8nhYwhDaKBszrP/x9GU9qAUqevEcjq8xrodsOH+ysKTlm1aqd68kIbxeFkbVETlz0LGy9gyL107ycYPBJ5BOxQGM/n5L+mp2uJUA2LlGki/YYJEn7yIFwmZNovryY6wPi/eaggvJ3HO6m+oTAgpCBIQjKPQXldenjOJCyQfKmdFXp23Z4/4QauiWkYY1TL9FZ2jFOjHiVeJ5eWJtCKWviF72hxKISsm1lVL6NvvCeWA==",
   "minBuild": 471,
