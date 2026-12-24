@@ -1,14 +1,14 @@
 {
-  "latest": "6.0.0",
-  "versionName": "6.0.0",
-  "build": 471,
-  "force": true,
+  "latest": "6.02.001",
+  "versionName": "6.02.001",
+  "build": 472,
+  "force": false,
   "mode": "apk",
-  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.0.0b.apk"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk"
   ],
-  "notes": "6.0.0：助手十级体系全面接通。1 级实习助手起逐级考核，升 2 级要等满 3 天、之后每级满 1 天；2~10 级各 8 道题，只考本级及以下权限。发表单/公告要审核、光影推全员要同意、游客时长要同意三项全部真实生效；5~10 级开放申请预审、发奖励、定级、公告直发、云端低星清理与总控台。工作台前四级都有真实可点的功能。"
+  "notes": "6.02.001：贪吃蛇大修。手指碰哪里摇杆就出现在哪里、全屏可用且不再闪；蛇身整条圆润连续移动、任意角度精准走；蛇头碰到豆子就算吃掉；击杀或被击杀都掉对方一半长度的豆、不再加分；新版与联机无限复活（长度减半最少 2 格），老版无复活；地图每 30 秒刷一个防御盾、全图同时只有一个，吃到后撞蛇或撞墙自动触发 2 秒无敌并回弹；显示框改回老版尺寸。另修：新装包不会再被旧热更包降级覆盖。"
 }
