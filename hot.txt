@@ -1,13 +1,13 @@
 {
-  "hot": "20261220p",
-  "sha": "366ff51105633bc501efa133b91ca229c618b4b410a7a6672a1454a09655ee83",
-  "sig": "kT6xq+XnG9JuUJq6oEJu1bOuIxra3PErB2efocSnYiG3H3UDDVlz9wAn0u1l+YbhrHiHwhtGdKDhK4jPaD9DbCJ5IX98mn0g3sC1MWGf920e4rfq9oxQgR0oMzV6bq2j8td6ky0/7ii3JsTocAYEBvKN5PH47bSuj6vzsqkZ5S/KqH/QT7QvJdINnr/oO90G7YIMZy15hRkXSp9WgN04kbSLWzvSHBv/VZGSHQvV5xf+asjUgf0wVXsZu6o7ShotsMF85NzxH/z+sJSyWYH9yMksmukkiyA+VKRqodP0oz0a/hxE2CPwa9A3qLFCLSlbsQB401utLZNQgY5MTjM/Fg==",
+  "hot": "20261220q",
+  "sha": "c9d47c0d78f6862ea06bc175389d66a2eeb446b42331dfb4ab5cda0eea9058ac",
+  "sig": "PDOtaN0elCnUIOTk8Z1eouBN+NW+JwB1JL1CF9iZ0+vVnN3dNMMtmXBMGMVb1EzbbRedy2IZsrh9XOd8I/AXsI01SCk9/hWXSFcJmERZ1lTYw3RunTOqdOJs8c0P4M8gRLt1IQBpDmyO19Lerbd7SXlD7xO5zej5C75dvf8DBnJs1RyII7+2zUKi9X0OlOarJdoUqDlw+pepBZvE+6NWtryHaM+XMRa9/O9Nbq9QEjpN24bPgAWqYwOITFUTu0ksemm5UYY5C3ObcYCYb39jbccn+iQ/FvmGz+ztqfe0AgtXyPcYAhRSPHj5hn7jI6tHYAmgKY3Lo6gJKQW40h7h1A==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.092_20261220p.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html"
   ],
-  "notes": "· 复活：单机每条命可复活 3 次，每次长度减半（最少 2 节）+1.5 秒无敌；联机无限复活、同样减半、3 秒无敌\n· AI 也最多复活 3 次，复活同样减半，用完就彻底没了\n· 每个难度都能手选人机 0~4 条，地图按 1+人机数 自动放大\n· 新增老版模式：只能上下左右、只能单机、老地图 30×20 一屏、没有别的蛇\n· 新版才有任意角度和联机；老版点联机会提示切新版"
+  "notes": "· 贪吃蛇换成连续移动引擎：不再走格子、不再 45° 台阶，摇杆给多少度就走多少度\n· 顺手修掉整屏抖动（相机之前按像素倒退补间，现在直接跟蛇头）\n· AI 蛇改成按真实时间走+逐点插值，跟玩家一样滑着动，不再一跳一格\n· 老版模式仍然是上下左右四向，转向干脆"
 }
