@@ -1,13 +1,13 @@
 {
-  "hot": "20261220t",
-  "sha": "189add3fd69fd2d448aa771ca9c6df04f23d09ed17d3f51a7e680b36ec14e689",
-  "sig": "G7EhHBxezSDC906qURKjiQWMtEtuYYIvY3iQvuVrFZIwbWy+zXA8HlSRNs4Mn1Tl1lKcNE4ux1JyCWGox+k5a98PkumlQ8Sl437jfTgmY1yaTuOxT38KdLbkJJNYtoXak1vdgqsRZHi679p8aufadiGKXsl9Rdvw9iIgvD+7Bi1IfUyTqryHbZglvE4bTiPEOe3FpgQM80wLjYOWwaMsispYwu+zQH5vIblqmBRrx341B6wTyb7xw/YB9CQ3dTIO5vddlxZePggqcTSTzNWOEWls5h9a107fKiU6pts9tc2hfvq+3K7kGB+ENA2f4jwCRq/0lSk0adhCTO7tGGt96A==",
+  "hot": "20261220u",
+  "sha": "5ba53bbe5bc621eff87722c35bf312711a7dacee345d280c5a7ff7f8fa908cf6",
+  "sig": "NQTWThiulZ12AwoFFhH2AKSCjesrGiTL5BoIpOvCnSix+hOlH56oxbSNkBvSXlMKyd+kI2iYlSjecLBarv4Rp66YDuqGqmT5sJUGRJq4bQO8nhYwhDaKBszrP/x9GU9qAUqevEcjq8xrodsOH+ysKTlm1aqd68kIbxeFkbVETlz0LGy9gyL107ycYPBJ5BOxQGM/n5L+mp2uJUA2LlGki/YYJEn7yIFwmZNovryY6wPi/eaggvJ3HO6m+oTAgpCBIQjKPQXldenjOJCyQfKmdFXp23Z4/4QauiWkYY1TL9FZ2jFOjHiVeJ5eWJtCKWviF72hxKISsm1lVL6NvvCeWA==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.096_20261220t.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html"
   ],
-  "notes": "· 贪吃蛇显示区域改小：格子上限 20px→14px，画布高度从约 472 缩到约 364\n· 一屏能看到的格子从 17×23 变成 24×26，观察地图更轻松\n· 老版模式整图一屏、不再画小地图，画面更干净"
+  "notes": "· 贪吃蛇显示框回到老版那种横向扁的尺寸：约 328×260（之前高 364），整块更小、不压屏\n· 视野按 24×19 格一屏，配右上小地图看全图\n· 原来画布最小高度锁 320 的限制去掉了，以后想更小也能调"
 }
