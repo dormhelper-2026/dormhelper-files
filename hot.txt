@@ -1,13 +1,13 @@
 {
-  "hot": "20261220r",
-  "sha": "41c7e82e001d61a5763bb16d224d1406b3891830b0b70a342ddd4d8f275ae171",
-  "sig": "kz45+57ci9+8UKUjTLOmoGTYXuic/P6zfgJeToUyUYV6feCNbNrJifbx7pkn80szGWTNKzpmTcHBeUB3taqpP2fIBCb06Muh47DGvj4PDKEExsTY9NM/PSyrM6XzSuSPHR9trjiRqDDsZk3Wq0GcRZg8/GUm+zTwI/Sq12X7GCe+EyXeJ4dKBGkJCoUmpWNzocoa/l2kLUdLtso4nMKiEOtEh3U0hXTwrtUAiUKPDkSbn3zI9BprRHzM8I0yEBzPXsv5/YuVOhIzeMH/oQam8/VaWiPEhPPsURG2pkbU9anYNdxisl6ZldXYxQ8MbxkJvQpcg8LAXicXqWrBNq6/YQ==",
+  "hot": "20261220s",
+  "sha": "fb1d26050e2f125571783fc4326292768c87671c180e9200e2900c3baf1cefec",
+  "sig": "R8e3+pETtFUFKNVJtwl+oCKEVR6n6acw3jXp3c2jZpmvTyDEo3dG0sSxgAc45n9oZ5SWAOTBAtQwx43QiCSZkg3Y9LuFrFzflCiJupshU7hZsP4QtMzZRpNlHgUigUwx/LvK6VmWw3etwl8JbFIP9c6BYGJUWuVycfPS46JWfQDuOdnkIeXZptUOSFcI9h2zdphgNuIcnwOMiwBUQjYbiO1rYYAREZSe/M9UbSxrTMIsJGgibsdjsw5dUEgQfd5ZZkARnT/y/rF4uur9UoIEMIGTbD9om/wfoiII5HeQPzJODp00fmepapIUUwPJ/Sfk45JKPDJIpLtXKSeis7xyWQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.095_20261220s.html"
   ],
-  "notes": "· 击杀其它蛇不再加分：改成掉落它一半长度（按格算）的豆子，玩家自己被撞死也一样掉\n· 新版/联机：复活次数改成无限，每次复活长度仍是减半（最少 2 格）\n· 老版模式：没有复活机会，撞死直接结算\n· 顺手修正复活长度按「格」计算，之前按身体点数算会偏长"
+  "notes": "· 吃豆改成接触判定：蛇头碰到豆就算吃掉，不用再反复对格子\n· 新增防御盾：开局 30 秒后地图刷一个，全图同时最多一个；只有被吃掉后，过 30 秒才会再刷\n· 吃到盾先存着（头顶一圈光），撞到别的蛇自动触发：2 秒无敌 + 被弹回\n· 触发后的 2 秒内撞到地图边缘也是回弹，不会死；2 秒一到盾消失\n· 联机同步防御盾位置与持有/生效状态"
 }
