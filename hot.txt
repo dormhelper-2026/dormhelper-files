@@ -1,13 +1,13 @@
 {
-  "hot": "20261220q",
-  "sha": "c9d47c0d78f6862ea06bc175389d66a2eeb446b42331dfb4ab5cda0eea9058ac",
-  "sig": "PDOtaN0elCnUIOTk8Z1eouBN+NW+JwB1JL1CF9iZ0+vVnN3dNMMtmXBMGMVb1EzbbRedy2IZsrh9XOd8I/AXsI01SCk9/hWXSFcJmERZ1lTYw3RunTOqdOJs8c0P4M8gRLt1IQBpDmyO19Lerbd7SXlD7xO5zej5C75dvf8DBnJs1RyII7+2zUKi9X0OlOarJdoUqDlw+pepBZvE+6NWtryHaM+XMRa9/O9Nbq9QEjpN24bPgAWqYwOITFUTu0ksemm5UYY5C3ObcYCYb39jbccn+iQ/FvmGz+ztqfe0AgtXyPcYAhRSPHj5hn7jI6tHYAmgKY3Lo6gJKQW40h7h1A==",
+  "hot": "20261220r",
+  "sha": "41c7e82e001d61a5763bb16d224d1406b3891830b0b70a342ddd4d8f275ae171",
+  "sig": "kz45+57ci9+8UKUjTLOmoGTYXuic/P6zfgJeToUyUYV6feCNbNrJifbx7pkn80szGWTNKzpmTcHBeUB3taqpP2fIBCb06Muh47DGvj4PDKEExsTY9NM/PSyrM6XzSuSPHR9trjiRqDDsZk3Wq0GcRZg8/GUm+zTwI/Sq12X7GCe+EyXeJ4dKBGkJCoUmpWNzocoa/l2kLUdLtso4nMKiEOtEh3U0hXTwrtUAiUKPDkSbn3zI9BprRHzM8I0yEBzPXsv5/YuVOhIzeMH/oQam8/VaWiPEhPPsURG2pkbU9anYNdxisl6ZldXYxQ8MbxkJvQpcg8LAXicXqWrBNq6/YQ==",
   "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.093_20261220q.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.094_20261220r.html"
   ],
-  "notes": "· 贪吃蛇换成连续移动引擎：不再走格子、不再 45° 台阶，摇杆给多少度就走多少度\n· 顺手修掉整屏抖动（相机之前按像素倒退补间，现在直接跟蛇头）\n· AI 蛇改成按真实时间走+逐点插值，跟玩家一样滑着动，不再一跳一格\n· 老版模式仍然是上下左右四向，转向干脆"
+  "notes": "· 击杀其它蛇不再加分：改成掉落它一半长度（按格算）的豆子，玩家自己被撞死也一样掉\n· 新版/联机：复活次数改成无限，每次复活长度仍是减半（最少 2 格）\n· 老版模式：没有复活机会，撞死直接结算\n· 顺手修正复活长度按「格」计算，之前按身体点数算会偏长"
 }
