@@ -1,14 +1,14 @@
 {
-  "hot": "20261228a",
+  "hot": "20261228b",
   "ver": "6.02.002",
-  "sha": "d79a69af47d1f3020bc6800314809d8745bce865d4dd5bd7a13cce9187ee21ae",
-  "sig": "gOH3Tqgt/qgnROq6krixLudMxnfA0C5rrAnfK70D6qaxaAfbVHRJuWmQmLci32eWPXwOraKqYDOQdzU9Edy+NcSc021mgji1LT8AGTUsQZcUAjKJkyuuD/ZVIo1+NrhrOAZcELfyHxyrUpQ/8FGgigp/3sf6Pv14kOG0BVyyA2Eqt2n4OoCiqoDOq6jP09LtaHa7aJE0bNODW9ushNTW29Qc52icEMDIrJpeHMWy5NQR0cqqbdi/pfyi08K3LO7Vm619vx3WyIIrjz/0K0H4vkzSlKqmPzX59EjM1NOpc8BEd0XugvTS2h1Jm+bp/2xhcVGgq+c03ZMAYbA4kXEtYA==",
+  "sha": "8c64681df46b2cfcad38f479328fbecee4f066b142f45ae962e6e7e5e647ac8c",
+  "sig": "OCRnT0pnX45UALIROZqY4vNKDUYesfVty3yyX2FjV4bYJY0Pybzk39Vz1KreI9iU8M9xwVL57sNha2i39e5sHQ73jrf52mZJkOaEt5alxRZQ6Uv2tczmiw9bedcJaMjw/tF4B8SOFhXJX2a+8ow4zepSctY2dd5Xuh5MoaHuWke4T/1o29cxvDavR+H9QEcvn0x6821suhwVXBg3ZNkO+EEz1PB06ROdCuGNGCz8RDM80lJ5VeS0pjeKP9WMJ/s+FKi677nMm4KUB+p9ButFeI0TYE6A2yPjIr+MryjJZkcU8+R2bZH7scT2twe7kciQktaIpLGxFBUAvkmuc9YvBw==",
   "minBuild": 472,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228a.html",
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228a.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228a.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228a.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html"
   ],
-  "notes": "· 灵动岛换成新皮肤（雾光玻璃）：半透明紫玻璃岛体、磨砂透背景、底部紫色呼吸线、展开时页面自动压暗\n· 九宫格图标从 emoji 换成线性描边图标，卡片式玻璃格，展开时逐格弹入\n· 事物岛跟随背景形态切换：形态一紫雾玻璃（圆角柔）、形态二黑曜棱面（近黑、直角棱光、裂隙光条），两套配色两套质感\n· 播放器卡片、迷你控制键、唱片、展开信息行一起重做，圆角/描边/内辉光与主题同源\n· 版本号 6.02.002"
+  "notes": "· 灵动岛换新皮肤（雾光玻璃）：半透明紫玻璃岛体、磨砂透背景、底部紫色呼吸线、展开时页面自动压暗\n· 九宫格图标从 emoji 换成线性描边图标，玻璃卡片格，展开时逐格弹入\n· 灵动岛跟随背景形态切换：形态一紫雾柔圆角，形态二黑曜棱面（更暗、直角棱光、裂隙光条），两套质感\n· 播放器卡、迷你控制键、唱片、展开信息行一起重做，与主题同源\n· 版本号 6.02.002"
 }
