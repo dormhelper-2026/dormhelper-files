@@ -1,14 +1,14 @@
 {
-  "hot": "20261228b",
-  "ver": "6.02.002",
-  "sha": "8c64681df46b2cfcad38f479328fbecee4f066b142f45ae962e6e7e5e647ac8c",
-  "sig": "OCRnT0pnX45UALIROZqY4vNKDUYesfVty3yyX2FjV4bYJY0Pybzk39Vz1KreI9iU8M9xwVL57sNha2i39e5sHQ73jrf52mZJkOaEt5alxRZQ6Uv2tczmiw9bedcJaMjw/tF4B8SOFhXJX2a+8ow4zepSctY2dd5Xuh5MoaHuWke4T/1o29cxvDavR+H9QEcvn0x6821suhwVXBg3ZNkO+EEz1PB06ROdCuGNGCz8RDM80lJ5VeS0pjeKP9WMJ/s+FKi677nMm4KUB+p9ButFeI0TYE6A2yPjIr+MryjJZkcU8+R2bZH7scT2twe7kciQktaIpLGxFBUAvkmuc9YvBw==",
-  "minBuild": 472,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
+  "hot": "20261220u",
+  "ver": "6.01.097",
+  "sha": "5ba53bbe5bc621eff87722c35bf312711a7dacee345d280c5a7ff7f8fa908cf6",
+  "sig": "NQTWThiulZ12AwoFFhH2AKSCjesrGiTL5BoIpOvCnSix+hOlH56oxbSNkBvSXlMKyd+kI2iYlSjecLBarv4Rp66YDuqGqmT5sJUGRJq4bQO8nhYwhDaKBszrP/x9GU9qAUqevEcjq8xrodsOH+ysKTlm1aqd68kIbxeFkbVETlz0LGy9gyL107ycYPBJ5BOxQGM/n5L+mp2uJUA2LlGki/YYJEn7yIFwmZNovryY6wPi/eaggvJ3HO6m+oTAgpCBIQjKPQXldenjOJCyQfKmdFXp23Z4/4QauiWkYY1TL9FZ2jFOjHiVeJ5eWJtCKWviF72hxKISsm1lVL6NvvCeWA==",
+  "minBuild": 471,
+  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.002_20261228b.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html"
   ],
-  "notes": "· 灵动岛换新皮肤（雾光玻璃）：半透明紫玻璃岛体、磨砂透背景、底部紫色呼吸线、展开时页面自动压暗\n· 九宫格图标从 emoji 换成线性描边图标，玻璃卡片格，展开时逐格弹入\n· 灵动岛跟随背景形态切换：形态一紫雾柔圆角，形态二黑曜棱面（更暗、直角棱光、裂隙光条），两套质感\n· 播放器卡、迷你控制键、唱片、展开信息行一起重做，与主题同源\n· 版本号 6.02.002"
+  "notes": "· 贪吃蛇显示框回到老版那种横向扁的尺寸：约 328×260（之前高 364），整块更小、不压屏\n· 视野按 24×19 格一屏，配右上小地图看全图\n· 原来画布最小高度锁 320 的限制去掉了，以后想更小也能调"
 }
