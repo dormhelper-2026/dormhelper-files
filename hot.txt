@@ -1,14 +1,14 @@
 {
-  "hot": "20261220u",
-  "ver": "6.01.097",
-  "sha": "5ba53bbe5bc621eff87722c35bf312711a7dacee345d280c5a7ff7f8fa908cf6",
-  "sig": "NQTWThiulZ12AwoFFhH2AKSCjesrGiTL5BoIpOvCnSix+hOlH56oxbSNkBvSXlMKyd+kI2iYlSjecLBarv4Rp66YDuqGqmT5sJUGRJq4bQO8nhYwhDaKBszrP/x9GU9qAUqevEcjq8xrodsOH+ysKTlm1aqd68kIbxeFkbVETlz0LGy9gyL107ycYPBJ5BOxQGM/n5L+mp2uJUA2LlGki/YYJEn7yIFwmZNovryY6wPi/eaggvJ3HO6m+oTAgpCBIQjKPQXldenjOJCyQfKmdFXp23Z4/4QauiWkYY1TL9FZ2jFOjHiVeJ5eWJtCKWviF72hxKISsm1lVL6NvvCeWA==",
-  "minBuild": 471,
-  "url": "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
+  "hot": "20261231a",
+  "ver": "6.02.003",
+  "sha": "e63e559c5c704cddaa54059680e9fb7ce5119bf3678f8a578442a5359e7ad269",
+  "sig": "fhbacp+MCOUUJFz5BdyqXovtjupsJ78SLx4Riv59Y0aHimqPfpU5JZUupKrsAkpU0AjCeoIQG6IWLIQjFXrmq6v75+EqW9pBNz28k8IGANdUaDyXO6uWLD8hE40/TDdSaWGGMin71WFYoq7bLwAagcOLYhFgU2EYNUelF1xtbznO7BTKjAt3GD68CbdSln3IjLlTojJFxVLk1KIBqJQ1/MGIsU+UZ/oSB3frkJGqLWB694tHaFR0JNL41wlYOg81wKYFLkPwWfX0nw+CK30q+XrnIkM0PN7m4s3Ol05xkuOoYfw5q4ylxIe4ycfL0726gBth05NCcUJEgTbUzJueeA==",
+  "minBuild": 472,
+  "url": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.003_20261231a.html",
   "urls": [
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.01.097_20261220u.html"
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.003_20261231a.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.003_20261231a.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.003_20261231a.html"
   ],
-  "notes": "· 贪吃蛇显示框回到老版那种横向扁的尺寸：约 328×260（之前高 364），整块更小、不压屏\n· 视野按 24×19 格一屏，配右上小地图看全图\n· 原来画布最小高度锁 320 的限制去掉了，以后想更小也能调"
+  "notes": "· 【幻世奖池 · 紫渊星云】新池上线：单抽 6 幻世币、五连 30 幻世币（1 幻世币 = 10 星币，幻世币可存仓库、不分解、结束不清零）；奖池 15 项奖项，紫渊币（活动货币，结束消失）与梦之海/八卦阵/星穹卡混池；150 抽必得紫渊星云；重复皮肤按档折算紫渊币（梦之海90天 2、八卦阵90天 3、梦之海永久 4、八卦阵永久 5、紫渊星云重复 50）\n· 紫渊商店 16 档兑换（紫渊星云 1000 限兑一次，星穹/至尊/经济各档月卡周卡天卡），抽到或兑到都能走两条路拿皮肤\n· 新增「奖项一览」：池内一按就看得到全 15 项奖项与用途，界面不写任何概率数字、也不做任何爆率变化提示\n· 紫渊池动画：雷霆自外向内聚拢 + 雷光炸开揭晓，待机是悬空雷球配光环，每抽重播、五连只播一遍\n· 【九档品阶】主题列表按钮顶部加通栏品阶细带（普通→神话九档），紫渊星云与极光雪夜同尺寸，深度齿轮解锁后才出现\n· 主题选择改成弹窗：顶部品阶、已解锁/未解锁两排筛选，点主题即切并关窗\n· 【寒假作息】2027-01-08 12:00 起到 2027-02-23 08:00 走寒假休假作息，含 1 月 21、22 两天全休\n· 【跨年动画】12-31 23:59 起红金倒计时，全程半透让界面透出，高潮后再淡一档，无多余光环"
 }
