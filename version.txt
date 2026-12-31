@@ -1,14 +1,15 @@
 {
-  "latest": "6.02.001",
-  "versionName": "6.02.001",
-  "build": 472,
+  "latest": "6.03.001",
+  "versionName": "6.03.001",
+  "build": 475,
   "force": false,
   "mode": "apk",
-  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.03.001.apk",
   "urls": [
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
-    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.02.001.apk"
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.03.001.apk",
+    "https://ghproxy.net/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.03.001.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/apk/dormhelper_6.03.001.apk"
   ],
-  "notes": "6.02.001：贪吃蛇大修。手指碰哪里摇杆就出现在哪里、全屏可用且不再闪；蛇身整条圆润连续移动、任意角度精准走；蛇头碰到豆子就算吃掉；击杀或被击杀都掉对方一半长度的豆、不再加分；新版与联机无限复活（长度减半最少 2 格），老版无复活；地图每 30 秒刷一个防御盾、全图同时只有一个，吃到后撞蛇或撞墙自动触发 2 秒无敌并回弹；显示框改回老版尺寸。另修：新装包不会再被旧热更包降级覆盖。"
+  "sha256": "3c1b02451d8969f491003d12ef62e89a666c8ef340fc783db0e48edc85c5f4e4",
+  "notes": "6.03.001：紫渊幻世奖池上线（单抽 6 幻世币、五连 30，幻世币可存仓库不分解、活动结束不清零，1 幻世币 = 10 星币）；池内 15 项奖项，紫渊币为本次活动货币（结束消失，活动期间存仓库随时可用），150 抽必得紫渊星云；已解锁皮肤抽到对应天卡/永久按档折算紫渊币（梦之海 90 天 2、八卦阵 90 天 3、梦之海永久 4、八卦阵永久 5、紫渊星云重复 50）；紫渊商店 16 档兑换（紫渊星云 1000 限兑一次，星穹/至尊/经济各档月卡周卡天卡）；新增奖项一览，界面不写概率数字、不做爆率提示；紫渊池动画：雷霆向中间聚拢后雷光炸开揭晓，待机为悬空雷球配光环，每抽重播、五连只播一遍；主题列表加九档品阶通栏细带，主题选择改弹窗（品阶 + 已解锁/未解锁两排筛选）；灵动岛九宫格与侧栏导航图标统一为线性图标并整体提对比（此前图标被填成纯黑等于看不见）；寒假作息 2027-01-08 12:00 至 2027-02-23 08:00 生效，含 1 月 21、22 两天全休；跨年动画 12-31 23:59 起红金倒计时、全程半透。"
 }

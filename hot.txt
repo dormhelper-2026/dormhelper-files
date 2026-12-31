@@ -1,15 +1,15 @@
 {
-  "hot": "20261231b",
-  "ver": "6.02.004",
-  "sha": "b9481c203c0f74825c2b0d86e0ae06a5c88cad4b05628c3d944309a97d7cf751",
-  "sig": "r0Aok39OPeP4FOICzRq0jZJOkUCLb6tZnzx7oNzIBOMyndocKdDrFHekrHeJWOH78Uo2rpWMSISDW7hqvBr5zgcFeIUjA5YY9Q1bR0nyC2dWBfH1XUQHDVsiHguYatPCbLyEubawuAeys3gVGTMkxHBW36lF4HlAeYAFYBwX3zgxfLFJVdEmkTZk79/Qe+E/c7oPAVu4HJzhho+WEiYVP6uq0nRVYwVnqveo4Pprvn1pDD36zRcLns18QTXBbvNSvV+dMN5S+q87PNcMBfmeZypARuzLaRf9UTAGvxPguSW2deck+lNiC38FCPmUeXpa3HbzEbSXmkHsHAVWUKCBEw==",
-  "minBuild": 474,
-  "url": "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@667c4e915df4611bceebbabe077ae661f85a6e75/hot/app_6.02.004_20261231b.html",
+  "hot": "20261231c",
+  "ver": "6.03.001",
+  "sha": "565a02386a4e58de483f6b62495874c2fea96b6b3552cf4162f18e69fc7ecbca",
+  "sig": "lJbTzxPNl4Bfk/cDB+lV6dK6eK/aZjR0/cfj3SiveBhNr6CcljjqFrB60od7LjEpDjfhr78Gr1p7XDb/CKv89zL628SXKapFMsVkww0z50FNMEq+ZyRNM8eLu8hC+92M0/avuB+BBU3eihqMVGm1SZ32p0H9dxsfJ5Ls17wnxoOoIqi6JxJOw/1Y9K6j1j88dJY1tbp0kTJR8H3AC4bK3edYXW2BkBlmRb7VG7U1yY94lV/sxH9BVsFIbcjY2ePlqbk3MXzRB/F4w/025VduR5j0hR8Plu9QrEPka8UEojE7oGpcWkglNTHDBEw+Dm1IyZzEGjZ5nuboZrO3Z6oX3w==",
+  "minBuild": 475,
+  "url": "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@2a8bd449003f2ee4e10fc1dad5590847ecdab84f/hot/app_6.03.001_20261231c.html",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@667c4e915df4611bceebbabe077ae661f85a6e75/hot/app_6.02.004_20261231b.html",
-    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@667c4e915df4611bceebbabe077ae661f85a6e75/hot/app_6.02.004_20261231b.html",
-    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.004_20261231b.html",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.02.004_20261231b.html"
+    "https://fastly.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@2a8bd449003f2ee4e10fc1dad5590847ecdab84f/hot/app_6.03.001_20261231c.html",
+    "https://cdn.jsdelivr.net/gh/dormhelper-2026/dormhelper-files@2a8bd449003f2ee4e10fc1dad5590847ecdab84f/hot/app_6.03.001_20261231c.html",
+    "https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.03.001_20261231c.html",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/dormhelper-2026/dormhelper-files/main/hot/app_6.03.001_20261231c.html"
   ],
   "notes": "· 【幻世奖池 · 紫渊星云】新池上线：单抽 6 幻世币、五连 30 幻世币（1 幻世币 = 10 星币，幻世币可存仓库、不分解、结束不清零）；奖池 15 项奖项，紫渊币（活动货币，结束消失）与梦之海/八卦阵/星穹卡混池；150 抽必得紫渊星云；重复皮肤按档折算紫渊币（梦之海90天 2、八卦阵90天 3、梦之海永久 4、八卦阵永久 5、紫渊星云重复 50）\n· 紫渊商店 16 档兑换（紫渊星云 1000 限兑一次，星穹/至尊/经济各档月卡周卡天卡），抽到或兑到都能走两条路拿皮肤\n· 新增「奖项一览」：池内一按就看得到全 15 项奖项与用途，界面不写任何概率数字、也不做任何爆率变化提示\n· 紫渊池动画：雷霆自外向内聚拢 + 雷光炸开揭晓，待机是悬空雷球配光环，每抽重播、五连只播一遍\n· 【九档品阶】主题列表按钮顶部加通栏品阶细带（普通→神话九档），紫渊星云与极光雪夜同尺寸，深度齿轮解锁后才出现\n· 主题选择改成弹窗：顶部品阶、已解锁/未解锁两排筛选，点主题即切并关窗\n· 【寒假作息】2027-01-08 12:00 起到 2027-02-23 08:00 走寒假休假作息，含 1 月 21、22 两天全休\n· 【跨年动画】12-31 23:59 起红金倒计时，全程半透让界面透出，高潮后再淡一档，无多余光环\n· 【灵动岛九宫格】展开面板九宫格图标改为线性图标并整体提对比（此前图标被填成纯黑等于消失，面板发灰发糊）；面板底加深、描边与文字提亮\n· 【侧栏导航】侧栏 9 个图标从 emoji 统一为同一套线性图标，与九宫格同风格，激活项带柔光，全主题（含紫渊/极光/星穹/梦之海等）一致生效"
 }
